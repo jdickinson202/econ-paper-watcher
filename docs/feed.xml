@@ -4,7 +4,111 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-11-29T15:38:38Z</updated>
+  <updated>2026-11-30T19:23:22Z</updated>
+  <entry>
+    <title>IFPRI: Bundling crop insurance with credit to boost agricultural investments: Findings from a randomized trial in two states in India</title>
+    <link href="https://hdl.handle.net/10568/186753"/>
+    <id>https://hdl.handle.net/10568/186753</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>IFPRI</name></author>
+    <summary>IFPRI Discussion Papers. First seen 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <title>De Nederlandsche Bank: Real Basis Risk and Long-Horizon Inflation Hedging</title>
+    <link href="https://www.dnb.nl/en/publications/research-publications/working-paper-2026/877-real-basis-risk-and-long-horizon-inflation-hedging/"/>
+    <id>https://www.dnb.nl/en/publications/research-publications/working-paper-2026/877-real-basis-risk-and-long-horizon-inflation-hedging/</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>De Nederlandsche Bank</name></author>
+    <summary>DNB Working Papers. First seen 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <title>Washington Center for Equitable Growth has failed 3 runs in a row: the recipe found no papers on the page; its layout may have changed</title>
+    <link href="https://equitablegrowth.org/working-papers/"/>
+    <id>urn:econ-paper-watcher:warning:washington-center-for-equitable-growth-working-papers:2026-11-30</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>New economics working papers: econ-paper-watcher</name></author>
+    <summary>Its recipe in sources.toml probably needs fixing; see the README.</summary>
+  </entry>
+  <entry>
+    <title>OFCE (Sciences Po) has failed 3 runs in a row: the recipe found no papers on the page; its layout may have changed</title>
+    <link href="https://www.ofce.fr/publications/working_papers.html"/>
+    <id>urn:econ-paper-watcher:warning:ofce-sciences-po-ofce-working-papers:2026-11-30</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>New economics working papers: econ-paper-watcher</name></author>
+    <summary>Its recipe in sources.toml probably needs fixing; see the README.</summary>
+  </entry>
+  <entry>
+    <title>Institute for New Economic Thinking: The Effectiveness of Federal Support for Biomedical Research: Estimating the Fraction of US National Institutes of Health Funding Productively Employed for New Drug Approvals</title>
+    <link href="https://www.ineteconomics.org/research/research-papers/the-effectiveness-of-federal-support-for-biomedical-research-estimating-the-fraction-of-us-national-institutes-of-health-funding-productively-employed-for-new-drug-approvals"/>
+    <id>https://www.ineteconomics.org/research/research-papers/the-effectiveness-of-federal-support-for-biomedical-research-estimating-the-fraction-of-us-national-institutes-of-health-funding-productively-employed-for-new-drug-approvals</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>Institute for New Economic Thinking</name></author>
+    <summary>INET Working Papers. First seen 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <title>ESRI (Ireland): Productivity, housing output and employment: The scaling challenge facing the construction sector in Ireland</title>
+    <link href="https://www.esri.ie/publications/productivity-housing-output-and-employment-the-scaling-challenge-facing-the"/>
+    <id>https://www.esri.ie/publications/productivity-housing-output-and-employment-the-scaling-challenge-facing-the</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>ESRI (Ireland)</name></author>
+    <summary>ESRI Working Papers. First seen 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <title>PIDE: Governance Quality and Energy Consumption Dynamics: An Analysis of OECD Countries and Pakistan</title>
+    <link href="https://pide.org.pk/research/governance-quality-and-energy-consumption-dynamics-an-analysis-of-oecd-countries-and-pakistan/"/>
+    <id>https://pide.org.pk/research/governance-quality-and-energy-consumption-dynamics-an-analysis-of-oecd-countries-and-pakistan/</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>PIDE</name></author>
+    <summary>PIDE Working Papers. First seen 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <title>EPIC (Chicago) has failed 3 runs in a row: the recipe found no papers on the page; its layout may have changed</title>
+    <link href="https://epic.uchicago.edu/working-papers/feed/"/>
+    <id>urn:econ-paper-watcher:warning:epic-chicago-epic-working-papers:2026-11-30</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>New economics working papers: econ-paper-watcher</name></author>
+    <summary>Its recipe in sources.toml probably needs fixing; see the README.</summary>
+  </entry>
+  <entry>
+    <title>Centre for Economic Performance (LSE): The geography of homeownership: the missing supply side</title>
+    <link href="https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12726"/>
+    <id>https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12726</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>Centre for Economic Performance (LSE)</name></author>
+    <summary>CEP Discussion Papers. First seen 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <title>Centre for Economic Performance (LSE): School access and city structure</title>
+    <link href="https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12725"/>
+    <id>https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12725</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>Centre for Economic Performance (LSE)</name></author>
+    <summary>CEP Discussion Papers. First seen 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <title>University of Cambridge: The Active Search Premium</title>
+    <link href="https://www.econ.cam.ac.uk/publications/cwpe/2696"/>
+    <id>https://www.econ.cam.ac.uk/publications/cwpe/2696</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>University of Cambridge</name></author>
+    <summary>Cambridge Working Papers in Economics (CWPE). First seen 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <title>Toulouse School of Economics: The Law of One Carbon Price: An informational fallacy</title>
+    <link href="https://www.tse-fr.eu/publications/working-paper/law-one-carbon-price-informational-fallacy"/>
+    <id>https://www.tse-fr.eu/publications/working-paper/law-one-carbon-price-informational-fallacy</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>Toulouse School of Economics</name></author>
+    <summary>TSE Working Papers. First seen 2026-11-30.</summary>
+  </entry>
+  <entry>
+    <title>CRC TR 224 (Bonn and Mannheim): Enforcing Germany’s Section 19A in the Shadow of the Digital Markets Act: The Case of Amazon’s Price-Based Restrictions</title>
+    <link href="https://www.crctr224.de/research/discussion-papers/archive/dp807"/>
+    <id>https://www.crctr224.de/research/discussion-papers/archive/dp807</id>
+    <updated>2026-11-30T19:23:22Z</updated>
+    <author><name>CRC TR 224 (Bonn and Mannheim)</name></author>
+    <summary>CRC TR 224 Discussion Papers. First seen 2026-11-30.</summary>
+  </entry>
   <entry>
     <title>Banque de France: Information in (and not in) interest rate surveys</title>
     <link href="https://www.banque-france.fr/en/publications-and-statistics/publications/information-and-not-interest-rate-surveys"/>
@@ -2300,109 +2404,5 @@
     <updated>2026-11-10T14:57:58Z</updated>
     <author><name>U.S. Census Bureau</name></author>
     <summary>Center for Economic Studies (CES) Working Papers. First seen 2026-11-10.</summary>
-  </entry>
-  <entry>
-    <title>U.S. Census Bureau: National Chains, Online Shopping, and Trends in Retail Productivity</title>
-    <link href="https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-66.html"/>
-    <id>https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-66.html</id>
-    <updated>2026-11-10T14:57:58Z</updated>
-    <author><name>U.S. Census Bureau</name></author>
-    <summary>Center for Economic Studies (CES) Working Papers. First seen 2026-11-10.</summary>
-  </entry>
-  <entry>
-    <title>U.S. Census Bureau: When Competitors Become Guides</title>
-    <link href="https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-65.html"/>
-    <id>https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-65.html</id>
-    <updated>2026-11-10T14:57:58Z</updated>
-    <author><name>U.S. Census Bureau</name></author>
-    <summary>Center for Economic Studies (CES) Working Papers. First seen 2026-11-10.</summary>
-  </entry>
-  <entry>
-    <title>IFN: The Persistence of Investor-State Dispute Settlement</title>
-    <link href="https://www.ifn.se/en/publications/working-papers/2026/1573/"/>
-    <id>https://www.ifn.se/en/publications/working-papers/2026/1573/</id>
-    <updated>2026-11-10T14:57:58Z</updated>
-    <author><name>IFN</name></author>
-    <summary>IFN Working Papers. First seen 2026-11-10.</summary>
-  </entry>
-  <entry>
-    <title>IDE-JETRO: Does the EU’s Withdrawal of Tariff Preferences Induce Trade Redirection? Evidence from Cambodia</title>
-    <link href="https://www.ide.go.jp/English/Publish/Reports/Dp/1018.html"/>
-    <id>https://www.ide.go.jp/English/Publish/Reports/Dp/1018.html</id>
-    <updated>2026-11-10T14:57:58Z</updated>
-    <author><name>IDE-JETRO</name></author>
-    <summary>IDE Discussion Papers. First seen 2026-11-10.</summary>
-  </entry>
-  <entry>
-    <title>CReAM (UCL): Beyond the Battlefield: The Impact of War on Expatriates’ Health and Livelihoods</title>
-    <link href="https://www.rfberlin.com/network-paper/beyond-the-battlefield-the-impact-of-war-on-expatriates-health-and-livelihoods/"/>
-    <id>https://www.rfberlin.com/network-paper/beyond-the-battlefield-the-impact-of-war-on-expatriates-health-and-livelihoods/</id>
-    <updated>2026-11-10T14:57:58Z</updated>
-    <author><name>CReAM (UCL)</name></author>
-    <summary>CReAM Discussion Papers. First seen 2026-11-10.</summary>
-  </entry>
-  <entry>
-    <title>CReAM (UCL): Taxing High-Skill Immigration: Fundamental Problems in Evaluating Immigrant-Native Wage Gaps and the H-1B Visa Tax</title>
-    <link href="https://www.rfberlin.com/network-paper/taxing-high-skill-immigration-fundamental-problems-in-evaluating-immigrant-native-wage-gaps-and-the-h-1b-visa-tax/"/>
-    <id>https://www.rfberlin.com/network-paper/taxing-high-skill-immigration-fundamental-problems-in-evaluating-immigrant-native-wage-gaps-and-the-h-1b-visa-tax/</id>
-    <updated>2026-11-10T14:57:58Z</updated>
-    <author><name>CReAM (UCL)</name></author>
-    <summary>CReAM Discussion Papers. First seen 2026-11-10.</summary>
-  </entry>
-  <entry>
-    <title>Collegio Carlo Alberto (Turin): International firms’ survival and resilience to the Covid19 shock</title>
-    <link href="https://www.carloalberto.org/wp-content/uploads/2026/11/no.763.pdf"/>
-    <id>https://www.carloalberto.org/wp-content/uploads/2026/11/no.763.pdf</id>
-    <updated>2026-11-10T14:57:58Z</updated>
-    <author><name>Collegio Carlo Alberto (Turin)</name></author>
-    <summary>Carlo Alberto Notebooks. First seen 2026-11-10.</summary>
-  </entry>
-  <entry>
-    <title>Center for Retirement Research (Boston College): Do Near-Retirees and Retirees Recognize Family Risk, and Are They Prepared for It?</title>
-    <link href="https://crr.bc.edu/do-near-retirees-and-retirees-recognize-family-risk-and-are-they-prepared-for-it/"/>
-    <id>https://crr.bc.edu/do-near-retirees-and-retirees-recognize-family-risk-and-are-they-prepared-for-it/</id>
-    <updated>2026-11-10T14:57:58Z</updated>
-    <author><name>Center for Retirement Research (Boston College)</name></author>
-    <summary>CRR Working Papers. First seen 2026-11-10.</summary>
-  </entry>
-  <entry>
-    <title>ECGI: Interlocking Directorate, Firm Value, and Product Market Competition</title>
-    <link href="https://www.ecgi.global/publications/working-papers/interlocking-directorate-firm-value-and-product-market-competition"/>
-    <id>https://www.ecgi.global/publications/working-papers/interlocking-directorate-firm-value-and-product-market-competition</id>
-    <updated>2026-11-09T16:29:32Z</updated>
-    <author><name>ECGI</name></author>
-    <summary>ECGI Working Papers (Finance; Law). First seen 2026-11-09.</summary>
-  </entry>
-  <entry>
-    <title>International Growth Centre: Can participatory community-based targeting improve legitimacy, perceived fairness, trust, and social cohesion? Experimental evidence from Ethiopia</title>
-    <link href="https://www.theigc.org/publications/can-participatory-community-based-targeting-improve-legitimacy-perceived-fairness"/>
-    <id>https://www.theigc.org/publications/can-participatory-community-based-targeting-improve-legitimacy-perceived-fairness</id>
-    <updated>2026-11-09T16:29:32Z</updated>
-    <author><name>International Growth Centre</name></author>
-    <summary>IGC Working Papers. First seen 2026-11-09.</summary>
-  </entry>
-  <entry>
-    <title>EBRD: Importers Big and Small: The Heterogeneous Impacts of U.S.-China Tariffs on Sourcing and Prices</title>
-    <link href="https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/importers-big-and-small.html"/>
-    <id>https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/importers-big-and-small.html</id>
-    <updated>2026-11-09T16:29:32Z</updated>
-    <author><name>EBRD</name></author>
-    <summary>EBRD Working Papers. First seen 2026-11-09.</summary>
-  </entry>
-  <entry>
-    <title>Banque de France: DeFi-ying the Fed? Monetary Policy Transmission to Stablecoin Deposit Rates</title>
-    <link href="https://www.banque-france.fr/en/publications-and-statistics/publications/defi-ying-fed-monetary-policy-transmission-stablecoin-deposit-rates"/>
-    <id>https://www.banque-france.fr/en/publications-and-statistics/publications/defi-ying-fed-monetary-policy-transmission-stablecoin-deposit-rates</id>
-    <updated>2026-11-09T16:29:32Z</updated>
-    <author><name>Banque de France</name></author>
-    <summary>Working Papers. First seen 2026-11-09.</summary>
-  </entry>
-  <entry>
-    <title>FEEM: Decarbonization and wholesale price impacts of RES and BESS incentives: self-financing modelling of FER-X and MACSE policies to 2030</title>
-    <link href="https://www.feem.it/publications/decarbonization-and-wholesale-price-impacts-of-res-and-bess-incentives-self-financing-modelling-of-fer-x-and-macse-policies-to-2030/"/>
-    <id>https://www.feem.it/publications/decarbonization-and-wholesale-price-impacts-of-res-and-bess-incentives-self-financing-modelling-of-fer-x-and-macse-policies-to-2030/</id>
-    <updated>2026-11-09T16:29:32Z</updated>
-    <author><name>FEEM</name></author>
-    <summary>FEEM Working Papers. First seen 2026-11-09.</summary>
   </entry>
 </feed>
