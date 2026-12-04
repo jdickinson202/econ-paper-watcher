@@ -1,7 +1,7 @@
 {
  "sources": {
   "bread-bread-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://drive.google.com/open?id=13FD4Iz4j3YdhKv2DYda3FsHWV-zTI1fl": "2026-11-03T22:04:21Z",
     "https://drive.google.com/open?id=1Iz3gj9zkdMRDhRk8-FQxtbSX-m3SqfkY": "2026-11-03T22:04:21Z",
@@ -60,7 +60,7 @@
     "https://drive.google.com/open?id=1Vr7CT4AodQaMl88efr70HVki3SZdvWEz": "2026-12-02T02:47:37Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 55,
    "fails": 0,
    "last_error": "",
@@ -69,7 +69,7 @@
    "last_new": "2026-12-02T02:47:37Z"
   },
   "ecgi-ecgi-working-papers-finance-law": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ecgi.global/publications/working-papers/profiting-from-prediction": "2026-11-03T22:04:21Z",
     "https://www.ecgi.global/publications/working-papers/i-dont-recall-information-and-the-governance-tradeoffs-in-securities": "2026-11-03T22:04:21Z",
@@ -105,19 +105,21 @@
     "https://www.ecgi.global/publications/working-papers/delawares-incomplete-case-for-ai-managed-companies": "2026-11-24T17:52:09Z",
     "https://www.ecgi.global/publications/working-papers/the-governance-of-ai-firms": "2026-11-24T17:52:09Z",
     "https://www.ecgi.global/publications/working-papers/corporate-organizational-structure-and-decarbonization": "2026-11-25T17:18:52Z",
-    "https://www.ecgi.global/publications/working-papers/the-enduring-relevance-of-the-controlling-minority-shareholder-in": "2026-12-03T07:35:57Z"
+    "https://www.ecgi.global/publications/working-papers/the-enduring-relevance-of-the-controlling-minority-shareholder-in": "2026-12-03T07:35:57Z",
+    "https://www.ecgi.global/publications/working-papers/the-global-diffusion-of-chapter-11-myths-and-realities": "2026-12-04T14:56:54Z",
+    "https://www.ecgi.global/publications/working-papers/regulating-the-ranks-how-employment-protection-legislation-shapes-ceo": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 18,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-12-03T07:35:57Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "international-growth-centre-igc-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.theigc.org/publications/social-safety-net-bangladesh-family-card": "2026-11-03T22:04:21Z",
     "https://www.theigc.org/publications/transforming-small-and-medium-enterprise-integration-global-value-chains": "2026-11-03T22:04:21Z",
@@ -180,19 +182,20 @@
     "https://www.theigc.org/publications/striving-quality-preliminary-evidence-impact-certification-firms-and-value-chains": "2026-11-20T15:31:43Z",
     "https://www.theigc.org/publications/using-tax-data-monitor-competition-uganda": "2026-11-20T15:31:43Z",
     "https://www.theigc.org/publications/urban-transportation-problem-accessibility-1100-cities-and-400000-neighbourhoods": "2026-11-21T14:43:40Z",
-    "https://www.theigc.org/publications/startups-africa-0": "2026-11-21T14:43:40Z"
+    "https://www.theigc.org/publications/startups-africa-0": "2026-11-21T14:43:40Z",
+    "https://www.theigc.org/publications/fast-track-or-dead-end-business-incubators-and-accelerators-east-africa": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-21T14:43:40Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "aehn-african-economic-history-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://aehnetwork.org/working-papers/11558": "2026-11-03T22:04:21Z",
     "https://aehnetwork.org/working-papers/corporations-as-the-state-concessions-urbanization-and-long-run-development-in-the-copperbelt": "2026-11-03T22:04:21Z",
@@ -283,7 +286,7 @@
     "https://aehnetwork.org/working-papers/pre-colonial-african-bead-currency-areas": "2026-11-20T15:31:43Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 87,
    "fails": 0,
    "last_error": "",
@@ -292,7 +295,7 @@
    "last_new": "2026-11-20T15:31:43Z"
   },
   "aerc-aerc-research-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://publication.aercafricalibrary.org/handle/123456789/4133": "2026-11-03T22:04:21Z",
     "https://publication.aercafricalibrary.org/handle/123456789/4132": "2026-11-03T22:04:21Z",
@@ -339,7 +342,7 @@
     "https://publication.aercafricalibrary.org/handle/123456789/4136": "2026-12-03T07:35:57Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 40,
    "fails": 0,
    "last_error": "",
@@ -348,7 +351,7 @@
    "last_new": "2026-12-03T07:35:57Z"
   },
   "amro-amro-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.amro-asia.org/asean3-financial-cycle-synchronization-with-the-global-cycle-and-within-the-region": "2026-11-03T22:04:21Z",
     "https://www.amro-asia.org/transition-finance-sustainable-taxonomy-and-climate-policy-a-three-sector-environmental-dsge-framework-for-the-philippines": "2026-11-03T22:04:21Z",
@@ -373,7 +376,7 @@
     "https://www.amro-asia.org/ready-to-run-global-liquidity-stress-tests-for-banks-and-banking-systems": "2026-11-11T14:28:56Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -382,7 +385,7 @@
    "last_new": "2026-11-11T14:28:56Z"
   },
   "african-development-bank-afdb-working-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.afdb.org/en/documents/working-paper-388-intra-african-immigration-97388": "2026-11-03T22:04:21Z",
     "https://www.afdb.org/en/documents/working-paper-387-climate-change-risks-and-coping-strategies-mozambique-role-climate-resilient-infrastructure": "2026-11-03T22:04:21Z",
@@ -406,13 +409,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-03T22:10:21Z",
    "last_count": 18,
-   "fails": 30,
+   "fails": 31,
    "last_error": "the site answered HTTP 403",
    "warned": "2026-11-05T14:44:05Z",
    "fail_since": "2026-11-04T01:31:23Z"
   },
   "caf-caf-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://scioteca.caf.com/handle/123456789/2733": "2026-11-03T22:04:21Z",
     "https://scioteca.caf.com/handle/123456789/2731": "2026-11-03T22:04:21Z",
@@ -436,19 +439,20 @@
     "https://scioteca.caf.com/handle/123456789/2571": "2026-11-03T22:04:21Z",
     "https://scioteca.caf.com/handle/123456789/2746": "2026-11-16T15:55:17Z",
     "https://scioteca.caf.com/handle/123456789/2752": "2026-11-26T16:59:07Z",
-    "https://scioteca.caf.com/handle/123456789/2756": "2026-12-03T07:35:57Z"
+    "https://scioteca.caf.com/handle/123456789/2756": "2026-12-03T07:35:57Z",
+    "https://scioteca.caf.com/handle/123456789/2759": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-12-03T07:35:57Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "ebrd-ebrd-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/battle-over-knowledge.html": "2026-11-03T22:04:21Z",
     "https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/missing-einsteins-emerging-europe-central-asia.html": "2026-11-03T22:04:21Z",
@@ -465,7 +469,7 @@
     "https://www.ebrd.com/home/news-and-events/publications/economics/working-papers/importers-big-and-small.html": "2026-11-09T16:29:32Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 12,
    "fails": 0,
    "last_error": "",
@@ -474,7 +478,7 @@
    "last_new": "2026-11-09T16:29:32Z"
   },
   "european-commission-jrc-jrc-working-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://publications.jrc.ec.europa.eu/repository/handle/JRC148535": "2026-11-03T22:04:21Z",
     "https://publications.jrc.ec.europa.eu/repository/handle/JRC147056": "2026-11-03T22:04:21Z",
@@ -497,19 +501,20 @@
     "https://publications.jrc.ec.europa.eu/repository/handle/JRC144359": "2026-11-03T22:04:21Z",
     "https://publications.jrc.ec.europa.eu/repository/handle/JRC144338": "2026-11-03T22:04:21Z",
     "https://publications.jrc.ec.europa.eu/repository/handle/JRC148852": "2026-11-24T17:52:09Z",
-    "https://publications.jrc.ec.europa.eu/repository/handle/JRC148761": "2026-11-25T17:18:52Z"
+    "https://publications.jrc.ec.europa.eu/repository/handle/JRC148761": "2026-11-25T17:18:52Z",
+    "https://publications.jrc.ec.europa.eu/repository/handle/JRC149468": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-25T17:18:52Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "ilo-ilo-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ilo.org/publications/monopsonic-power-and-wage-dynamics-insights-cross-country-labour-market": "2026-11-03T22:04:21Z",
     "https://www.ilo.org/publications/ai-ethics-and-ilo%E2%80%99s-international-labour-standards-system-exploring": "2026-11-03T22:04:21Z",
@@ -533,7 +538,7 @@
     "https://www.ilo.org/publications/opportunities-and-challenges-decent-work-platform-economy-asia-and-pacific": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -541,7 +546,7 @@
    "fail_since": ""
   },
   "danmarks-nationalbank-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/working-paper/2026/the-currency-composition-of-foreign-exchange-reserves-a-new-database": "2026-11-03T22:04:21Z",
     "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/working-paper/2026/output-gap-measurement-through-the-lens-of-macroeconomic-theory": "2026-11-03T22:04:21Z",
@@ -550,7 +555,7 @@
     "https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/working-paper/2026/lack-of-trust-and-fiscal-dominance-evidence-from-a-firm-survey-experiment": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 5,
    "fails": 0,
    "last_error": "",
@@ -558,12 +563,12 @@
    "fail_since": ""
   },
   "reserve-bank-of-india-rbi-working-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=24096": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 1,
    "fails": 0,
    "last_error": "",
@@ -571,7 +576,7 @@
    "fail_since": ""
   },
   "bank-of-korea-bok-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.bok.or.kr/imerEng/bbs/B0000196/view.do?nttId=11064888&searchCnd=1&searchKwd=&depth2=600354&depth=600354&depth=600342&depth=600341&pageUnit=20&pageIndex=1&programType=rsrchrDataEng&menuNo=600341&oldMenuNo=600354": "2026-11-03T22:04:21Z",
     "https://www.bok.or.kr/imerEng/bbs/E0002902/view.do?nttId=11064008&searchCnd=1&searchKwd=&depth2=600354&depth=600354&depth=600342&depth=600341&pageUnit=20&pageIndex=1&programType=rsrchrDataEng&menuNo=600342&oldMenuNo=600354": "2026-11-03T22:04:21Z",
@@ -597,13 +602,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-03T22:10:21Z",
    "last_count": 20,
-   "fails": 30,
+   "fails": 31,
    "last_error": "the site's robots.txt asks bots to stay out of this page",
    "warned": "2026-11-05T14:44:05Z",
    "fail_since": "2026-11-04T01:31:23Z"
   },
   "state-bank-of-pakistan-sbp-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.sbp.org.pk/assets/document/WP124.pdf": "2026-11-03T22:04:21Z",
     "https://www.sbp.org.pk/assets/document/Key_Determinants_of_Startup_Survival_in_Pakistan0_working-papers.pdf": "2026-11-03T22:04:21Z",
@@ -732,7 +737,7 @@
     "https://www.sbp.org.pk/assets/document/Long_run_Trend__Business_Cycles_and_Short_run_Shocks_in_Real_GDP157_working-papers.pdf": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 125,
    "fails": 0,
    "last_error": "",
@@ -740,7 +745,7 @@
    "fail_since": ""
   },
   "energy-information-administration-eia-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.eia.gov/workingpapers/pdf/elasticity_shale_oil.pdf": "2026-11-03T22:04:21Z",
     "https://www.eia.gov/workingpapers/pdf/bkl042015_eia_071515.pdf": "2026-11-03T22:04:21Z",
@@ -761,7 +766,7 @@
     "https://www.eia.gov/workingpapers/pdf/factors_influencing_oil_prices.pdf": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 17,
    "fails": 0,
    "last_error": "",
@@ -769,7 +774,7 @@
    "fail_since": ""
   },
   "fdic-center-for-financial-research-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.fdic.gov/analysis/cfr/working-papers/2024/cfr-wp2024-03.pdf": "2026-11-03T22:04:21Z",
     "https://www.fdic.gov/analysis/cfr/working-papers/2024/cfr-wp2024-02.pdf": "2026-11-03T22:04:21Z",
@@ -777,7 +782,7 @@
     "https://www.fdic.gov/analysis/cfr/working-papers/2023/cfr-wp2023-03.pdf": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 4,
    "fails": 0,
    "last_error": "",
@@ -785,7 +790,7 @@
    "fail_since": ""
   },
   "federal-trade-commission-bureau-of-economics-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ftc.gov/reports/merger-analysis-latent-price": "2026-11-03T22:04:21Z",
     "https://www.ftc.gov/reports/vertical-integration-sequential-model-supply-chain-bargaining": "2026-11-03T22:04:21Z",
@@ -811,13 +816,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-03T22:10:21Z",
    "last_count": 20,
-   "fails": 30,
+   "fails": 31,
    "last_error": "the site answered HTTP 403",
    "warned": "2026-11-05T14:44:05Z",
    "fail_since": "2026-11-04T01:31:23Z"
   },
   "hud-pd-r-hud-user-research-and-cityscape": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.huduser.gov/portal/publications/MTW-Asset-Building-Cohort-Evaluation-Baseline-Report.html": "2026-11-03T22:04:21Z",
     "https://www.huduser.gov/portal/publications/RAD-Long-Term-Preservation-and-Financial-Viability.html": "2026-11-03T22:04:21Z",
@@ -834,7 +839,7 @@
     "https://www.huduser.gov/portal/publications/Study-of-Submetering-in-HUD-Funded-Housing.html": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 13,
    "fails": 0,
    "last_error": "",
@@ -842,7 +847,7 @@
    "fail_since": ""
   },
   "occ-economics-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.occ.gov/publications-and-resources/publications/economics/working-papers-banking-perf-reg/economic-working-camels-ratings.html": "2026-11-03T22:04:21Z",
     "https://www.occ.gov/publications-and-resources/publications/economics/working-papers-banking-perf-reg/economic-working-chartering-fintech-future.html": "2026-11-03T22:04:21Z",
@@ -855,7 +860,7 @@
     "https://www.occ.gov/publications-and-resources/publications/economics/working-papers-new-frontiers-bank-risk-mgmt/economic-working-paper-modeling-loss-given-default-regressions.html": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 9,
    "fails": 0,
    "last_error": "",
@@ -863,7 +868,7 @@
    "fail_since": ""
   },
   "securities-and-exchange-commission-dera-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/shrinking-market-inside-market-effects-reducing-round-lot": "2026-11-03T22:04:21Z",
     "https://www.sec.gov/about/divisions-offices/division-economic-risk-analysis/staff-papers-analyses/riskless-principal-trades-corporate-bond-markets": "2026-11-03T22:04:21Z",
@@ -889,13 +894,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-03T22:10:21Z",
    "last_count": 20,
-   "fails": 30,
+   "fails": 31,
    "last_error": "the site answered HTTP 403",
    "warned": "2026-11-05T14:44:05Z",
    "fail_since": "2026-11-04T01:31:23Z"
   },
   "social-security-administration-ores-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ssa.gov/policy/docs/workingpapers/wp80.pdf": "2026-11-03T22:04:21Z",
     "https://www.ssa.gov/policy/docs/workingpapers/wp24.pdf": "2026-11-03T22:04:21Z",
@@ -1016,13 +1021,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-03T22:10:21Z",
    "last_count": 115,
-   "fails": 30,
+   "fails": 31,
    "last_error": "the site answered HTTP 403",
    "warned": "2026-11-05T14:44:05Z",
    "fail_since": "2026-11-04T01:31:23Z"
   },
   "u-s-treasury-office-of-tax-analysis-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://home.treasury.gov/system/files/131/TP-8.pdf": "2026-11-03T22:04:21Z",
     "https://home.treasury.gov/system/files/131/Graph-Distributional-Analysis-2025.pdf": "2026-11-03T22:04:21Z",
@@ -1089,7 +1094,7 @@
     "https://home.treasury.gov/system/files/131/Staff-Publications-2022-11_0.pdf": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 63,
    "fails": 0,
    "last_error": "",
@@ -1097,7 +1102,7 @@
    "fail_since": ""
   },
   "bureau-of-economic-analysis-bea-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.bea.gov/research/papers/2026/labor-composition-and-recent-productivity-acceleration-evidence-prototype": "2026-11-03T22:04:21Z",
     "https://www.bea.gov/research/papers/2026/quarterly-labor-input-measurement-extending-industry-level-production-account": "2026-11-03T22:04:21Z",
@@ -1112,7 +1117,7 @@
     "https://www.bea.gov/research/papers/2026/containing-consumption-zones": "2026-11-19T15:50:48Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -1121,7 +1126,7 @@
    "last_new": "2026-11-19T15:50:48Z"
   },
   "bureau-of-labor-statistics-bls-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.bls.gov/osmr/research-papers/2000/ec000020.htm": "2026-11-03T22:04:21Z",
     "https://www.bls.gov/osmr/research-papers/2000/ec000030.htm": "2026-11-03T22:04:21Z",
@@ -1731,13 +1736,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-03T22:10:21Z",
    "last_count": 604,
-   "fails": 30,
+   "fails": 31,
    "last_error": "the site answered HTTP 403",
    "warned": "2026-11-05T14:44:05Z",
    "fail_since": "2026-11-04T01:31:23Z"
   },
   "statistics-canada-analytical-studies-branch-research-paper-s": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www150.statcan.gc.ca/n1/pub/11f0019m/11f0019m2026002-eng.htm": "2026-11-03T22:04:21Z",
     "https://www150.statcan.gc.ca/n1/pub/11f0019m/11f0019m2026001-eng.htm": "2026-11-03T22:04:21Z",
@@ -2151,13 +2156,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-17T16:07:27Z",
    "last_count": 408,
-   "fails": 15,
+   "fails": 16,
    "last_error": "the site answered HTTP 403",
    "warned": "2026-11-20T15:31:43Z",
    "fail_since": "2026-11-18T15:44:53Z"
   },
   "brookings-institution-brookings-papers-on-economic-activity": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.brookings.edu/events/bpea-fall-2026-conference/": "2026-11-03T22:04:21Z",
     "https://www.brookings.edu/collection/brookings-papers-on-economic-activity-fall-2025-edition/": "2026-11-03T22:04:21Z",
@@ -2168,7 +2173,7 @@
     "https://www.brookings.edu/articles/remembering-bill-nordhaus/": "2026-11-25T17:18:52Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 7,
    "fails": 0,
    "last_error": "",
@@ -2177,7 +2182,7 @@
    "last_new": "2026-11-25T17:18:52Z"
   },
   "lincoln-institute-of-land-policy-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.lincolninst.edu/publications/working-papers/funcao-socioambiental-coberturas/": "2026-11-03T22:04:21Z",
     "https://www.lincolninst.edu/publications/working-papers/del-analisis-territorial-captura-valor-metodologia-estrategias-diferenciadas-gestion-suelo-ciudad-guatemala/": "2026-11-03T22:04:21Z",
@@ -2194,7 +2199,7 @@
     "https://www.lincolninst.edu/publications/working-papers/page/96/": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 13,
    "fails": 0,
    "last_error": "",
@@ -2202,7 +2207,7 @@
    "fail_since": ""
   },
   "washington-center-for-equitable-growth-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://equitablegrowth.org/working-papers/what-work-does-generative-ai-do/": "2026-11-03T22:04:21Z",
     "https://equitablegrowth.org/working-papers/the-terms-and-conditions-of-generative-ai/": "2026-11-03T22:04:21Z",
@@ -2214,13 +2219,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-27T16:44:44Z",
    "last_count": 6,
-   "fails": 5,
+   "fails": 6,
    "last_error": "the recipe found no papers on the page; its layout may have changed",
    "warned": "2026-11-30T19:23:22Z",
    "fail_since": "2026-11-28T15:37:14Z"
   },
   "3ie-3ie-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.3ieimpact.org/evidence-hub/publications/working-papers/synthesis-report-addressing-root-causes-and-drivers": "2026-11-03T22:04:21Z",
     "https://www.3ieimpact.org/evidence-hub/publications/working-papers/what-difference-does-policy-brief-make": "2026-11-03T22:04:21Z",
@@ -2234,7 +2239,7 @@
     "https://www.3ieimpact.org/evidence-hub/publications/working-papers/effects-food-systems-interventions-womens-empowerment": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -2242,7 +2247,7 @@
    "fail_since": ""
   },
   "american-enterprise-institute-aei-economics-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.aei.org/research-products/working-paper/estimated-fiscal-reaction-functions-and-the-calculation-of-sustainable-government-net-debt-limits-for-the-us-and-24-other-oecd-countries/": "2026-11-03T22:04:21Z",
     "https://www.aei.org/research-products/working-paper/a-long-run-economic-model-basis-forprojecting-the-finances-of-the-u-s-governmentand-national-spending-on-healthcare-analysis-of-productivity-increases-and-health-sector-reform/": "2026-11-03T22:04:21Z",
@@ -2364,13 +2369,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-03T22:10:21Z",
    "last_count": 116,
-   "fails": 30,
+   "fails": 31,
    "last_error": "the site answered HTTP 403",
    "warned": "2026-11-05T14:44:05Z",
    "fail_since": "2026-11-04T01:31:23Z"
   },
   "esri-japan-cabinet-office-esri-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.esri.cao.go.jp/en/esri/archive/e_dis/2026/e_dis407-e.html": "2026-11-03T22:04:21Z",
     "https://www.esri.cao.go.jp/en/esri/archive/e_dis/2026/e_dis406-e.html": "2026-11-03T22:04:21Z",
@@ -2379,7 +2384,7 @@
     "https://www.esri.cao.go.jp/en/esri/archive/e_dis/2025/e_dis403-e.html": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 5,
    "fails": 0,
    "last_error": "",
@@ -2387,7 +2392,7 @@
    "fail_since": ""
   },
   "fedesarrollo-documentos-de-trabajo": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "http://hdl.handle.net/11445/3890": "2026-11-03T22:04:21Z",
     "http://hdl.handle.net/11445/3750": "2026-11-03T22:04:21Z",
@@ -2408,13 +2413,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-11T14:28:56Z",
    "last_count": 15,
-   "fails": 21,
+   "fails": 22,
    "last_error": "nothing on the page matches scope '.anaquel'; its layout may have changed",
    "warned": "2026-11-14T13:37:39Z",
    "fail_since": "2026-11-12T15:21:47Z"
   },
   "ofce-sciences-po-ofce-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ofce.fr/pdf/dtravail/OFCEWP2026-07.pdf": "2026-11-03T22:04:21Z",
     "https://www.ofce.fr/pdf/dtravail/OFCEWP2026-08.pdf": "2026-11-03T22:04:21Z",
@@ -3184,13 +3189,13 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-27T16:44:44Z",
    "last_count": 764,
-   "fails": 5,
+   "fails": 6,
    "last_error": "the recipe found no papers on the page; its layout may have changed",
    "warned": "2026-11-30T19:23:22Z",
    "fail_since": "2026-11-28T15:37:14Z"
   },
   "the-productivity-institute-tpi-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.productivity.ac.uk/research/digital-presenteeism-as-a-stratified-signalling-system-how-managers-interpret-digital-connectivity-behaviours-across-gender-parenthood-and-ethnicity/": "2026-11-03T22:04:21Z",
     "https://www.productivity.ac.uk/research/more-than-just-plug-and-play-early-evidence-on-organisational-capital-and-ai-adoption/": "2026-11-03T22:04:21Z",
@@ -3282,7 +3287,7 @@
     "https://www.productivity.ac.uk/research/what-would-the-uk-gain-from-closer-ties-with-the-eu/": "2026-11-20T15:31:43Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 88,
    "fails": 0,
    "last_error": "",
@@ -3291,7 +3296,7 @@
    "last_new": "2026-11-20T15:31:43Z"
   },
   "cega-berkeley-cega-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://escholarship.org/uc/item/1bv1r663": "2026-11-03T22:04:21Z",
     "https://escholarship.org/uc/item/76k7q9rs": "2026-11-03T22:04:21Z",
@@ -3326,7 +3331,7 @@
     "https://escholarship.org/uc/item/50k4m53n": "2026-11-17T16:07:27Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 31,
    "fails": 0,
    "last_error": "",
@@ -3335,7 +3340,7 @@
    "last_new": "2026-11-17T16:07:27Z"
   },
   "cream-ucl-cream-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.rfberlin.com/network-paper/the-fruits-of-horticulture-commercial-farming-across-local-economies-in-senegal/": "2026-11-03T22:04:21Z",
     "https://www.rfberlin.com/network-paper/how-is-ai-affecting-college-major-and-course-choices-evidence-from-finland/": "2026-11-03T22:04:21Z",
@@ -3364,19 +3369,26 @@
     "https://www.rfberlin.com/network-paper/cash-transfers-work-incentives-and-child-poverty-the-case-of-the-scottish-child-payment/": "2026-11-23T18:18:59Z",
     "https://www.rfberlin.com/network-paper/permanence-and-performance-temporary-contracts-and-worker-effort/": "2026-11-23T18:18:59Z",
     "https://www.rfberlin.com/network-paper/policies-for-refugee-integration-a-living-review-of-causal-evidence-from-high-income-countries/": "2026-11-24T17:52:09Z",
-    "https://www.rfberlin.com/network-paper/economic-literacy-measurement-expectations-and-policy-views/": "2026-11-24T17:52:09Z"
+    "https://www.rfberlin.com/network-paper/economic-literacy-measurement-expectations-and-policy-views/": "2026-11-24T17:52:09Z",
+    "https://www.rfberlin.com/network-paper/pension-incentives-mothers-labor-supply-and-the-gender-gap-in-old-age-income/": "2026-12-04T14:56:54Z",
+    "https://www.rfberlin.com/network-paper/oligopsony-and-minimum-wage-in-frictional-labor-markets/": "2026-12-04T14:56:54Z",
+    "https://www.rfberlin.com/network-paper/revealed-ambition-and-the-transition-through-education/": "2026-12-04T14:56:54Z",
+    "https://www.rfberlin.com/network-paper/rescue-on-stage-border-enforcement-and-public-attention-in-the-mediterranean-sea/": "2026-12-04T14:56:54Z",
+    "https://www.rfberlin.com/network-paper/live-longer-and-healthier-impact-of-pension-income-for-low-income-retirees/": "2026-12-04T14:56:54Z",
+    "https://www.rfberlin.com/network-paper/social-pensions-and-intimate-partner-violence-against-older-women/": "2026-12-04T14:56:54Z",
+    "https://www.rfberlin.com/network-paper/the-third-great-transition-from-human-bound-to-autonomous-ai-driven-innovation/": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-24T17:52:09Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "energy-institute-at-haas-berkeley-energy-institute-working-p": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://haas.berkeley.edu/energy-institute/research/abstracts/working-paper-367/": "2026-11-03T22:04:21Z",
     "https://haas.berkeley.edu/energy-institute/research/abstracts/wp366/": "2026-11-03T22:04:21Z",
@@ -3549,7 +3561,7 @@
     "https://haas.berkeley.edu/energy-institute/research/abstracts/working-paper-368/": "2026-11-07T13:10:27Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 168,
    "fails": 0,
    "last_error": "",
@@ -3558,7 +3570,7 @@
    "last_new": "2026-11-07T13:10:27Z"
   },
   "epic-chicago-epic-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://epic.uchicago.edu/working-papers/evaluating-the-spatial-consequences-of-a-climate-tipping-point/": "2026-11-03T22:04:21Z",
     "https://epic.uchicago.edu/working-papers/economics-of-demand-side-and-supply-side-climate-policies/": "2026-11-03T22:04:21Z",
@@ -3576,14 +3588,14 @@
    "first_ok": "2026-11-03T22:04:21Z",
    "last_ok": "2026-11-27T16:44:44Z",
    "last_count": 10,
-   "fails": 5,
+   "fails": 6,
    "last_error": "the recipe found no papers on the page; its layout may have changed",
    "warned": "2026-11-30T19:23:22Z",
    "fail_since": "2026-11-28T15:37:14Z",
    "last_new": "2026-11-16T15:55:17Z"
   },
   "international-inequalities-institute-lse-iii-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://researchonline.lse.ac.uk/id/eprint/140425/": "2026-11-03T22:04:21Z",
     "https://researchonline.lse.ac.uk/id/eprint/140375/": "2026-11-03T22:04:21Z",
@@ -3769,7 +3781,7 @@
     "https://researchonline.lse.ac.uk/id/eprint/141989/": "2026-11-17T16:07:27Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 182,
    "fails": 0,
    "last_error": "",
@@ -3778,7 +3790,7 @@
    "last_new": "2026-11-17T16:07:27Z"
   },
   "ophi-oxford-ophi-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://ophi.org.uk/publications/RP73a": "2026-11-03T22:04:21Z",
     "https://ophi.org.uk/publications/Lines-of-sight-2026": "2026-11-03T22:04:21Z",
@@ -3803,7 +3815,7 @@
     "https://ophi.org.uk/publications/Conconi-2026-SIR-184-7": "2026-11-12T15:21:47Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -3812,7 +3824,7 @@
    "last_new": "2026-11-12T15:21:47Z"
   },
   "centre-for-health-economics-york-che-research-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.york.ac.uk/media/che/documents/papers/researchpapers/CHE%20RP%20203%20Final%20July%2026%2016.56.pdf": "2026-11-03T22:04:21Z",
     "https://www.york.ac.uk/media/che/documents/papers/researchpapers/CHE%20RP%20202.pdf": "2026-11-03T22:04:21Z",
@@ -4015,7 +4027,7 @@
     "https://www.york.ac.uk/media/che/documents/papers/researchpapers/RP204%20Formatted%2012-11-26.pdf": "2026-11-13T14:40:02Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 199,
    "fails": 0,
    "last_error": "",
@@ -4024,7 +4036,7 @@
    "last_new": "2026-11-13T14:40:02Z"
   },
   "cerge-ei-prague-cerge-ei-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.cerge-ei.cz/pdf/wp/Wp824.pdf": "2026-11-03T22:04:21Z",
     "https://www.cerge-ei.cz/pdf/wp/Wp823.pdf": "2026-11-03T22:04:21Z",
@@ -4175,7 +4187,7 @@
     "https://www.cerge-ei.cz/pdf/wp/Wp825.pdf": "2026-11-19T15:50:48Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 147,
    "fails": 0,
    "last_error": "",
@@ -4184,7 +4196,7 @@
    "last_new": "2026-11-19T15:50:48Z"
   },
   "collegio-carlo-alberto-turin-carlo-alberto-notebooks": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.carloalberto.org/wp-content/uploads/2026/07/no.762.pdf": "2026-11-03T22:04:21Z",
     "https://www.carloalberto.org/wp-content/uploads/2026/06/no.761.pdf": "2026-11-03T22:04:21Z",
@@ -4210,7 +4222,7 @@
     "https://www.carloalberto.org/wp-content/uploads/2026/11/no.764.pdf": "2026-11-20T15:31:43Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -4219,7 +4231,7 @@
    "last_new": "2026-11-20T15:31:43Z"
   },
   "eief-rome-eief-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.eief.it/eief/images/WP_26.02.pdf": "2026-11-03T22:04:21Z",
     "https://www.eief.it/eief/images/WP_26.03.pdf": "2026-11-03T22:04:21Z",
@@ -4228,7 +4240,7 @@
     "https://www.eief.it/eief/images/WP_26.08.pdf": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 5,
    "fails": 0,
    "last_error": "",
@@ -4236,7 +4248,7 @@
    "fail_since": ""
   },
   "igier-bocconi-igier-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://igier.unibocconi.eu/publications/working-papers/analysis-information-feedback-and-selfconfirming-equilibrium": "2026-11-03T22:04:21Z",
     "https://igier.unibocconi.eu/publications/working-papers/niveloids-and-their-extensionsrisk-measures-small-domains": "2026-11-03T22:04:21Z",
@@ -4266,7 +4278,7 @@
     "https://igier.unibocconi.eu/publications/working-papers/extremal-incentive-compatible-transfers": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 26,
    "fails": 0,
    "last_error": "",
@@ -4274,7 +4286,7 @@
    "fail_since": ""
   },
   "institute-for-policy-research-northwestern-ipr-working-paper": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ipr.northwestern.edu/our-work/working-papers/2026/wp-26-01.html": "2026-11-03T22:04:21Z",
     "https://www.ipr.northwestern.edu/our-work/working-papers/2026/wp-26-02.html": "2026-11-03T22:04:21Z",
@@ -4965,7 +4977,7 @@
     "https://www.ipr.northwestern.edu/our-work/working-papers/2002/ipr-wp-02-45.html": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 687,
    "fails": 0,
    "last_error": "",
@@ -4973,7 +4985,7 @@
    "fail_since": ""
   },
   "oxford-university-centre-for-business-taxation-cbt-working-p": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://oxfordtax.sbs.ox.ac.uk/wp21-07-jansky-cobham-faccio-garcia-kadet": "2026-11-03T22:04:21Z",
     "https://oxfordtax.sbs.ox.ac.uk/wp21-09-diamond-zodrow": "2026-11-03T22:04:21Z",
@@ -4981,7 +4993,7 @@
     "https://oxfordtax.sbs.ox.ac.uk/wp21-02-haufler-schindler": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 4,
    "fails": 0,
    "last_error": "",
@@ -4989,7 +5001,7 @@
    "fail_since": ""
   },
   "pension-research-council-wharton-prc-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7314099": "2026-11-03T22:04:21Z",
     "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7315578": "2026-11-03T22:04:21Z",
@@ -5073,19 +5085,20 @@
     "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2022/03/WP-2022-08-Bronchetti-Kessler-et-al-3.10.22.pdf": "2026-11-03T22:04:21Z",
     "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2022/03/WP-2022-9-Lu-Mullally-and-Ray-3.21.22.pdf": "2026-11-03T22:04:21Z",
     "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3473626": "2026-11-03T22:04:21Z",
-    "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2026/11/WP2026-14-HurwitzMitchell.pdf": "2026-11-17T16:07:27Z"
+    "https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2026/11/WP2026-14-HurwitzMitchell.pdf": "2026-11-17T16:07:27Z",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781959": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
-   "last_count": 83,
+   "last_ok": "2026-12-04T14:56:54Z",
+   "last_count": 84,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-17T16:07:27Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "puc-chile-documentos-de-trabajo-instituto-de-economia": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://economia.uc.cl/biblioteca/who-benefits-from-individual-property-rightsevidence-from-the-allotment-of-indigenous-reservations/": "2026-11-03T22:04:21Z",
     "https://economia.uc.cl/biblioteca/approximating-the-equilibrium-effects-of-informed-school-choice/": "2026-11-03T22:04:21Z",
@@ -5102,7 +5115,7 @@
     "https://economia.uc.cl/biblioteca/asset-allocation-and-pension-risk-hedging/": "2026-11-26T16:59:07Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -5111,7 +5124,7 @@
    "last_new": "2026-11-26T16:59:07Z"
   },
   "saldru-university-of-cape-town-saldru-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://opensaldru.uct.ac.za/handle/11090/1065": "2026-11-03T22:04:21Z",
     "https://opensaldru.uct.ac.za/handle/11090/1062": "2026-11-03T22:04:21Z",
@@ -5159,7 +5172,7 @@
     "https://opensaldru.uct.ac.za/handle/11090/1068": "2026-11-27T16:44:44Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 40,
    "fails": 0,
    "last_error": "",
@@ -5168,7 +5181,7 @@
    "last_new": "2026-11-27T16:44:44Z"
   },
   "siepr-stanford-siepr-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://siepr.stanford.edu/publications/working-paper/network-approach-geopolitics": "2026-11-03T22:04:21Z",
     "https://siepr.stanford.edu/publications/working-paper/job-loss-fears-first-years-generative-artificial-intelligence": "2026-11-03T22:04:21Z",
@@ -5192,7 +5205,7 @@
     "https://siepr.stanford.edu/publications/working-paper/politics-ai": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -5200,7 +5213,7 @@
    "fail_since": ""
   },
   "stanford-gsb-gsb-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.gsb.stanford.edu/faculty-research/working-papers/unified-theory-delegated-capital-management": "2026-11-03T22:04:21Z",
     "https://www.gsb.stanford.edu/faculty-research/working-papers/can-explanations-improve-recommendations-evidence-prediction": "2026-11-03T22:04:21Z",
@@ -5225,7 +5238,7 @@
     "https://www.gsb.stanford.edu/faculty-research/working-papers/area-conditions-positive-incentives-engaging-local-communities": "2026-11-24T17:52:09Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -5234,7 +5247,7 @@
    "last_new": "2026-11-24T17:52:09Z"
   },
   "sticerd-lse-sticerd-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://sticerd.lse.ac.uk/_new/publications/abstract/?index=12677": "2026-11-03T22:04:21Z",
     "https://sticerd.lse.ac.uk/_new/publications/abstract/?index=12608": "2026-11-03T22:04:21Z",
@@ -5537,7 +5550,7 @@
     "https://sticerd.lse.ac.uk/_new/publications/abstract/?index=1161": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 299,
    "fails": 0,
    "last_error": "",
@@ -5545,12 +5558,12 @@
    "fail_since": ""
   },
   "aea-assa-annual-meeting-session-papers-january": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.aeaweb.org/conference/2027/preliminary": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 1,
    "fails": 0,
    "last_error": "",
@@ -5558,13 +5571,13 @@
    "fail_since": ""
   },
   "jackson-hole-economic-policy-symposium-symposium-papers-augu": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.kansascityfed.org/research/jackson-hole-economic-symposium/2026/": "2026-11-03T22:04:21Z",
     "https://www.kansascityfed.org/research/jackson-hole-economic-symposium/2025/": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 2,
    "fails": 0,
    "last_error": "",
@@ -5572,7 +5585,7 @@
    "fail_since": ""
   },
   "nber-summer-institute-workshop-papers-july": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.nber.org/conferences/summer-institute-2026": "2026-11-03T22:04:21Z",
     "https://www.nber.org/conferences/summer-institute-2025": "2026-11-03T22:04:21Z",
@@ -5589,7 +5602,7 @@
     "https://www.nber.org/conferences/summer-institute-2014": "2026-11-03T22:04:21Z"
    },
    "first_ok": "2026-11-03T22:04:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 13,
    "fails": 0,
    "last_error": "",
@@ -5597,7 +5610,7 @@
    "fail_since": ""
   },
   "institute-for-research-on-poverty-wisconsin-irp-discussion-p": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.irp.wisc.edu/resource/a-decade-long-view-of-multidimensional-deprivation-in-the-united-states/": "2026-11-03T22:10:21Z",
     "https://www.irp.wisc.edu/resource/comparison-of-csped-participants-to-national-and-state-child-support-caseloads/": "2026-11-03T22:10:21Z",
@@ -5611,7 +5624,7 @@
     "https://www.irp.wisc.edu/resource/generational-changes-in-racial-inequality-in-occupational-attainment-1950-2010-a-synthetic-cohort-analysis/": "2026-11-03T22:10:21Z"
    },
    "first_ok": "2026-11-03T22:10:21Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -5619,7 +5632,7 @@
    "fail_since": ""
   },
   "iza-iza-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.iza.org/publications/dp/19056/how-is-ai-affecting-college-major-and-course-choices-evidence-from-finland": "2026-11-06T14:22:11Z",
     "https://www.iza.org/publications/dp/19055/life-cycle-effects-of-public-childcare-evidence-on-children-and-their-parents": "2026-11-06T14:22:11Z",
@@ -5727,19 +5740,50 @@
     "https://www.iza.org/publications/dp/19095/country-of-origin-gender-equality-and-gender-gaps-in-pisa-test-scores-a-re-examination-of-nollenberger-rodriguez-planas-and-sevilla-2016-and-rodriguez-planas-and-nollenberger-2018": "2026-11-19T15:50:48Z",
     "https://www.iza.org/publications/dp/19094/decentralized-but-dependent-clientelism-through-workfare": "2026-11-19T15:50:48Z",
     "https://www.iza.org/publications/dp/19093/can-ai-help-slow-down-global-depopulation": "2026-11-19T15:50:48Z",
-    "https://www.iza.org/publications/dp/19092/stem-opt-and-the-path-to-work-h-1b-access-and-early-career-outcomes": "2026-11-19T15:50:48Z"
+    "https://www.iza.org/publications/dp/19092/stem-opt-and-the-path-to-work-h-1b-access-and-early-career-outcomes": "2026-11-19T15:50:48Z",
+    "https://www.iza.org/publications/dp/19144/priced-out-of-parenthood-housing-costs-household-formation-and-fertility-in-spain": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19143/female-jobs-and-fertility-long-term-experimental-evidence-from-ethiopian-factories": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19142/unemployment-insurance-eligibility-and-the-persistence-of-non-employment": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19141/electricity-constraints-and-the-timing-magnitude-and-duration-of-ai-driven-economic-growth": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19140/possible-futures-in-sight-disability-service-facilities-and-local-fertility": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19139/oligopsony-and-minimum-wage-in-frictional-labor-markets": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19138/what-do-individual-pisa-scores-predict": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19137/following-split-off-households-in-panel-surveys-helps-measure-poverty-exits-correctly": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19136/the-scars-of-exclusion-state-discrimination-in-childhood-and-ethnic-divisions-in-africa": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19135/quantile-regression-with-selection-and-endogeneity": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19134/the-covid-19-pandemic-and-the-mental-health-of-asians-in-the-united-states": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19133/management-delegation-under-monopsony-power": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19132/revealed-ambition-and-the-transition-through-education": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19131/nursery-school-subsidies-for-particularly-young-children-impacts-on-maternal-labor-market-and-fertility-outcomes": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19130/should-i-stay-or-should-i-go-the-unintended-consequences-of-pay-gap-transparency-on-female-workers": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19129/equal-leave-unequal-parenthood-paternity-leave-reforms-fertility-and-parents-employment-in-spain": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19128/recruiting-better-teachers-evidence-from-a-higher-education-reform-in-chile": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19127/restrictions-on-daily-life-and-the-subjective-well-being-of-higher-education-students-during-the-covid-19-pandemic": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19126/teachers-trained-in-ai-are-more-likely-to-use-it-and-for-more-tasks": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19125/financial-protection-and-borrowing-responses-to-health-shocks-evidence-from-the-ges-program-in-chile": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19124/still-growing-together-the-spatial-distribution-and-industrial-composition-of-us-county-gdp-since-1870": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19123/the-social-and-statistical-construction-of-race": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19122/the-labor-market-impact-of-immigration-in-europe-sorting-self-selection-and-inequality": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19121/what-would-jeeves-do-inflation-expectations-ai-advice-and-household-spending": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19120/ai-in-high-tech-manufacturing-firm-level-evidence-from-a-multi-plant-rollout": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19119/when-pay-gaps-hurt-between-industry-wage-inequality-morbidity-and-hispanic-community-context-in-texas-counties": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19118/like-parent-like-child-intergenerational-occupational-persistence-in-31-countries": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19117/schumpeter-and-samuelson-revisited-swedens-capitalist-reversal-and-the-post-2008-mixed-economy": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19116/the-kids-are-alright-child-migrants-and-wage-gaps-within-gender-and-ethnicity-groups-in-the-uk": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19115/appropriate-outfit-a-systematic-review-of-clothing-and-career-outcomes": "2026-12-04T14:56:54Z",
+    "https://www.iza.org/publications/dp/19114/lorenz-regression-analysis-of-inequality-of-opportunity-and-explained-inequality": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 50,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-19T15:50:48Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "ersa-ersa-working-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://ersawps.org/index.php/working-paper-series/article/view/410": "2026-11-06T14:22:11Z",
     "https://ersawps.org/index.php/working-paper-series/article/view/408": "2026-11-06T14:22:11Z",
@@ -5777,7 +5821,7 @@
     "https://ersawps.org/index.php/working-paper-series/article/view/426": "2026-11-17T16:07:27Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 30,
    "fails": 0,
    "last_error": "",
@@ -5786,7 +5830,7 @@
    "last_new": "2026-11-17T16:07:27Z"
   },
   "ifpri-ifpri-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://hdl.handle.net/10568/186301": "2026-11-06T14:22:11Z",
     "https://hdl.handle.net/10568/186208": "2026-11-06T14:22:11Z",
@@ -5835,19 +5879,20 @@
     "https://hdl.handle.net/10568/186623": "2026-11-20T15:31:43Z",
     "https://hdl.handle.net/10568/186677": "2026-11-25T17:18:52Z",
     "https://hdl.handle.net/10568/186753": "2026-11-30T19:23:22Z",
-    "https://hdl.handle.net/10568/186787": "2026-12-02T02:47:37Z"
+    "https://hdl.handle.net/10568/186787": "2026-12-02T02:47:37Z",
+    "https://hdl.handle.net/10568/186834": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 40,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-12-02T02:47:37Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "european-stability-mechanism-esm-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.esm.europa.eu/publications/global-stablecoins-2030-european-perspective": "2026-11-06T14:22:11Z",
     "https://www.esm.europa.eu/publications/too-much-good-thing-safe-assets-spillovers-and-fiscal-policy-coordination": "2026-11-06T14:22:11Z",
@@ -5855,7 +5900,7 @@
     "https://www.esm.europa.eu/publications/financial-market-interdependence-contagion-and-jumpy-risk-exposure": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 4,
    "fails": 0,
    "last_error": "",
@@ -5863,7 +5908,7 @@
    "fail_since": ""
   },
   "fao-fao-agricultural-development-economics-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://doi.org/10.4060/ce2059en": "2026-11-06T14:22:11Z",
     "https://doi.org/10.4060/ce1300en": "2026-11-06T14:22:11Z",
@@ -5890,7 +5935,7 @@
     "https://doi.org/10.4060/ce2747en": "2026-12-02T02:47:37Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -5899,7 +5944,7 @@
    "last_new": "2026-12-02T02:47:37Z"
   },
   "eria-eria-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.eria.org/publications/fintech-innovations-across-emerging-markets--multiple-models--shared-lessons": "2026-11-06T14:22:11Z",
     "https://www.eria.org/publications/enhancing-india-s-trade-competitiveness-through-inclusive-liberalisation": "2026-11-06T14:22:11Z",
@@ -5909,7 +5954,7 @@
     "https://www.eria.org/publications/indonesian-service-sector-review--telecommunications": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 6,
    "fails": 0,
    "last_error": "",
@@ -5917,13 +5962,13 @@
    "fail_since": ""
   },
   "eria-eria-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.eria.org/publications/the-architecture-of-asean-s-external-free-trade-agreements--a-textual-similarity-analysis": "2026-11-06T14:22:11Z",
     "https://www.eria.org/publications/modelling-the-diffusion-of-electric-vehicles-in-asean-and-the-united-states": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 2,
    "fails": 0,
    "last_error": "",
@@ -5931,7 +5976,7 @@
    "fail_since": ""
   },
   "banque-de-france-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.banque-france.fr/en/publications-and-statistics/publications/authority-attention-and-origins-monetary-policy-surprises": "2026-11-06T14:22:11Z",
     "https://www.banque-france.fr/en/publications-and-statistics/publications/dsge-models-central-banks-progress-and-prospects": "2026-11-06T14:22:11Z",
@@ -5948,19 +5993,21 @@
     "https://www.banque-france.fr/en/publications-and-statistics/publications/income-wealth-inequality-trickle-down-vs-capital-gains": "2026-11-07T13:10:27Z",
     "https://www.banque-france.fr/en/publications-and-statistics/publications/defi-ying-fed-monetary-policy-transmission-stablecoin-deposit-rates": "2026-11-09T16:29:32Z",
     "https://www.banque-france.fr/en/publications-and-statistics/publications/information-and-not-interest-rate-surveys": "2026-11-28T15:37:14Z",
-    "https://www.banque-france.fr/en/publications-and-statistics/publications/when-less-more-behavioral-effects-cbdc-holding-limits": "2026-12-02T02:47:37Z"
+    "https://www.banque-france.fr/en/publications-and-statistics/publications/when-less-more-behavioral-effects-cbdc-holding-limits": "2026-12-02T02:47:37Z",
+    "https://www.banque-france.fr/en/publications-and-statistics/publications/inflation-uncertainty-amplifier": "2026-12-04T14:56:54Z",
+    "https://www.banque-france.fr/en/publications-and-statistics/publications/who-pays-when-intergenerational-incidence-green-transition": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 12,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-12-02T02:47:37Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "de-nederlandsche-bank-dnb-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.dnb.nl/en/publications/research-publications/working-paper-2026/876-features-that-drive-adoption-of-new-payment-methods-evidence-from-a-discrete-choice-experiment/": "2026-11-06T14:22:11Z",
     "https://www.dnb.nl/en/publications/research-publications/working-paper-2026/875-inflation-expectations-in-the-context-of-climate-change-and-the-green-transition/": "2026-11-06T14:22:11Z",
@@ -6563,7 +6610,7 @@
     "https://www.dnb.nl/en/publications/research-publications/working-paper-2026/877-real-basis-risk-and-long-horizon-inflation-hedging/": "2026-11-30T19:23:22Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 599,
    "fails": 0,
    "last_error": "",
@@ -6572,7 +6619,7 @@
    "last_new": "2026-11-30T19:23:22Z"
   },
   "national-bank-of-belgium-nbb-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.nbb.be/en/publications-research/all-publications/different-unconventional-monetary-policies-different-stories-hank-perspective": "2026-11-06T14:22:11Z",
     "https://www.nbb.be/en/publications-research/all-publications/trade-frictions-and-small-open-economy-fiscal-multiplier": "2026-11-06T14:22:11Z",
@@ -6581,7 +6628,7 @@
     "https://www.nbb.be/en/publications-research/all-publications/transmission-euro-area-monetary-policy-shocks-belgian-firm-firm-production-network": "2026-11-27T16:44:44Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 3,
    "fails": 0,
    "last_error": "",
@@ -6590,7 +6637,7 @@
    "last_new": "2026-11-27T16:44:44Z"
   },
   "oesterreichische-nationalbank-oenb-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-284.html": "2026-11-06T14:22:11Z",
     "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-283.html": "2026-11-06T14:22:11Z",
@@ -6598,34 +6645,37 @@
     "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-281.html": "2026-11-06T14:22:11Z",
     "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-280.html": "2026-11-06T14:22:11Z",
     "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-286.html": "2026-11-18T15:44:53Z",
-    "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-285.html": "2026-11-18T15:44:53Z"
+    "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-285.html": "2026-11-18T15:44:53Z",
+    "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-287.html": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
-   "last_count": 5,
+   "last_ok": "2026-12-04T14:56:54Z",
+   "last_count": 6,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-18T15:44:53Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "bank-of-japan-boj-working-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e12.htm": "2026-11-06T14:22:11Z",
     "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e14.htm": "2026-11-06T14:22:11Z",
-    "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e13.htm": "2026-11-06T14:22:11Z"
+    "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e13.htm": "2026-11-06T14:22:11Z",
+    "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 3,
    "fails": 0,
    "last_error": "",
    "warned": "",
-   "fail_since": ""
+   "fail_since": "",
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "sveriges-riksbank-working-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.riksbank.se/globalassets/media/rapporter/working-papers/2026/no.-474-liquidity-capital-pledgeability-and-inflation-redistribution.pdf": "2026-11-06T14:22:11Z",
     "https://www.riksbank.se/globalassets/media/rapporter/working-papers/2026/no.-473-what-determines-banks-excess-demand-for-reserves.pdf": "2026-11-06T14:22:11Z",
@@ -6639,7 +6689,7 @@
     "https://www.riksbank.se/globalassets/media/rapporter/working-papers/2026/no.-465-the-role-of-firm-heterogeneity-for-the-transmission-of-aggregate-shocks.pdf": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -6647,7 +6697,7 @@
    "fail_since": ""
   },
   "central-bank-of-ireland-research-technical-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.centralbank.ie/docs/default-source/publications/research-technical-papers/11rt26-exchange-rate.pdf": "2026-11-06T14:22:11Z",
     "https://www.centralbank.ie/docs/default-source/publications/research-technical-papers/the-intangible-economy.pdf": "2026-11-06T14:22:11Z",
@@ -6969,7 +7019,7 @@
     "https://www.centralbank.ie/docs/default-source/publications/research-technical-papers/sovereign-mkt-discipline-cb-purchases-and-electoral-incentives.pdf": "2026-11-16T15:55:17Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 318,
    "fails": 0,
    "last_error": "",
@@ -6978,7 +7028,7 @@
    "last_new": "2026-11-16T15:55:17Z"
   },
   "czech-national-bank-cnb-working-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.cnb.cz/en/economic-research/research-publications/cnb-working-paper-series/Do-Inequality-and-Fiscal-Redistribution-Matter-When-Credit-Bites-Back/": "2026-11-06T14:22:11Z",
     "https://www.cnb.cz/en/economic-research/research-publications/cnb-working-paper-series/Bounded-Rationality-Monetary-Policy-and-the-Scars-of-Supply-Shocks-00001/": "2026-11-06T14:22:11Z",
@@ -7002,7 +7052,7 @@
     "https://www.cnb.cz/en/economic-research/research-publications/cnb-working-paper-series/Upgrading-the-Czech-National-Banks-Core-Forecasting-Model-g3/": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -7010,7 +7060,7 @@
    "fail_since": ""
   },
   "banco-de-mexico-working-papers-documentos-de-investigacion": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.banxico.org.mx/publications-and-press/banco-de-mexico-working-papers/%7B1DC5023C-F0C1-13D2-62DA-711155D38E79%7D.pdf": "2026-11-06T14:22:11Z",
     "https://www.banxico.org.mx/publications-and-press/banco-de-mexico-working-papers/%7B5A819204-6E8D-DAD0-9328-4D365E654745%7D.pdf": "2026-11-06T14:22:11Z",
@@ -7025,7 +7075,7 @@
     "https://www.banxico.org.mx/publications-and-press/banco-de-mexico-working-papers/%7BE4CD09F8-736F-5DBC-D33D-5F51892F1BC6%7D.pdf": "2026-11-10T14:57:58Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -7034,7 +7084,7 @@
    "last_new": "2026-11-10T14:57:58Z"
   },
   "banco-de-la-republica-borradores-de-economia": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://repositorio.banrep.gov.co/items/bf0c289b-b097-4df8-ae80-736e703bdc09": "2026-11-06T14:22:11Z",
     "https://repositorio.banrep.gov.co/items/6316954f-f114-4cb4-a4de-854980f71caa": "2026-11-06T14:22:11Z",
@@ -7062,7 +7112,7 @@
     "https://repositorio.banrep.gov.co/items/0c5a0a95-63b1-471f-a5f6-6d527eb2e4dc": "2026-12-03T07:35:57Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -7071,7 +7121,7 @@
    "last_new": "2026-12-03T07:35:57Z"
   },
   "banca-d-italia-temi-di-discussione-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1549/index.html": "2026-11-06T14:22:11Z",
     "https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1548/index.html": "2026-11-06T14:22:11Z",
@@ -7082,7 +7132,7 @@
     "https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1550/index.html": "2026-11-17T16:07:27Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 1,
    "fails": 0,
    "last_error": "",
@@ -7091,7 +7141,7 @@
    "last_new": "2026-11-17T16:07:27Z"
   },
   "magyar-nemzeti-bank-mnb-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.mnb.hu/en/publications/studies-publications-statistics/working-papers-1-1/wp-2026-4-lajos-tamas-szabo-almos-telegdy-andras-borsos-upstream-and-downstream-worker-mobility-along-the-supply-chain": "2026-11-06T14:22:11Z",
     "https://www.mnb.hu/en/publications/studies-publications-statistics/working-papers-1-1/wp-2026-3-beata-horvath-tamas-berki-livia-reka-onozo-csanad-temesvari-sentiment-based-financial-stress-index-for-hungary": "2026-11-06T14:22:11Z",
@@ -7195,7 +7245,7 @@
     "https://www.mnb.hu/en/publications/studies-publications-statistics/working-papers-1-1/wp-2009-1-zoltan-reppa-a-joint-macroeconomic-yield-curve-model-for-hungary": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 100,
    "fails": 0,
    "last_error": "",
@@ -7203,7 +7253,7 @@
    "fail_since": ""
   },
   "bank-of-russia-bank-of-russia-working-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.cbr.ru/eng/ec_research/ser/wp_177/": "2026-11-06T14:22:11Z",
     "https://www.cbr.ru/eng/ec_research/ser/wp_176/": "2026-11-06T14:22:11Z",
@@ -7301,7 +7351,7 @@
     "https://www.cbr.ru/eng/ec_research/ser/wp_178/": "2026-11-25T17:18:52Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 94,
    "fails": 0,
    "last_error": "",
@@ -7310,7 +7360,7 @@
    "last_new": "2026-11-25T17:18:52Z"
   },
   "bank-of-thailand-pier-pier-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.pier.or.th/en/dp/266/": "2026-11-06T14:22:11Z",
     "https://www.pier.or.th/en/dp/265/": "2026-11-06T14:22:11Z",
@@ -7324,7 +7374,7 @@
     "https://www.pier.or.th/en/dp/256/": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -7332,7 +7382,7 @@
    "fail_since": ""
   },
   "u-s-census-bureau-center-for-economic-studies-ces-working-pa": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-64.html": "2026-11-06T14:22:11Z",
     "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-63.html": "2026-11-06T14:22:11Z",
@@ -7375,19 +7425,26 @@
     "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-68.html": "2026-11-10T14:57:58Z",
     "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-67.html": "2026-11-10T14:57:58Z",
     "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-66.html": "2026-11-10T14:57:58Z",
-    "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-65.html": "2026-11-10T14:57:58Z"
+    "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-65.html": "2026-11-10T14:57:58Z",
+    "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-77.html": "2026-12-04T14:56:54Z",
+    "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-76.html": "2026-12-04T14:56:54Z",
+    "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-75.html": "2026-12-04T14:56:54Z",
+    "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-74.html": "2026-12-04T14:56:54Z",
+    "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-73.html": "2026-12-04T14:56:54Z",
+    "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-72.html": "2026-12-04T14:56:54Z",
+    "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-71.html": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 36,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-10T14:57:58Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "fhfa-fhfa-staff-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.fhfa.gov/research/papers/wp2502": "2026-11-06T14:22:11Z",
     "https://www.fhfa.gov/research/papers/wp2501": "2026-11-06T14:22:11Z",
@@ -7399,7 +7456,7 @@
     "https://www.fhfa.gov/research/papers/wp2404": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 8,
    "fails": 0,
    "last_error": "",
@@ -7407,7 +7464,7 @@
    "fail_since": ""
   },
   "epa-ncee-working-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.epa.gov/environmental-economics/evidence-how-electronic-reporting-and-automated-auditing-affects-regulatory": "2026-11-06T14:22:11Z",
     "https://www.epa.gov/environmental-economics/tailings-dam-failures-and-natural-hazards-us": "2026-11-06T14:22:11Z",
@@ -7471,7 +7528,7 @@
     "https://www.epa.gov/environmental-economics/working-paper-how-did-air-quality-standards-affect-employment-us-power": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 60,
    "fails": 0,
    "last_error": "",
@@ -7479,7 +7536,7 @@
    "fail_since": ""
   },
   "statistics-norway-ssb-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ssb.no/en/natur-og-miljo/miljoregnskap/artikler/the-pigouvian-principle-with-consumption-taxes": "2026-11-06T14:22:11Z",
     "https://www.ssb.no/en/utenriksokonomi/utenrikshandel/artikler/beyond-constant-markups-identifying-the-export-elasticity-under-strategic-pricing": "2026-11-06T14:22:11Z",
@@ -7498,7 +7555,7 @@
     "https://www.ssb.no/en/inntekt-og-forbruk/inntekt-og-formue/artikler/measuring-long-run-wealth-inequality-empirical-results-for-norway-1912-2019": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 15,
    "fails": 0,
    "last_error": "",
@@ -7506,7 +7563,7 @@
    "fail_since": ""
   },
   "u-s-international-trade-commission-usitc-office-of-economics": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.usitc.gov/sites/default/files/publications/332/working_papers/supply_chain_resilience.pdf": "2026-11-06T14:22:11Z",
     "https://www.usitc.gov/sites/default/files/publications/332/working_papers/wp_posting_ai_paper_ferrantino_yuan_09102026_final.pdf": "2026-11-06T14:22:11Z",
@@ -7526,7 +7583,7 @@
     "https://www.usitc.gov/sites/default/files/publications/332/working_papers/2025_disaggregating_us_labor_statistics_for_the_gtap_computable_general_equilibrium_model.pdf": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 16,
    "fails": 0,
    "last_error": "",
@@ -7534,7 +7591,7 @@
    "fail_since": ""
   },
   "peterson-institute-piie-piie-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.piie.com/publications/working-papers/2026/long-term-projections-world-economy": "2026-11-06T14:22:11Z",
     "https://www.piie.com/publications/working-papers/2026/chinas-economic-security-growth-model-and-implications-us-china": "2026-11-06T14:22:11Z",
@@ -7549,7 +7606,7 @@
     "https://www.piie.com/publications/working-papers/2026/debt-sustainability-and-range-multiple-equilibria": "2026-11-14T13:37:39Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -7558,7 +7615,7 @@
    "last_new": "2026-11-14T13:37:39Z"
   },
   "levy-economics-institute-levy-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.levyinstitute.org/publications/fiscal-stance-and-macroeconomic-stabilization-evidence-from-indian-subnational-governments/": "2026-11-06T14:22:11Z",
     "https://www.levyinstitute.org/publications/finance-capitalist-evolution-and-structural-reform-a-backwards-perspective-on-hyman-p-minsky/": "2026-11-06T14:22:11Z",
@@ -7588,7 +7645,7 @@
     "https://www.levyinstitute.org/publications/the-failure-of-silicon-valley-bank-the-first-banking-crisis-of-the-digital-era/": "2026-12-03T07:35:57Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 23,
    "fails": 0,
    "last_error": "",
@@ -7597,7 +7654,7 @@
    "last_new": "2026-12-03T07:35:57Z"
   },
   "institute-for-new-economic-thinking-inet-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ineteconomics.org/research/research-papers/from-captive-bargaining-to-outside-options-re-anchoring-price-formation-in-us-hospitals": "2026-11-06T14:22:11Z",
     "https://www.ineteconomics.org/research/research-papers/inflation-beyond-borders-a-research-agenda": "2026-11-06T14:22:11Z",
@@ -7617,7 +7674,7 @@
     "https://www.ineteconomics.org/research/research-papers/the-effectiveness-of-federal-support-for-biomedical-research-estimating-the-fraction-of-us-national-institutes-of-health-funding-productively-employed-for-new-drug-approvals": "2026-11-30T19:23:22Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 15,
    "fails": 0,
    "last_error": "",
@@ -7626,7 +7683,7 @@
    "last_new": "2026-11-30T19:23:22Z"
   },
   "niesr-niesr-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://niesr.ac.uk/publications/uk-fiscal-multipliers": "2026-11-06T14:22:11Z",
     "https://niesr.ac.uk/publications/macroeconomic-implications-carbon-taxation-and-revenue-recycling": "2026-11-06T14:22:11Z",
@@ -7640,7 +7697,7 @@
     "https://niesr.ac.uk/publications/liberalisation-and-financial-crises-postwar-oecd": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -7648,7 +7705,7 @@
    "fail_since": ""
   },
   "cpb-netherlands-bureau-for-economic-policy-analysis-cpb-disc": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.cpb.nl/en/publication/time-varying-impact-sectoral-and-aggregate-labor-market-tightness-wage-growth": "2026-11-06T14:22:11Z",
     "https://www.cpb.nl/en/publication/limited-means-limited-care-healthcare-expenditures-financially-constrained-netherlands": "2026-11-06T14:22:11Z",
@@ -7662,7 +7719,7 @@
     "https://www.cpb.nl/en/publication/impact-electric-vehicle-adoption-travel-mode-choices": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -7670,7 +7727,7 @@
    "fail_since": ""
   },
   "feem-feem-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.feem.it/publications/latent-spatial-regimes-in-spatio-temporal-state-space-models-evidence-on-local-price-leadership-in-italian-fuel-markets/": "2026-11-06T14:22:11Z",
     "https://www.feem.it/publications/the-renewable-energy-growth-inequality-emissions-nexus-a-novel-wealth-based-inequality-indicator-and-a-reconsideration-of-the-environmental-kuznets-curve/": "2026-11-06T14:22:11Z",
@@ -7683,19 +7740,20 @@
     "https://www.feem.it/publications/returns-to-green-tasks-in-europe-evidence-from-online-job-vacancies/": "2026-11-06T14:22:11Z",
     "https://www.feem.it/publications/mapping-and-framing-circular-economy-in-the-sixth-assessment-report-of-the-intergovernmental-panel-on-climate-change-a-systematic-text-analysis/": "2026-11-06T14:22:11Z",
     "https://www.feem.it/publications/decarbonization-and-wholesale-price-impacts-of-res-and-bess-incentives-self-financing-modelling-of-fer-x-and-macse-policies-to-2030/": "2026-11-09T16:29:32Z",
-    "https://www.feem.it/publications/distributional-impacts-of-climate-change-between-and-within-european-regions/": "2026-12-03T07:35:57Z"
+    "https://www.feem.it/publications/distributional-impacts-of-climate-change-between-and-within-european-regions/": "2026-12-03T07:35:57Z",
+    "https://www.feem.it/publications/cgeai-making-artificial-intelligence-work-with-a-computable-general-equilibrium-model/": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-12-03T07:35:57Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "cepii-cepii-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.cepii.fr/CEPII/en/publications/wp/abstract.asp?NoDoc=15152": "2026-11-06T14:22:11Z",
     "https://www.cepii.fr/CEPII/en/publications/wp/abstract.asp?NoDoc=15151": "2026-11-06T14:22:11Z",
@@ -7709,15 +7767,15 @@
     "https://www.cepii.fr/CEPII/en/publications/wp/abstract.asp?NoDoc=14943": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-11-30T19:23:22Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
-   "fails": 2,
-   "last_error": "the site answered HTTP 403",
+   "fails": 0,
+   "last_error": "",
    "warned": "",
-   "fail_since": "2026-12-02T02:47:37Z"
+   "fail_since": ""
   },
   "wifo-wifo-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.wifo.ac.at/en/publication/453967/": "2026-11-06T14:22:11Z",
     "https://www.wifo.ac.at/en/publication/453836/": "2026-11-06T14:22:11Z",
@@ -7733,7 +7791,7 @@
     "https://www.wifo.ac.at/en/publication/454661/": "2026-11-20T15:31:43Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -7742,7 +7800,7 @@
    "last_new": "2026-11-20T15:31:43Z"
   },
   "ifn-ifn-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ifn.se/en/publications/working-papers/2026/1572/": "2026-11-06T14:22:11Z",
     "https://www.ifn.se/en/publications/working-papers/2026/1571/": "2026-11-06T14:22:11Z",
@@ -7773,7 +7831,7 @@
     "https://www.ifn.se/en/publications/working-papers/2026/1576/": "2026-11-26T16:59:07Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 24,
    "fails": 0,
    "last_error": "",
@@ -7782,7 +7840,7 @@
    "last_new": "2026-11-26T16:59:07Z"
   },
   "ifau-ifau-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ifau.se/en/Research/Publications/Working-papers/2026/education-providers-take-up-of-government-grants/": "2026-11-06T14:22:11Z",
     "https://www.ifau.se/en/Research/Publications/Working-papers/2026/strictness-in-the-evaluation-of-jobsearch-effort-and-employment-outcomes/": "2026-11-06T14:22:11Z",
@@ -7797,7 +7855,7 @@
     "https://www.ifau.se/en/Research/Publications/Working-papers/2026/surviving-a-layoff/": "2026-11-24T17:52:09Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -7806,7 +7864,7 @@
    "last_new": "2026-11-24T17:52:09Z"
   },
   "esri-ireland-esri-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.esri.ie/publications/assessing-the-impact-of-a-tax-on-household-wealth-in-ireland": "2026-11-06T14:22:11Z",
     "https://www.esri.ie/publications/experimental-evidence-on-heat-pump-and-retrofit-subsidies": "2026-11-06T14:22:11Z",
@@ -7822,7 +7880,7 @@
     "https://www.esri.ie/publications/productivity-housing-output-and-employment-the-scaling-challenge-facing-the": "2026-11-30T19:23:22Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -7831,7 +7889,7 @@
    "last_new": "2026-11-30T19:23:22Z"
   },
   "wiiw-wiiw-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://wiiw.ac.at/fiscal-consequences-of-climate-change-p-7722.html": "2026-11-06T14:22:11Z",
     "https://wiiw.ac.at/uneven-cuts-fiscal-consolidation-and-the-composition-of-government-spending-p-7720.html": "2026-11-06T14:22:11Z",
@@ -7849,7 +7907,7 @@
     "https://wiiw.ac.at/green-job-creation-occupational-structure-and-skills-mismatches-evidence-from-north-macedonia-p-7790.html": "2026-12-03T07:35:57Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -7858,7 +7916,7 @@
    "last_new": "2026-12-03T07:35:57Z"
   },
   "ide-jetro-ide-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ide.go.jp/English/Publish/Reports/Dp/1017.html": "2026-11-06T14:22:11Z",
     "https://www.ide.go.jp/English/Publish/Reports/Dp/1015.html": "2026-11-06T14:22:11Z",
@@ -8835,14 +8893,14 @@
    "first_ok": "2026-11-06T14:22:11Z",
    "last_ok": "2026-11-30T19:23:22Z",
    "last_count": 971,
-   "fails": 2,
+   "fails": 3,
    "last_error": "the site answered HTTP 403",
-   "warned": "",
+   "warned": "2026-12-04T14:56:54Z",
    "fail_since": "2026-12-02T02:47:37Z",
    "last_new": "2026-11-10T14:57:58Z"
   },
   "nipfp-nipfp-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.nipfp.org.in/publication-index-page/working-paper-index-page/artificial-intelligence-and-the-indian-sovereign-yield-curve-empirical-evidence-in-times-of-macroeconomic-turmoil/": "2026-11-06T14:22:11Z",
     "https://www.nipfp.org.in/publication-index-page/working-paper-index-page/credit-constraints-among-unincorporated-enterprises-in-india-an-empirical-investigation-using-unit-level-asuse-data/": "2026-11-06T14:22:11Z",
@@ -8875,7 +8933,7 @@
     "https://www.nipfp.org.in/publication-index-page/working-paper-index-page/social-spending-and-fiscal-policy-in-india-towards-an-alternate-macro-fiscal-framework-integrating-human-development/": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 29,
    "fails": 0,
    "last_error": "",
@@ -8883,7 +8941,7 @@
    "fail_since": ""
   },
   "pide-pide-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://pide.org.pk/research/pakistans-groundwater-crisis-policy-lessons-and-a-framework-for-sustainable-resource-use/": "2026-11-06T14:22:11Z",
     "https://pide.org.pk/research/decoding-joblessness-in-pakistan-a-generational-and-temporal-analysis/": "2026-11-06T14:22:11Z",
@@ -8906,7 +8964,7 @@
     "https://pide.org.pk/research/solar-lighting-grid-access-and-multidimensional-energy-deprivation-in-pakistan/": "2026-12-03T07:35:57Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 16,
    "fails": 0,
    "last_error": "",
@@ -8915,7 +8973,7 @@
    "last_new": "2026-12-03T07:35:57Z"
   },
   "becker-friedman-institute-chicago-bfi-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://bfi.uchicago.edu/working-papers/the-economics-of-transitioning-away-from-fossil-fuels-a-contribution-to-the-cop30-presidency-roadmap/": "2026-11-06T14:22:11Z",
     "https://bfi.uchicago.edu/working-papers/the-price-and-the-quantity-of-bank-money/": "2026-11-06T14:22:11Z",
@@ -8939,7 +8997,7 @@
     "https://bfi.uchicago.edu/working-papers/competitive-effects-of-vertical-integration-under-uncertainty-and-incomplete-insurance/": "2026-12-03T07:35:57Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -8948,7 +9006,7 @@
    "last_new": "2026-12-03T07:35:57Z"
   },
   "pier-penn-pier-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://economics.sas.upenn.edu/pier/working-paper/2026/coverage-guarantees-ambiguity-sets-coherent-decision-making-under": "2026-11-06T14:22:11Z",
     "https://economics.sas.upenn.edu/pier/working-paper/2026/finite-dimensional-approach-optimal-dynamic-information-acquisition": "2026-11-06T14:22:11Z",
@@ -9002,7 +9060,7 @@
     "https://economics.sas.upenn.edu/pier/working-paper/2024/over-and-underreaction-information-belief-updating-cognitive-constraints": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 50,
    "fails": 0,
    "last_error": "",
@@ -9010,7 +9068,7 @@
    "fail_since": ""
   },
   "centre-for-economic-performance-lse-cep-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12690": "2026-11-06T14:22:11Z",
     "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12689": "2026-11-06T14:22:11Z",
@@ -9037,19 +9095,20 @@
     "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12713": "2026-11-19T15:50:48Z",
     "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12722": "2026-11-26T16:59:07Z",
     "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12726": "2026-11-30T19:23:22Z",
-    "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12725": "2026-11-30T19:23:22Z"
+    "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12725": "2026-11-30T19:23:22Z",
+    "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12737": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-30T19:23:22Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "university-of-cambridge-cambridge-working-papers-in-economic": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.econ.cam.ac.uk/publications/cwpe/2685": "2026-11-06T14:22:11Z",
     "https://www.econ.cam.ac.uk/publications/cwpe/2684": "2026-11-06T14:22:11Z",
@@ -9166,7 +9225,7 @@
     "https://www.econ.cam.ac.uk/publications/cwpe/2698": "2026-12-03T07:35:57Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 100,
    "fails": 0,
    "last_error": "",
@@ -9175,7 +9234,7 @@
    "last_new": "2026-12-03T07:35:57Z"
   },
   "university-of-warwick-warwick-economics-research-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1637-harkins.pdf": "2026-11-06T14:22:11Z",
     "https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1638-zhong.pdf": "2026-11-06T14:22:11Z",
@@ -9224,16 +9283,16 @@
     "https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1644-wang-et-al.pdf": "2026-11-24T17:52:09Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-02T02:47:37Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 39,
-   "fails": 1,
-   "last_error": "the site's robots.txt could not be read, so the watcher stays away until a later run",
+   "fails": 0,
+   "last_error": "",
    "warned": "",
-   "fail_since": "2026-12-03T07:35:57Z",
+   "fail_since": "",
    "last_new": "2026-11-24T17:52:09Z"
   },
   "toulouse-school-of-economics-tse-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.tse-fr.eu/publications/working-paper/school-choice-and-educational-inputs-unintended-consequences-targeted": "2026-11-06T14:22:11Z",
     "https://www.tse-fr.eu/publications/working-paper/when-economists-disagree-beliefs-values-and-policy-endorsements": "2026-11-06T14:22:11Z",
@@ -9274,7 +9333,7 @@
     "https://www.tse-fr.eu/publications/working-paper/patent-vouchers-innovation-incentives-theory-and-evidence-europe": "2026-12-03T07:35:57Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 12,
    "fails": 0,
    "last_error": "",
@@ -9283,7 +9342,7 @@
    "last_new": "2026-12-03T07:35:57Z"
   },
   "sciences-po-economics-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://sciencespo.hal.science/hal-05796616": "2026-11-06T14:22:11Z",
     "https://sciencespo.hal.science/hal-05760977": "2026-11-06T14:22:11Z",
@@ -9346,7 +9405,7 @@
     "https://hal-sciencespo.archives-ouvertes.fr/hal-03393113": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 59,
    "fails": 0,
    "last_error": "",
@@ -9354,7 +9413,7 @@
    "fail_since": ""
   },
   "tinbergen-institute-ti-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://tinbergen.nl/discussion-paper/6551/26-090-iii-joint-modeling-of-sectoral-inflation-dynamics-in-eurozone-countries": "2026-11-06T14:22:11Z",
     "https://tinbergen.nl/discussion-paper/6550/26-089-v-age-and-productivity-in-high-skilled-work-goal-scoring-in-the-english-premier-league": "2026-11-06T14:22:11Z",
@@ -9383,19 +9442,22 @@
     "https://tinbergen.nl/discussion-paper/6558/26-097-iii-predicting-inflation-using-observation-driven-neural-network-ensembles": "2026-11-26T16:59:07Z",
     "https://tinbergen.nl/discussion-paper/6557/26-096-iii-economic-tail-risk-dynamics-using-panel-data-and-double-pooling": "2026-11-26T16:59:07Z",
     "https://tinbergen.nl/discussion-paper/6556/26-095-iii-sharpe-ratio-inference-after-machine-learning": "2026-11-26T16:59:07Z",
-    "https://tinbergen.nl/discussion-paper/6559/26-098-iii-a-local-nonparametric-test-for-granger-causality": "2026-11-27T16:44:44Z"
+    "https://tinbergen.nl/discussion-paper/6559/26-098-iii-a-local-nonparametric-test-for-granger-causality": "2026-11-27T16:44:44Z",
+    "https://tinbergen.nl/discussion-paper/6562/26-101-vi-the-productivity-cost-of-sovereign-default": "2026-12-04T14:56:54Z",
+    "https://tinbergen.nl/discussion-paper/6561/26-100-v-compensatory-parental-time-investment-a-survey-experiment-on-beliefs-and-distributional-preferences": "2026-12-04T14:56:54Z",
+    "https://tinbergen.nl/discussion-paper/6560/26-099-vi-banking-crises-in-financial-red-zones-risk-output-losses-and-welfare-costs": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-27T16:44:44Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "unu-merit-maastricht-unu-merit-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://unu-merit.nl/publications/abstract.php?id=10451": "2026-11-06T14:22:11Z",
     "https://unu-merit.nl/publications/abstract.php?id=10444": "2026-11-06T14:22:11Z",
@@ -9414,19 +9476,20 @@
     "https://unu-merit.nl/publications/abstract.php?id=10471": "2026-11-11T14:28:56Z",
     "https://unu-merit.nl/publications/abstract.php?id=10474": "2026-11-20T15:31:43Z",
     "https://unu-merit.nl/publications/abstract.php?id=10473": "2026-11-20T15:31:43Z",
-    "https://unu-merit.nl/publications/abstract.php?id=10475": "2026-11-23T18:18:59Z"
+    "https://unu-merit.nl/publications/abstract.php?id=10475": "2026-11-23T18:18:59Z",
+    "https://unu-merit.nl/publications/abstract.php?id=10478": "2026-12-04T14:56:54Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
-   "last_count": 18,
+   "last_ok": "2026-12-04T14:56:54Z",
+   "last_count": 19,
    "fails": 0,
    "last_error": "",
    "warned": "",
    "fail_since": "",
-   "last_new": "2026-11-23T18:18:59Z"
+   "last_new": "2026-12-04T14:56:54Z"
   },
   "cemfi-madrid-cemfi-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.cemfi.es/ftp/wp/2601.pdf": "2026-11-06T14:22:11Z",
     "https://www.cemfi.es/ftp/wp/2602.pdf": "2026-11-06T14:22:11Z",
@@ -9445,7 +9508,7 @@
     "https://www.cemfi.es/ftp/wp/2616.pdf": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 15,
    "fails": 0,
    "last_error": "",
@@ -9453,7 +9516,7 @@
    "fail_since": ""
   },
   "cer-eth-eth-zurich-cer-eth-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://ethz.ch/content/dam/ethz/special-interest/mtec/cer-eth/cer-eth-dam/documents/working-papers/wp-26-409.pdf": "2026-11-06T14:22:11Z",
     "https://ethz.ch/content/dam/ethz/special-interest/mtec/cer-eth/cer-eth-dam/documents/working-papers/wp-26-408.pdf": "2026-11-06T14:22:11Z",
@@ -9754,7 +9817,7 @@
     "https://ethz.ch/content/dam/ethz/special-interest/mtec/cer-eth/cer-eth-dam/documents/working-papers/wp-26-410.pdf": "2026-12-02T02:47:37Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 297,
    "fails": 0,
    "last_error": "",
@@ -9763,7 +9826,7 @@
    "last_new": "2026-12-02T02:47:37Z"
   },
   "center-for-retirement-research-boston-college-crr-working-pa": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://crr.bc.edu/how-do-medicaid-policies-for-home-and-community-based-services-impact-the-jobs-and-wages-of-the-formal-care-workforce/": "2026-11-06T14:22:11Z",
     "https://crr.bc.edu/how-much-do-older-workers-value-retiree-health-insurance-2/": "2026-11-06T14:22:11Z",
@@ -9780,7 +9843,7 @@
     "https://crr.bc.edu/do-near-retirees-and-retirees-recognize-family-risk-and-are-they-prepared-for-it/": "2026-11-10T14:57:58Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 12,
    "fails": 0,
    "last_error": "",
@@ -9789,7 +9852,7 @@
    "last_new": "2026-11-10T14:57:58Z"
   },
   "irle-berkeley-irle-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://irle.berkeley.edu/publications/working-papers/takeup-and-behavioral-responses-of-expanding-unemployment-assistance/": "2026-11-06T14:22:11Z",
     "https://irle.berkeley.edu/publications/working-papers/how-use-of-ceqa-applied-to-advanced-manufacturing-improves-broad-outcomes/": "2026-11-06T14:22:11Z",
@@ -9801,7 +9864,7 @@
     "https://irle.berkeley.edu/publications/working-papers/restaurant-employment-minimum-wages-and-border-discontinuities/": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 8,
    "fails": 0,
    "last_error": "",
@@ -9809,7 +9872,7 @@
    "fail_since": ""
   },
   "iser-essex-iser-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.iser.essex.ac.uk/research/publications/working-papers/cempa/cempa12-26": "2026-11-06T14:22:11Z",
     "https://www.iser.essex.ac.uk/research/publications/working-papers/iser/2026-05": "2026-11-06T14:22:11Z",
@@ -9820,7 +9883,7 @@
     "https://www.iser.essex.ac.uk/research/publications/working-papers/cempa/cempa13-26": "2026-11-13T14:40:02Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 7,
    "fails": 0,
    "last_error": "",
@@ -9829,7 +9892,7 @@
    "last_new": "2026-11-13T14:40:02Z"
   },
   "centre-for-competition-policy-uea-ccp-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://competitionpolicy.ac.uk/publications/innovation-in-competition-policy-object-or-means/": "2026-11-06T14:22:11Z",
     "https://competitionpolicy.ac.uk/publications/competition-policy-industrial-policy-and-the-allocative-wedge-rebuilding-hungary-s/": "2026-11-06T14:22:11Z",
@@ -9845,7 +9908,7 @@
     "https://competitionpolicy.ac.uk/publications/from-economic-power-to-political-power/": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 12,
    "fails": 0,
    "last_error": "",
@@ -9853,7 +9916,7 @@
    "fail_since": ""
   },
   "cedex-nottingham-cedex-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.nottingham.ac.uk/cedex/news/papers/2026-08.aspx": "2026-11-06T14:22:11Z",
     "https://www.nottingham.ac.uk/cedex/news/papers/2026-07.aspx": "2026-11-06T14:22:11Z",
@@ -10115,7 +10178,7 @@
     "https://www.nottingham.ac.uk/cedex/news/papers/2026-09.aspx": "2026-11-19T15:50:48Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 258,
    "fails": 0,
    "last_error": "",
@@ -10124,7 +10187,7 @@
    "last_new": "2026-11-19T15:50:48Z"
   },
   "crc-tr-224-bonn-and-mannheim-crc-tr-224-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.crctr224.de/research/discussion-papers/archive/dp795": "2026-11-06T14:22:11Z",
     "https://www.crctr224.de/research/discussion-papers/archive/dp794": "2026-11-06T14:22:11Z",
@@ -10934,7 +10997,7 @@
     "https://www.crctr224.de/research/discussion-papers/archive/dp807": "2026-11-30T19:23:22Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 806,
    "fails": 0,
    "last_error": "",
@@ -10943,7 +11006,7 @@
    "last_new": "2026-11-30T19:23:22Z"
   },
   "eu-tax-observatory-eu-tax-observatory-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://taxobservatory.eu/eutax-publication/measurement-matters-how-profit-measurement-affects-profit-shifting/": "2026-11-06T14:22:11Z",
     "https://taxobservatory.eu/eutax-publication/when-bankers-become-informants-behavioral-effects-of-automatic-exchange-of-information/": "2026-11-06T14:22:11Z",
@@ -10955,7 +11018,7 @@
     "https://taxobservatory.eu/eutax-publication/who-owns-offshore-real-estate-evidence-from-dubai/": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 8,
    "fails": 0,
    "last_error": "",
@@ -10963,7 +11026,7 @@
    "fail_since": ""
   },
   "world-inequality-lab-world-inequality-lab-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://wid.world/document/world-inequality-lab-working-paper-2026-20/": "2026-11-06T14:22:11Z",
     "https://wid.world/document/preferences-for-inheritance-taxation-in-europe-experimental-evidence-on-vertical-equity-and-public-debt-world-inequality-lab-working-paper-2026-19/": "2026-11-06T14:22:11Z",
@@ -11222,7 +11285,7 @@
     "https://wid.world/document/the-hidden-great-levelling-subsistence-growth-and-surplus-distribution-world-inequality-lab-working-paper-2026-22/": "2026-11-19T15:50:48Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 255,
    "fails": 0,
    "last_error": "",
@@ -11231,7 +11294,7 @@
    "last_new": "2026-11-19T15:50:48Z"
   },
   "swiss-finance-institute-sfi-research-paper-series": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.sfi.ch/en/publications/n-26-76-greening-for-nature-corporate-financing-responses-to-biodiversity-shocks": "2026-11-06T14:22:11Z",
     "https://www.sfi.ch/en/publications/n-26-75-monetary-policy-uncertainty-and-bank-credit-allocation": "2026-11-06T14:22:11Z",
@@ -11262,7 +11325,7 @@
     "https://www.sfi.ch/en/publications/n-26-77-systemic-risk-without-a-share-price-a-balance-sheet-capital-shortfall-for-european-banks": "2026-11-28T15:37:14Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 15,
    "fails": 0,
    "last_error": "",
@@ -11271,7 +11334,7 @@
    "last_new": "2026-11-28T15:37:14Z"
   },
   "cirje-university-of-tokyo-cirje-f-series-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.cirje.e.u-tokyo.ac.jp/research/dp/2026/2026cf1281ab.html": "2026-11-06T14:22:11Z",
     "https://www.cirje.e.u-tokyo.ac.jp/research/dp/2026/2026cf1280ab.html": "2026-11-06T14:22:11Z",
@@ -11295,7 +11358,7 @@
     "https://www.cirje.e.u-tokyo.ac.jp/research/dp/2026/2026cf1284ab.html": "2026-11-18T15:44:53Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 20,
    "fails": 0,
    "last_error": "",
@@ -11304,7 +11367,7 @@
    "last_new": "2026-11-18T15:44:53Z"
   },
   "institute-of-economic-research-hitotsubashi-ier-discussion-p": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www1.ier.hit-u.ac.jp/wp-content/uploads/2026/09/DPS-A784.pdf": "2026-11-06T14:22:11Z",
     "https://www1.ier.hit-u.ac.jp/wp-content/uploads/2026/09/DPS-A783.pdf": "2026-11-06T14:22:11Z",
@@ -11334,7 +11397,7 @@
     "https://www1.ier.hit-u.ac.jp/wp-content/uploads/2026/11/DPS-A785.pdf": "2026-11-26T16:59:07Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 26,
    "fails": 0,
    "last_error": "",
@@ -11343,7 +11406,7 @@
    "last_new": "2026-11-26T16:59:07Z"
   },
   "iser-osaka-university-iser-discussion-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.iser.osaka-u.ac.jp/static/resources/docs/dp/DP1324.pdf": "2026-11-06T14:22:11Z",
     "https://www.iser.osaka-u.ac.jp/static/resources/docs/dp/DP1323.pdf": "2026-11-06T14:22:11Z",
@@ -11373,16 +11436,16 @@
     "https://www.iser.osaka-u.ac.jp/static/resources/docs/dp/DP1326.pdf": "2026-11-26T16:59:07Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-02T02:47:37Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 26,
-   "fails": 1,
-   "last_error": "the site answered HTTP 403",
+   "fails": 0,
+   "last_error": "",
    "warned": "",
-   "fail_since": "2026-12-03T07:35:57Z",
+   "fail_since": "",
    "last_new": "2026-11-26T16:59:07Z"
   },
   "puc-rio-puc-rio-textos-para-discussao": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.econ.puc-rio.br/texto-para-discussao/?id=101520&tipo=5": "2026-11-06T14:22:11Z",
     "https://www.econ.puc-rio.br/texto-para-discussao/?id=101494&tipo=5": "2026-11-06T14:22:11Z",
@@ -11397,7 +11460,7 @@
     "https://www.econ.puc-rio.br/texto-para-discussao/?id=101616&tipo=5": "2026-11-12T15:21:47Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -11406,7 +11469,7 @@
    "last_new": "2026-11-12T15:21:47Z"
   },
   "cedlas-universidad-nacional-de-la-plata-cedlas-working-paper": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.cedlas.econo.unlp.edu.ar/wp/en/no-385-en/": "2026-11-06T14:22:11Z",
     "https://www.cedlas.econo.unlp.edu.ar/wp/en/no-384-october-2026-jorge-m-aguero-julian-pierino-pedrazzi-viviana-m-e-perego-javier-romero/": "2026-11-06T14:22:11Z",
@@ -11422,7 +11485,7 @@
     "https://www.cedlas.econo.unlp.edu.ar/wp/en/no-387-2/": "2026-12-02T02:47:37Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -11431,7 +11494,7 @@
    "last_new": "2026-12-02T02:47:37Z"
   },
   "pucp-pucp-documentos-de-trabajo-departamento-de-economia": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://departamento-economia.pucp.edu.pe/documentos-de-trabajo/fast-approximate-bayesian-inference-for-heavy-tailed-stochastic-volatility-in-mean-models": "2026-11-06T14:22:11Z",
     "https://departamento-economia.pucp.edu.pe/documentos-de-trabajo/forecasting-perus-gdp-growth-and-inflation-using-tvp-varma-sv-models": "2026-11-06T14:22:11Z",
@@ -11445,7 +11508,7 @@
     "https://departamento-economia.pucp.edu.pe/documentos-de-trabajo/perceptions-of-own-social-class-and-local-affluence-effects-on-preferences-for-redistribution": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 10,
    "fails": 0,
    "last_error": "",
@@ -11453,7 +11516,7 @@
    "fail_since": ""
   },
   "stellenbosch-university-stellenbosch-economic-working-papers": {
-   "last_try": "2026-12-03T07:35:57Z",
+   "last_try": "2026-12-04T14:56:54Z",
    "seen": {
     "https://www.ekon.sun.ac.za/wpapers/2026/wp092026": "2026-11-06T14:22:11Z",
     "https://www.ekon.sun.ac.za/wpapers/2026/wp082026": "2026-11-06T14:22:11Z",
@@ -11466,7 +11529,7 @@
     "https://www.ekon.sun.ac.za/wpapers/2026/wp012026": "2026-11-06T14:22:11Z"
    },
    "first_ok": "2026-11-06T14:22:11Z",
-   "last_ok": "2026-12-03T07:35:57Z",
+   "last_ok": "2026-12-04T14:56:54Z",
    "last_count": 9,
    "fails": 0,
    "last_error": "",
@@ -11475,6 +11538,512 @@
   }
  },
  "items": [
+  {
+   "id": "https://www.ecgi.global/publications/working-papers/the-global-diffusion-of-chapter-11-myths-and-realities",
+   "name": "ECGI",
+   "series": "ECGI Working Papers (Finance; Law)",
+   "title": "The Global Diffusion of Chapter 11: Myths and Realities",
+   "url": "https://www.ecgi.global/publications/working-papers/the-global-diffusion-of-chapter-11-myths-and-realities",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.ecgi.global/publications/working-papers/regulating-the-ranks-how-employment-protection-legislation-shapes-ceo",
+   "name": "ECGI",
+   "series": "ECGI Working Papers (Finance; Law)",
+   "title": "Regulating the Ranks: How Employment Protection Legislation Shapes CEO Compensation",
+   "url": "https://www.ecgi.global/publications/working-papers/regulating-the-ranks-how-employment-protection-legislation-shapes-ceo",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.theigc.org/publications/fast-track-or-dead-end-business-incubators-and-accelerators-east-africa",
+   "name": "International Growth Centre",
+   "series": "IGC Working Papers",
+   "title": "Fast track or dead end? Business incubators and accelerators in East Africa",
+   "url": "https://www.theigc.org/publications/fast-track-or-dead-end-business-incubators-and-accelerators-east-africa",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19144/priced-out-of-parenthood-housing-costs-household-formation-and-fertility-in-spain",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Priced Out of Parenthood: Housing Costs, Household Formation, and Fertility in Spain",
+   "url": "https://www.iza.org/publications/dp/19144/priced-out-of-parenthood-housing-costs-household-formation-and-fertility-in-spain",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19143/female-jobs-and-fertility-long-term-experimental-evidence-from-ethiopian-factories",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Female Jobs and Fertility: Long-Term Experimental Evidence from Ethiopian Factories",
+   "url": "https://www.iza.org/publications/dp/19143/female-jobs-and-fertility-long-term-experimental-evidence-from-ethiopian-factories",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19142/unemployment-insurance-eligibility-and-the-persistence-of-non-employment",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Unemployment Insurance Eligibility and the Persistence of Non-Employment",
+   "url": "https://www.iza.org/publications/dp/19142/unemployment-insurance-eligibility-and-the-persistence-of-non-employment",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19141/electricity-constraints-and-the-timing-magnitude-and-duration-of-ai-driven-economic-growth",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Electricity Constraints and the Timing, Magnitude and Duration of AI-Driven Economic Growth",
+   "url": "https://www.iza.org/publications/dp/19141/electricity-constraints-and-the-timing-magnitude-and-duration-of-ai-driven-economic-growth",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19140/possible-futures-in-sight-disability-service-facilities-and-local-fertility",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Possible Futures in Sight: Disability Service Facilities and Local Fertility",
+   "url": "https://www.iza.org/publications/dp/19140/possible-futures-in-sight-disability-service-facilities-and-local-fertility",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19139/oligopsony-and-minimum-wage-in-frictional-labor-markets",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Oligopsony and Minimum Wage in Frictional Labor Markets",
+   "url": "https://www.iza.org/publications/dp/19139/oligopsony-and-minimum-wage-in-frictional-labor-markets",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19138/what-do-individual-pisa-scores-predict",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "What Do Individual PISA Scores Predict?",
+   "url": "https://www.iza.org/publications/dp/19138/what-do-individual-pisa-scores-predict",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19137/following-split-off-households-in-panel-surveys-helps-measure-poverty-exits-correctly",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Following Split-off Households in Panel Surveys Helps Measure Poverty Exits Correctly",
+   "url": "https://www.iza.org/publications/dp/19137/following-split-off-households-in-panel-surveys-helps-measure-poverty-exits-correctly",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19136/the-scars-of-exclusion-state-discrimination-in-childhood-and-ethnic-divisions-in-africa",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "The Scars of Exclusion: State Discrimination in Childhood and Ethnic Divisions in Africa",
+   "url": "https://www.iza.org/publications/dp/19136/the-scars-of-exclusion-state-discrimination-in-childhood-and-ethnic-divisions-in-africa",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19135/quantile-regression-with-selection-and-endogeneity",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Quantile Regression with Selection and Endogeneity",
+   "url": "https://www.iza.org/publications/dp/19135/quantile-regression-with-selection-and-endogeneity",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19134/the-covid-19-pandemic-and-the-mental-health-of-asians-in-the-united-states",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "The COVID-19 Pandemic and the Mental Health of Asians in the United States",
+   "url": "https://www.iza.org/publications/dp/19134/the-covid-19-pandemic-and-the-mental-health-of-asians-in-the-united-states",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19133/management-delegation-under-monopsony-power",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Management Delegation under Monopsony Power",
+   "url": "https://www.iza.org/publications/dp/19133/management-delegation-under-monopsony-power",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19132/revealed-ambition-and-the-transition-through-education",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Revealed Ambition and the Transition through Education",
+   "url": "https://www.iza.org/publications/dp/19132/revealed-ambition-and-the-transition-through-education",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19131/nursery-school-subsidies-for-particularly-young-children-impacts-on-maternal-labor-market-and-fertility-outcomes",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Nursery School Subsidies for Particularly Young Children: Impacts on Maternal Labor Market and Fertility Outcomes",
+   "url": "https://www.iza.org/publications/dp/19131/nursery-school-subsidies-for-particularly-young-children-impacts-on-maternal-labor-market-and-fertility-outcomes",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19130/should-i-stay-or-should-i-go-the-unintended-consequences-of-pay-gap-transparency-on-female-workers",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Should I Stay or Should I Go? The Unintended Consequences of Pay Gap Transparency on Female Workers",
+   "url": "https://www.iza.org/publications/dp/19130/should-i-stay-or-should-i-go-the-unintended-consequences-of-pay-gap-transparency-on-female-workers",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19129/equal-leave-unequal-parenthood-paternity-leave-reforms-fertility-and-parents-employment-in-spain",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Equal Leave, Unequal Parenthood: Paternity Leave Reforms, Fertility and Parents' Employment in Spain",
+   "url": "https://www.iza.org/publications/dp/19129/equal-leave-unequal-parenthood-paternity-leave-reforms-fertility-and-parents-employment-in-spain",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19128/recruiting-better-teachers-evidence-from-a-higher-education-reform-in-chile",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Recruiting Better Teachers? Evidence from a Higher Education Reform in Chile",
+   "url": "https://www.iza.org/publications/dp/19128/recruiting-better-teachers-evidence-from-a-higher-education-reform-in-chile",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19127/restrictions-on-daily-life-and-the-subjective-well-being-of-higher-education-students-during-the-covid-19-pandemic",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Restrictions on Daily Life and the Subjective Well-Being of Higher Education Students during the COVID-19 Pandemic",
+   "url": "https://www.iza.org/publications/dp/19127/restrictions-on-daily-life-and-the-subjective-well-being-of-higher-education-students-during-the-covid-19-pandemic",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19126/teachers-trained-in-ai-are-more-likely-to-use-it-and-for-more-tasks",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Teachers Trained in AI Are More Likely to Use It and for More Tasks",
+   "url": "https://www.iza.org/publications/dp/19126/teachers-trained-in-ai-are-more-likely-to-use-it-and-for-more-tasks",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19125/financial-protection-and-borrowing-responses-to-health-shocks-evidence-from-the-ges-program-in-chile",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Financial Protection and Borrowing Responses to Health Shocks: Evidence from the GES Program in Chile",
+   "url": "https://www.iza.org/publications/dp/19125/financial-protection-and-borrowing-responses-to-health-shocks-evidence-from-the-ges-program-in-chile",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19124/still-growing-together-the-spatial-distribution-and-industrial-composition-of-us-county-gdp-since-1870",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Still Growing Together? The Spatial Distribution and Industrial Composition of U.S. County GDP since 1870",
+   "url": "https://www.iza.org/publications/dp/19124/still-growing-together-the-spatial-distribution-and-industrial-composition-of-us-county-gdp-since-1870",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19123/the-social-and-statistical-construction-of-race",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "The Social and Statistical Construction of Race",
+   "url": "https://www.iza.org/publications/dp/19123/the-social-and-statistical-construction-of-race",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19122/the-labor-market-impact-of-immigration-in-europe-sorting-self-selection-and-inequality",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "The Labor Market Impact of Immigration in Europe: Sorting, Self-Selection, and Inequality",
+   "url": "https://www.iza.org/publications/dp/19122/the-labor-market-impact-of-immigration-in-europe-sorting-self-selection-and-inequality",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19121/what-would-jeeves-do-inflation-expectations-ai-advice-and-household-spending",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending",
+   "url": "https://www.iza.org/publications/dp/19121/what-would-jeeves-do-inflation-expectations-ai-advice-and-household-spending",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19120/ai-in-high-tech-manufacturing-firm-level-evidence-from-a-multi-plant-rollout",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "AI in High-Tech Manufacturing: Firm-Level Evidence from a Multi-Plant Rollout",
+   "url": "https://www.iza.org/publications/dp/19120/ai-in-high-tech-manufacturing-firm-level-evidence-from-a-multi-plant-rollout",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19119/when-pay-gaps-hurt-between-industry-wage-inequality-morbidity-and-hispanic-community-context-in-texas-counties",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "When Pay Gaps Hurt: Between-Industry Wage Inequality, Morbidity, and Hispanic Community Context in Texas Counties",
+   "url": "https://www.iza.org/publications/dp/19119/when-pay-gaps-hurt-between-industry-wage-inequality-morbidity-and-hispanic-community-context-in-texas-counties",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19118/like-parent-like-child-intergenerational-occupational-persistence-in-31-countries",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Like Parent, Like Child? Intergenerational Occupational Persistence in 31 Countries",
+   "url": "https://www.iza.org/publications/dp/19118/like-parent-like-child-intergenerational-occupational-persistence-in-31-countries",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19117/schumpeter-and-samuelson-revisited-swedens-capitalist-reversal-and-the-post-2008-mixed-economy",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Schumpeter and Samuelson Revisited: Sweden’s Capitalist Reversal and the Post-2008 Mixed Economy",
+   "url": "https://www.iza.org/publications/dp/19117/schumpeter-and-samuelson-revisited-swedens-capitalist-reversal-and-the-post-2008-mixed-economy",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19116/the-kids-are-alright-child-migrants-and-wage-gaps-within-gender-and-ethnicity-groups-in-the-uk",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "The Kids Are Alright: Child Migrants and Wage Gaps within Gender and Ethnicity Groups in the UK",
+   "url": "https://www.iza.org/publications/dp/19116/the-kids-are-alright-child-migrants-and-wage-gaps-within-gender-and-ethnicity-groups-in-the-uk",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19115/appropriate-outfit-a-systematic-review-of-clothing-and-career-outcomes",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Appropriate (Out)fit? A Systematic Review of Clothing and Career Outcomes",
+   "url": "https://www.iza.org/publications/dp/19115/appropriate-outfit-a-systematic-review-of-clothing-and-career-outcomes",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.iza.org/publications/dp/19114/lorenz-regression-analysis-of-inequality-of-opportunity-and-explained-inequality",
+   "name": "IZA",
+   "series": "IZA Discussion Papers",
+   "title": "Lorenz Regression Analysis of Inequality of Opportunity and Explained Inequality",
+   "url": "https://www.iza.org/publications/dp/19114/lorenz-regression-analysis-of-inequality-of-opportunity-and-explained-inequality",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://scioteca.caf.com/handle/123456789/2759",
+   "name": "CAF",
+   "series": "CAF Working Papers",
+   "title": "Beyond Agriculture: New Trade Opportunities under the EU- Mercosur Agreement",
+   "url": "https://scioteca.caf.com/handle/123456789/2759",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149468",
+   "name": "European Commission (JRC)",
+   "series": "JRC working paper series",
+   "title": "From frontier research to innovation: Evidence from ERC Proof of Concept grants",
+   "url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC149468",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://hdl.handle.net/10568/186834",
+   "name": "IFPRI",
+   "series": "IFPRI Discussion Papers",
+   "title": "Modelling the food security impacts of El Niño in Africa: A diet-cost and affordability framework with case studies of Ethiopia and Malawi",
+   "url": "https://hdl.handle.net/10568/186834",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.banque-france.fr/en/publications-and-statistics/publications/inflation-uncertainty-amplifier",
+   "name": "Banque de France",
+   "series": "Working Papers",
+   "title": "The Inflation Uncertainty Amplifier",
+   "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/inflation-uncertainty-amplifier",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.banque-france.fr/en/publications-and-statistics/publications/who-pays-when-intergenerational-incidence-green-transition",
+   "name": "Banque de France",
+   "series": "Working Papers",
+   "title": "Who Pays When? The Intergenerational Incidence of the Green Transition",
+   "url": "https://www.banque-france.fr/en/publications-and-statistics/publications/who-pays-when-intergenerational-incidence-green-transition",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-287.html",
+   "name": "Oesterreichische Nationalbank",
+   "series": "OeNB Working Papers",
+   "title": "The Macroeconomic and Distributional Consequences of Fiscal Policy in a Small-Open Economy: The Case of Austria",
+   "url": "https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-287.html",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+   "name": "Bank of Japan",
+   "series": "BOJ Working Paper Series",
+   "title": "Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
+   "url": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-77.html",
+   "name": "U.S. Census Bureau",
+   "series": "Center for Economic Studies (CES) Working Papers",
+   "title": "Building a Linked RAPIDS–Administrative Data Infrastructure",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-77.html",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-76.html",
+   "name": "U.S. Census Bureau",
+   "series": "Center for Economic Studies (CES) Working Papers",
+   "title": "From Career Path to Career Plinko",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-76.html",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-75.html",
+   "name": "U.S. Census Bureau",
+   "series": "Center for Economic Studies (CES) Working Papers",
+   "title": "Intergenerational Effects of Foreclosure",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-75.html",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-74.html",
+   "name": "U.S. Census Bureau",
+   "series": "Center for Economic Studies (CES) Working Papers",
+   "title": "The Long-Term Effects of the Requirements for Limited ...",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-74.html",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-73.html",
+   "name": "U.S. Census Bureau",
+   "series": "Center for Economic Studies (CES) Working Papers",
+   "title": "Weighting Design for Monthly ACS Estimates",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-73.html",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-72.html",
+   "name": "U.S. Census Bureau",
+   "series": "Center for Economic Studies (CES) Working Papers",
+   "title": "SNAP Access and Educational Decisions",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-72.html",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-71.html",
+   "name": "U.S. Census Bureau",
+   "series": "Center for Economic Studies (CES) Working Papers",
+   "title": "Are Charitable People More Likely to Respond to Surveys?",
+   "url": "https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-71.html",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.feem.it/publications/cgeai-making-artificial-intelligence-work-with-a-computable-general-equilibrium-model/",
+   "name": "FEEM",
+   "series": "FEEM Working Papers",
+   "title": "CGE+AI: Making Artificial Intelligence Work with a Computable General Equilibrium Model",
+   "url": "https://www.feem.it/publications/cgeai-making-artificial-intelligence-work-with-a-computable-general-equilibrium-model/",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "urn:econ-paper-watcher:warning:ide-jetro-ide-discussion-papers:2026-12-04",
+   "kind": "warning",
+   "name": "New economics working papers: econ-paper-watcher",
+   "series": "",
+   "title": "IDE-JETRO has failed 3 runs in a row: the site answered HTTP 403",
+   "summary": "Its recipe in sources.toml probably needs fixing; see the README.",
+   "url": "https://www.ide.go.jp/English/Publish/Reports/Dp.html",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.rfberlin.com/network-paper/pension-incentives-mothers-labor-supply-and-the-gender-gap-in-old-age-income/",
+   "name": "CReAM (UCL)",
+   "series": "CReAM Discussion Papers",
+   "title": "Pension Incentives, Mothers’ Labor Supply, and the Gender Gap in Old-Age Income",
+   "url": "https://www.rfberlin.com/network-paper/pension-incentives-mothers-labor-supply-and-the-gender-gap-in-old-age-income/",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.rfberlin.com/network-paper/oligopsony-and-minimum-wage-in-frictional-labor-markets/",
+   "name": "CReAM (UCL)",
+   "series": "CReAM Discussion Papers",
+   "title": "Oligopsony and Minimum Wage in Frictional Labor Markets",
+   "url": "https://www.rfberlin.com/network-paper/oligopsony-and-minimum-wage-in-frictional-labor-markets/",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.rfberlin.com/network-paper/revealed-ambition-and-the-transition-through-education/",
+   "name": "CReAM (UCL)",
+   "series": "CReAM Discussion Papers",
+   "title": "Revealed Ambition and the Transition through Education",
+   "url": "https://www.rfberlin.com/network-paper/revealed-ambition-and-the-transition-through-education/",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.rfberlin.com/network-paper/rescue-on-stage-border-enforcement-and-public-attention-in-the-mediterranean-sea/",
+   "name": "CReAM (UCL)",
+   "series": "CReAM Discussion Papers",
+   "title": "Rescue on Stage: Border Enforcement and Public Attention in the Mediterranean Sea",
+   "url": "https://www.rfberlin.com/network-paper/rescue-on-stage-border-enforcement-and-public-attention-in-the-mediterranean-sea/",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.rfberlin.com/network-paper/live-longer-and-healthier-impact-of-pension-income-for-low-income-retirees/",
+   "name": "CReAM (UCL)",
+   "series": "CReAM Discussion Papers",
+   "title": "Live Longer and Healthier: Impact of Pension Income for Low-Income Retirees",
+   "url": "https://www.rfberlin.com/network-paper/live-longer-and-healthier-impact-of-pension-income-for-low-income-retirees/",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.rfberlin.com/network-paper/social-pensions-and-intimate-partner-violence-against-older-women/",
+   "name": "CReAM (UCL)",
+   "series": "CReAM Discussion Papers",
+   "title": "Social Pensions and Intimate Partner Violence against Older Women",
+   "url": "https://www.rfberlin.com/network-paper/social-pensions-and-intimate-partner-violence-against-older-women/",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://www.rfberlin.com/network-paper/the-third-great-transition-from-human-bound-to-autonomous-ai-driven-innovation/",
+   "name": "CReAM (UCL)",
+   "series": "CReAM Discussion Papers",
+   "title": "The Third Great Transition: From Human-Bound to Autonomous AI-Driven Innovation",
+   "url": "https://www.rfberlin.com/network-paper/the-third-great-transition-from-human-bound-to-autonomous-ai-driven-innovation/",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781959",
+   "name": "Pension Research Council (Wharton)",
+   "series": "PRC Working Papers",
+   "title": "Who Pays for Late-Life Expense Shocks? Household Savings and Public Insurance in Retirement",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7781959",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12737",
+   "name": "Centre for Economic Performance (LSE)",
+   "series": "CEP Discussion Papers",
+   "title": "Should I stay or should I go? The unintended consequences of pay gap transparency on female workers",
+   "url": "https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12737",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://tinbergen.nl/discussion-paper/6562/26-101-vi-the-productivity-cost-of-sovereign-default",
+   "name": "Tinbergen Institute",
+   "series": "TI Discussion Papers",
+   "title": "The Productivity Cost of Sovereign Default",
+   "url": "https://tinbergen.nl/discussion-paper/6562/26-101-vi-the-productivity-cost-of-sovereign-default",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://tinbergen.nl/discussion-paper/6561/26-100-v-compensatory-parental-time-investment-a-survey-experiment-on-beliefs-and-distributional-preferences",
+   "name": "Tinbergen Institute",
+   "series": "TI Discussion Papers",
+   "title": "Compensatory Parental Time Investment: A Survey Experiment on Beliefs and Distributional Preferences",
+   "url": "https://tinbergen.nl/discussion-paper/6561/26-100-v-compensatory-parental-time-investment-a-survey-experiment-on-beliefs-and-distributional-preferences",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://tinbergen.nl/discussion-paper/6560/26-099-vi-banking-crises-in-financial-red-zones-risk-output-losses-and-welfare-costs",
+   "name": "Tinbergen Institute",
+   "series": "TI Discussion Papers",
+   "title": "Banking Crises in Financial Red-zones: Risk, Output Losses, and Welfare Costs",
+   "url": "https://tinbergen.nl/discussion-paper/6560/26-099-vi-banking-crises-in-financial-red-zones-risk-output-losses-and-welfare-costs",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
+  {
+   "id": "https://unu-merit.nl/publications/abstract.php?id=10478",
+   "name": "UNU-MERIT (Maastricht)",
+   "series": "UNU-MERIT Working Papers",
+   "title": "Women’s decision-making as the missing link between social protection and nutritional outcomes: a systematic literature review",
+   "url": "https://unu-merit.nl/publications/abstract.php?id=10478",
+   "first_seen": "2026-12-04T14:56:54Z"
+  },
   {
    "id": "https://www.ecgi.global/publications/working-papers/the-enduring-relevance-of-the-controlling-minority-shareholder-in",
    "name": "ECGI",
@@ -13380,511 +13949,7 @@
    "summary": "Its recipe in sources.toml probably needs fixing; see the README.",
    "url": "https://www.fedesarrollo.org.co/p/publicaciones/documentos-de-trabajo",
    "first_seen": "2026-11-14T13:37:39Z"
-  },
-  {
-   "id": "https://www.piie.com/publications/working-papers/2026/debt-sustainability-and-range-multiple-equilibria",
-   "name": "Peterson Institute (PIIE)",
-   "series": "PIIE Working Papers",
-   "title": "Debt sustainability and the range of multiple equilibria",
-   "url": "https://www.piie.com/publications/working-papers/2026/debt-sustainability-and-range-multiple-equilibria",
-   "first_seen": "2026-11-14T13:37:39Z"
-  },
-  {
-   "id": "https://www.rfberlin.com/network-paper/locked-in-by-generosity-place-based-unemployment-insurance-and-the-spatial-allocation-of-labor/",
-   "name": "CReAM (UCL)",
-   "series": "CReAM Discussion Papers",
-   "title": "Locked In by Generosity: Place-Based Unemployment Insurance and the Spatial Allocation of Labor",
-   "url": "https://www.rfberlin.com/network-paper/locked-in-by-generosity-place-based-unemployment-insurance-and-the-spatial-allocation-of-labor/",
-   "first_seen": "2026-11-14T13:37:39Z"
-  },
-  {
-   "id": "https://www.rfberlin.com/network-paper/does-pension-coverage-predict-fertility-international-evidence-from-ols-fixed-effects-and-machine-learning-random-forests/",
-   "name": "CReAM (UCL)",
-   "series": "CReAM Discussion Papers",
-   "title": "Does Pension Coverage Predict Fertility? International Evidence From OLS, Fixed Effects and Machine Learning Random Forests",
-   "url": "https://www.rfberlin.com/network-paper/does-pension-coverage-predict-fertility-international-evidence-from-ols-fixed-effects-and-machine-learning-random-forests/",
-   "first_seen": "2026-11-14T13:37:39Z"
-  },
-  {
-   "id": "https://www.rfberlin.com/network-paper/job-sorting-and-the-labor-market-effects-of-a-criminal-record/",
-   "name": "CReAM (UCL)",
-   "series": "CReAM Discussion Papers",
-   "title": "Job Sorting and the Labor Market Effects of a Criminal Record",
-   "url": "https://www.rfberlin.com/network-paper/job-sorting-and-the-labor-market-effects-of-a-criminal-record/",
-   "first_seen": "2026-11-14T13:37:39Z"
-  },
-  {
-   "id": "https://www.tse-fr.eu/publications/working-paper/clustered-inference-dyadic-data-dependent-latent-positions",
-   "name": "Toulouse School of Economics",
-   "series": "TSE Working Papers",
-   "title": "Clustered Inference for Dyadic Data with Dependent Latent Positions",
-   "url": "https://www.tse-fr.eu/publications/working-paper/clustered-inference-dyadic-data-dependent-latent-positions",
-   "first_seen": "2026-11-14T13:37:39Z"
-  },
-  {
-   "id": "https://www.tse-fr.eu/publications/working-paper/opinions-evidence-dynamic-information-quality-and-source-familiarity",
-   "name": "Toulouse School of Economics",
-   "series": "TSE Working Papers",
-   "title": "Opinions Before Evidence: Dynamic Information Quality and Source Familiarity",
-   "url": "https://www.tse-fr.eu/publications/working-paper/opinions-evidence-dynamic-information-quality-and-source-familiarity",
-   "first_seen": "2026-11-14T13:37:39Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19091/advancing-the-study-of-economic-exploitation-and-inequality-introducing-a-new-scholarly-forum",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Advancing the Study of Economic Exploitation and Inequality: Introducing a New Scholarly Forum",
-   "url": "https://www.iza.org/publications/dp/19091/advancing-the-study-of-economic-exploitation-and-inequality-introducing-a-new-scholarly-forum",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19090/paying-for-care-household-budgets-and-domestic-care-in-italy",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Paying for Care: Household Budgets and Domestic Care in Italy",
-   "url": "https://www.iza.org/publications/dp/19090/paying-for-care-household-budgets-and-domestic-care-in-italy",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19089/delegation-and-childrens-decision-making-evidence-from-thailand",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Delegation and Children’s Decision-Making: Evidence from Thailand",
-   "url": "https://www.iza.org/publications/dp/19089/delegation-and-childrens-decision-making-evidence-from-thailand",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19088/how-temporary-cash-transfers-affect-household-finances",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "How Temporary Cash Transfers Affect Household Finances",
-   "url": "https://www.iza.org/publications/dp/19088/how-temporary-cash-transfers-affect-household-finances",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19087/preconception-medicaid-and-maternal-and-infant-health-evidence-from-linked-administrative-data",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Preconception Medicaid and Maternal and Infant Health: Evidence from Linked Administrative Data",
-   "url": "https://www.iza.org/publications/dp/19087/preconception-medicaid-and-maternal-and-infant-health-evidence-from-linked-administrative-data",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19086/education-providers-take-up-of-government-grants-evidence-from-a-grant-allocation-discontinuity",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Education Providers’ Take-Up of Government Grants: Evidence from a Grant Allocation Discontinuity",
-   "url": "https://www.iza.org/publications/dp/19086/education-providers-take-up-of-government-grants-evidence-from-a-grant-allocation-discontinuity",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19085/precautionary-mismatch",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Precautionary Mismatch",
-   "url": "https://www.iza.org/publications/dp/19085/precautionary-mismatch",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19081/the-effects-of-coerced-sterilization-evidence-from-native-american-women",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "The Effects of Coerced Sterilization: Evidence from Native American Women",
-   "url": "https://www.iza.org/publications/dp/19081/the-effects-of-coerced-sterilization-evidence-from-native-american-women",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://hdl.handle.net/10568/186501",
-   "name": "IFPRI",
-   "series": "IFPRI Discussion Papers",
-   "title": "Food subsidies in a transforming economy: Welfare and dietary implications of India's Public Distribution System",
-   "url": "https://hdl.handle.net/10568/186501",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://hdl.handle.net/10568/186500",
-   "name": "IFPRI",
-   "series": "IFPRI Discussion Papers",
-   "title": "Importance of land tenure for agricultural development: A review",
-   "url": "https://hdl.handle.net/10568/186500",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.productivity.ac.uk/research/strategic-autonomy-and-supply-vulnerability-mapping-and-assessing-critical-dependencies-in-eu-ecosystems/",
-   "name": "The Productivity Institute",
-   "series": "TPI Working Papers",
-   "title": "Strategic Autonomy and Supply Vulnerability: Mapping and Assessing Critical Dependencies in EU Ecosystems",
-   "url": "https://www.productivity.ac.uk/research/strategic-autonomy-and-supply-vulnerability-mapping-and-assessing-critical-dependencies-in-eu-ecosystems/",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.productivity.ac.uk/research/jumping-the-ladder-the-role-of-technological-exploration-and-green-innovation-in-shaping-regional-productivity/",
-   "name": "The Productivity Institute",
-   "series": "TPI Working Papers",
-   "title": "Jumping the Ladder: The role of Technological Exploration and Green Innovation in shaping Regional Productivity",
-   "url": "https://www.productivity.ac.uk/research/jumping-the-ladder-the-role-of-technological-exploration-and-green-innovation-in-shaping-regional-productivity/",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.rfberlin.com/network-paper/labour-market-power-automation-and-welfare/",
-   "name": "CReAM (UCL)",
-   "series": "CReAM Discussion Papers",
-   "title": "Labour Market Power, Automation and Welfare",
-   "url": "https://www.rfberlin.com/network-paper/labour-market-power-automation-and-welfare/",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.rfberlin.com/network-paper/how-do-top-earners-respond-to-taxation-own-and-cross-tax-base-responses-efficiency-and-inequality/",
-   "name": "CReAM (UCL)",
-   "series": "CReAM Discussion Papers",
-   "title": "How do Top Earners Respond to Taxation? Own- and Cross-Tax Base Responses, Efficiency, and Inequality",
-   "url": "https://www.rfberlin.com/network-paper/how-do-top-earners-respond-to-taxation-own-and-cross-tax-base-responses-efficiency-and-inequality/",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.york.ac.uk/media/che/documents/papers/researchpapers/RP204%20Formatted%2012-11-26.pdf",
-   "name": "Centre for Health Economics (York)",
-   "series": "CHE Research Papers",
-   "title": "Private ownership and hospital efficiency. Santiago Palacio-Ciro, Luigi Siciliani, Peter Sivey",
-   "url": "https://www.york.ac.uk/media/che/documents/papers/researchpapers/RP204%20Formatted%2012-11-26.pdf",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://opensaldru.uct.ac.za/handle/11090/1067",
-   "name": "SALDRU (University of Cape Town)",
-   "series": "SALDRU Working Papers",
-   "title": "Gender Disparities in Leisure Time Consumption: Evidence from a Time Use Survey in Kenya",
-   "url": "https://opensaldru.uct.ac.za/handle/11090/1067",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://opensaldru.uct.ac.za/handle/11090/1066",
-   "name": "SALDRU (University of Cape Town)",
-   "series": "SALDRU Working Papers",
-   "title": "Developing a local measure of inequality",
-   "url": "https://opensaldru.uct.ac.za/handle/11090/1066",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.tse-fr.eu/publications/working-paper/diagnostic-feedback-under-hidden-task-difficulty",
-   "name": "Toulouse School of Economics",
-   "series": "TSE Working Papers",
-   "title": "Diagnostic Feedback under Hidden Task Difficulty",
-   "url": "https://www.tse-fr.eu/publications/working-paper/diagnostic-feedback-under-hidden-task-difficulty",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.tse-fr.eu/publications/working-paper/verified-reassurance-and-conflict-cycles",
-   "name": "Toulouse School of Economics",
-   "series": "TSE Working Papers",
-   "title": "Verified Reassurance and Conflict Cycles",
-   "url": "https://www.tse-fr.eu/publications/working-paper/verified-reassurance-and-conflict-cycles",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.tse-fr.eu/publications/working-paper/government-reputation-and-fiscal-capacity",
-   "name": "Toulouse School of Economics",
-   "series": "TSE Working Papers",
-   "title": "Government Reputation and Fiscal Capacity",
-   "url": "https://www.tse-fr.eu/publications/working-paper/government-reputation-and-fiscal-capacity",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.tse-fr.eu/publications/working-paper/anonymous-accountability",
-   "name": "Toulouse School of Economics",
-   "series": "TSE Working Papers",
-   "title": "Anonymous Accountability",
-   "url": "https://www.tse-fr.eu/publications/working-paper/anonymous-accountability",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.tse-fr.eu/publications/working-paper/who-enters-record-paywalls-contributor-selection-and-social-learning",
-   "name": "Toulouse School of Economics",
-   "series": "TSE Working Papers",
-   "title": "Who Enters the Record? Paywalls, Contributor Selection, and Social Learning",
-   "url": "https://www.tse-fr.eu/publications/working-paper/who-enters-record-paywalls-contributor-selection-and-social-learning",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.tse-fr.eu/publications/working-paper/hidden-eligibility-and-credibility-adoption",
-   "name": "Toulouse School of Economics",
-   "series": "TSE Working Papers",
-   "title": "Hidden Eligibility and the Credibility of Adoption",
-   "url": "https://www.tse-fr.eu/publications/working-paper/hidden-eligibility-and-credibility-adoption",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.tse-fr.eu/publications/working-paper/optimal-contracts-under-moral-hazard-adverse-selection-and-limited",
-   "name": "Toulouse School of Economics",
-   "series": "TSE Working Papers",
-   "title": "Optimal Contracts under Moral Hazard, Adverse Selection and Limited Liability",
-   "url": "https://www.tse-fr.eu/publications/working-paper/optimal-contracts-under-moral-hazard-adverse-selection-and-limited",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://tinbergen.nl/discussion-paper/6552/26-091-iii-the-time-varying-impact-of-sectoral-and-aggregate-labor-market-tightness-on-wage-growth",
-   "name": "Tinbergen Institute",
-   "series": "TI Discussion Papers",
-   "title": "The Time-Varying Impact of Sectoral and Aggregate Labor Market Tightness on Wage Growth",
-   "url": "https://tinbergen.nl/discussion-paper/6552/26-091-iii-the-time-varying-impact-of-sectoral-and-aggregate-labor-market-tightness-on-wage-growth",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.iser.essex.ac.uk/research/publications/working-papers/cempa/cempa13-26",
-   "name": "ISER (Essex)",
-   "series": "ISER Working Papers",
-   "title": "The 2026 Budget Statement: Fiscal and Distributional Effects – UKMOD Projections",
-   "url": "https://www.iser.essex.ac.uk/research/publications/working-papers/cempa/cempa13-26",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://wid.world/document/local-political-effects-of-perus-land-reform-world-inequality-lab-working-paper-2026-21/",
-   "name": "World Inequality Lab",
-   "series": "World Inequality Lab Working Papers",
-   "title": "Land Without Masters Local Political Effects of Peru’s Land Reform",
-   "url": "https://wid.world/document/local-political-effects-of-perus-land-reform-world-inequality-lab-working-paper-2026-21/",
-   "first_seen": "2026-11-13T14:40:02Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19084/economics-of-mental-health",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Economics of Mental Health",
-   "url": "https://www.iza.org/publications/dp/19084/economics-of-mental-health",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19083/time-money-and-infant-health-the-consequences-of-paid-parental-leave",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Time, Money, and Infant Health: The Consequences of Paid Parental Leave",
-   "url": "https://www.iza.org/publications/dp/19083/time-money-and-infant-health-the-consequences-of-paid-parental-leave",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19082/does-pension-coverage-predict-fertility-international-evidence-from-ols-fixed-effects-and-machine-learning-random-forests",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Does Pension Coverage Predict Fertility? International Evidence from OLS, Fixed Effects and Machine Learning Random Forests",
-   "url": "https://www.iza.org/publications/dp/19082/does-pension-coverage-predict-fertility-international-evidence-from-ols-fixed-effects-and-machine-learning-random-forests",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19080/taxing-high-skill-immigration-fundamental-problems-in-evaluating-immigrant-native-wage-gaps-and-the-h-1b-visa-tax",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Taxing High-Skill Immigration: Fundamental Problems in Evaluating Immigrant-Native Wage Gaps and the H-1B Visa Tax",
-   "url": "https://www.iza.org/publications/dp/19080/taxing-high-skill-immigration-fundamental-problems-in-evaluating-immigrant-native-wage-gaps-and-the-h-1b-visa-tax",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19079/language-match-is-fixed-language-understanding-can-be-built-rethinking-home-language-instruction-in-sub-saharan-africa",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Language Match Is Fixed, Language Understanding Can Be Built: Rethinking Home Language Instruction in Sub-Saharan Africa",
-   "url": "https://www.iza.org/publications/dp/19079/language-match-is-fixed-language-understanding-can-be-built-rethinking-home-language-instruction-in-sub-saharan-africa",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19078/what-pays-beyond-the-degree-a-systematic-review-of-educational-credentials-and-early-career-earnings",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "What Pays beyond the Degree? A Systematic Review of Educational Credentials and Early-Career Earnings",
-   "url": "https://www.iza.org/publications/dp/19078/what-pays-beyond-the-degree-a-systematic-review-of-educational-credentials-and-early-career-earnings",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19077/how-do-top-earners-respond-to-taxation-own-and-cross-tax-base-responses-efficiency-and-inequality",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "How Do Top Earners Respond to Taxation? Own- and Cross-Tax Base Responses, Efficiency, and Inequality",
-   "url": "https://www.iza.org/publications/dp/19077/how-do-top-earners-respond-to-taxation-own-and-cross-tax-base-responses-efficiency-and-inequality",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "AI Implementation at Work: Worker Preferences for Task Changes",
-   "url": "https://www.iza.org/publications/dp/19076/ai-implementation-at-work-worker-preferences-for-task-changes",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19075/knock-knock-knocking-on-the-glass-door-socio-economic-inequalities-in-access-to-high-pay-careers",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "(Knock, Knock) Knocking on the Glass Door: Socio-economic Inequalities in Access to High-Pay Careers",
-   "url": "https://www.iza.org/publications/dp/19075/knock-knock-knocking-on-the-glass-door-socio-economic-inequalities-in-access-to-high-pay-careers",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19074/rebellious-teenagers-parental-advice-and-the-occupational-preferences-of-their-children",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Rebellious Teenagers? Parental Advice and the Occupational Preferences of Their Children",
-   "url": "https://www.iza.org/publications/dp/19074/rebellious-teenagers-parental-advice-and-the-occupational-preferences-of-their-children",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19073/shorter-hours-lower-output-evidence-from-a-century-of-working-time-legislation",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Shorter Hours, Lower Output? Evidence from a Century of Working-Time Legislation",
-   "url": "https://www.iza.org/publications/dp/19073/shorter-hours-lower-output-evidence-from-a-century-of-working-time-legislation",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19072/from-cheap-answers-to-lasting-learning-ai-tutoring-and-educational-inequality",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "From Cheap Answers to Lasting Learning: AI Tutoring and Educational Inequality",
-   "url": "https://www.iza.org/publications/dp/19072/from-cheap-answers-to-lasting-learning-ai-tutoring-and-educational-inequality",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19071/do-transfer-tax-cuts-create-homeowners",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Do Transfer Tax Cuts Create Homeowners?",
-   "url": "https://www.iza.org/publications/dp/19071/do-transfer-tax-cuts-create-homeowners",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19070/the-impact-of-armed-conflict-on-access-to-health-care-in-ethiopia-evidence-from-young-lives",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "The Impact of Armed Conflict on Access to Health Care in Ethiopia: Evidence from Young Lives",
-   "url": "https://www.iza.org/publications/dp/19070/the-impact-of-armed-conflict-on-access-to-health-care-in-ethiopia-evidence-from-young-lives",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19069/urban-elevators-and-the-geography-of-labor-market-polarization",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Urban Elevators and the Geography of Labor Market Polarization",
-   "url": "https://www.iza.org/publications/dp/19069/urban-elevators-and-the-geography-of-labor-market-polarization",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19068/what-explains-the-differential-sheepskin-effect-by-ethnicity-and-immigrant-status-in-the-uk-the-role-of-degree-choice-and-occupational-sorting",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "What Explains the Differential ‘Sheepskin Effect’ by Ethnicity and Immigrant Status in the UK? The Role of Degree Choice and Occupational Sorting",
-   "url": "https://www.iza.org/publications/dp/19068/what-explains-the-differential-sheepskin-effect-by-ethnicity-and-immigrant-status-in-the-uk-the-role-of-degree-choice-and-occupational-sorting",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19067/trust-and-cooperation-in-employment-relations-evidence",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Trust and Cooperation in Employment Relations: Evidence",
-   "url": "https://www.iza.org/publications/dp/19067/trust-and-cooperation-in-employment-relations-evidence",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19066/wage-dynamics-poverty-and-inequality-in-turkiye-during-2006-2024",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Wage Dynamics, Poverty, and Inequality in Türkiye during 2006-2024",
-   "url": "https://www.iza.org/publications/dp/19066/wage-dynamics-poverty-and-inequality-in-turkiye-during-2006-2024",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19065/more-than-just-neighbors-immigrant-networks-and-jobs-in-high-paying-firms",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "More than Just Neighbors: Immigrant Networks and Jobs in High-Paying Firms",
-   "url": "https://www.iza.org/publications/dp/19065/more-than-just-neighbors-immigrant-networks-and-jobs-in-high-paying-firms",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19064/beliefs-about-breastfeeding-informing-future-mothers",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Beliefs About Breastfeeding: Informing (Future) Mothers",
-   "url": "https://www.iza.org/publications/dp/19064/beliefs-about-breastfeeding-informing-future-mothers",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19063/facts-role-models-and-frontline-effort-evidence-from-garment-workers-in-vietnam",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Facts, Role Models, and Frontline Effort: Evidence from Garment Workers in Vietnam",
-   "url": "https://www.iza.org/publications/dp/19063/facts-role-models-and-frontline-effort-evidence-from-garment-workers-in-vietnam",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19062/artificial-intelligence-and-support-for-labor-market-policies-evidence-from-a-survey-experiment",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Artificial Intelligence and Support for Labor Market Policies: Evidence from a Survey Experiment",
-   "url": "https://www.iza.org/publications/dp/19062/artificial-intelligence-and-support-for-labor-market-policies-evidence-from-a-survey-experiment",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19061/inference-for-batched-adaptive-experiments",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Inference for Batched Adaptive Experiments",
-   "url": "https://www.iza.org/publications/dp/19061/inference-for-batched-adaptive-experiments",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19060/does-war-destroy-institutions-or-reinvent-them-a-spatial-econometric-analysis-of-regional-governance-in-ukraine-and-russia-within-the-eurasian-political-economy",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Does War Destroy Institutions or Reinvent Them? A Spatial Econometric Analysis of Regional Governance in Ukraine and Russia within the Eurasian Political Economy",
-   "url": "https://www.iza.org/publications/dp/19060/does-war-destroy-institutions-or-reinvent-them-a-spatial-econometric-analysis-of-regional-governance-in-ukraine-and-russia-within-the-eurasian-political-economy",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19059/getting-in-and-getting-through-ex-ante-beliefs-and-counterfactual-outcomes-in-centralized-college-admissions",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Getting In and Getting Through: Ex Ante Beliefs and Counterfactual Outcomes in Centralized College Admissions",
-   "url": "https://www.iza.org/publications/dp/19059/getting-in-and-getting-through-ex-ante-beliefs-and-counterfactual-outcomes-in-centralized-college-admissions",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19058/quick-to-quit-an-experimental-study-on-employers-perceptions-of-job-hoppers-to-explain-their-hiring-chances",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Quick to Quit? An Experimental Study on Employers’ Perceptions of Job-Hoppers to Explain Their Hiring Chances",
-   "url": "https://www.iza.org/publications/dp/19058/quick-to-quit-an-experimental-study-on-employers-perceptions-of-job-hoppers-to-explain-their-hiring-chances",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.iza.org/publications/dp/19057/teaching-economic-inequality-pluralistic-knowledge-and-learning-dispositions",
-   "name": "IZA",
-   "series": "IZA Discussion Papers",
-   "title": "Teaching Economic Inequality: Pluralistic Knowledge and Learning Dispositions",
-   "url": "https://www.iza.org/publications/dp/19057/teaching-economic-inequality-pluralistic-knowledge-and-learning-dispositions",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://ersawps.org/index.php/working-paper-series/article/view/365",
-   "name": "ERSA",
-   "series": "ERSA Working Paper Series",
-   "title": "Behavioural early warning indicators of household sector vulnerability",
-   "url": "https://ersawps.org/index.php/working-paper-series/article/view/365",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://ersawps.org/index.php/working-paper-series/article/view/316",
-   "name": "ERSA",
-   "series": "ERSA Working Paper Series",
-   "title": "Economic policy uncertainty and energy vulnerability in Africa: How crucial is governance quality?",
-   "url": "https://ersawps.org/index.php/working-paper-series/article/view/316",
-   "first_seen": "2026-11-12T15:21:47Z"
-  },
-  {
-   "id": "https://www.rfberlin.com/network-paper/education-providers-take-up-of-government-grants-evidence-from-a-grant-allocation-discontinuity/",
-   "name": "CReAM (UCL)",
-   "series": "CReAM Discussion Papers",
-   "title": "Education providers’ take-up of government grants: Evidence from a grant allocation discontinuity",
-   "url": "https://www.rfberlin.com/network-paper/education-providers-take-up-of-government-grants-evidence-from-a-grant-allocation-discontinuity/",
-   "first_seen": "2026-11-12T15:21:47Z"
   }
  ],
- "last_run": "2026-12-03T07:35:57Z"
+ "last_run": "2026-12-04T14:56:54Z"
 }
