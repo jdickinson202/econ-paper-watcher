@@ -4,7 +4,15 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-12-05T15:42:32Z</updated>
+  <updated>2026-12-06T15:44:30Z</updated>
+  <entry>
+    <title>ISER (Essex): Projecting lifetime incomes in the UK</title>
+    <link href="https://www.iser.essex.ac.uk/research/publications/working-papers/cempa/cempa14-26"/>
+    <id>https://www.iser.essex.ac.uk/research/publications/working-papers/cempa/cempa14-26</id>
+    <updated>2026-12-06T15:44:30Z</updated>
+    <author><name>ISER (Essex)</name></author>
+    <summary>ISER Working Papers. First seen 2026-12-06.</summary>
+  </entry>
   <entry>
     <title>CEGA (Berkeley): Do Commonalities Foster Altruistic Transfers? Multi-Country Evidence on Donations to Children</title>
     <link href="https://escholarship.org/uc/item/817856f2"/>
@@ -2396,13 +2404,5 @@
     <updated>2026-11-16T15:55:17Z</updated>
     <author><name>Centre for Economic Performance (LSE)</name></author>
     <summary>CEP Discussion Papers. First seen 2026-11-16.</summary>
-  </entry>
-  <entry>
-    <title>CIRJE (University of Tokyo): Cost of controlled economic recovery: Japan’s coal mining industry after World War II</title>
-    <link href="https://www.cirje.e.u-tokyo.ac.jp/research/dp/2026/2026cf1283ab.html"/>
-    <id>https://www.cirje.e.u-tokyo.ac.jp/research/dp/2026/2026cf1283ab.html</id>
-    <updated>2026-11-16T15:55:17Z</updated>
-    <author><name>CIRJE (University of Tokyo)</name></author>
-    <summary>CIRJE F-Series Discussion Papers. First seen 2026-11-16.</summary>
   </entry>
 </feed>
