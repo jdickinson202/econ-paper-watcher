@@ -4,7 +4,47 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-12-06T15:44:30Z</updated>
+  <updated>2026-12-07T19:46:36Z</updated>
+  <entry>
+    <title>ECGI: Intra-Corporate Affairs</title>
+    <link href="https://www.ecgi.global/publications/working-papers/intra-corporate-affairs"/>
+    <id>https://www.ecgi.global/publications/working-papers/intra-corporate-affairs</id>
+    <updated>2026-12-07T19:46:36Z</updated>
+    <author><name>ECGI</name></author>
+    <summary>ECGI Working Papers (Finance; Law). First seen 2026-12-07.</summary>
+  </entry>
+  <entry>
+    <title>ILO: Forecasting Labour Market Variables using a Bayesian Panel Vector Autoregression</title>
+    <link href="https://www.ilo.org/publications/forecasting-labour-market-variables-using-bayesian-panel-vector"/>
+    <id>https://www.ilo.org/publications/forecasting-labour-market-variables-using-bayesian-panel-vector</id>
+    <updated>2026-12-07T19:46:36Z</updated>
+    <author><name>ILO</name></author>
+    <summary>ILO Working Papers. First seen 2026-12-07.</summary>
+  </entry>
+  <entry>
+    <title>Danmarks Nationalbank: Too Much at Stake? Entrepreneurial Wealth Concentration and Firm Performance</title>
+    <link href="https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/working-paper/2026/too-much-at-stake-entrepreneurial-wealth-concentration-and-firm-performance"/>
+    <id>https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/working-paper/2026/too-much-at-stake-entrepreneurial-wealth-concentration-and-firm-performance</id>
+    <updated>2026-12-07T19:46:36Z</updated>
+    <author><name>Danmarks Nationalbank</name></author>
+    <summary>Working Papers. First seen 2026-12-07.</summary>
+  </entry>
+  <entry>
+    <title>Institute for New Economic Thinking: Universal Health Care for Everyone in America Is Achievable and Affordable</title>
+    <link href="https://www.ineteconomics.org/research/research-papers/universal-health-care-for-everyone-in-america-is-achievable-and-affordable"/>
+    <id>https://www.ineteconomics.org/research/research-papers/universal-health-care-for-everyone-in-america-is-achievable-and-affordable</id>
+    <updated>2026-12-07T19:46:36Z</updated>
+    <author><name>Institute for New Economic Thinking</name></author>
+    <summary>INET Working Papers. First seen 2026-12-07.</summary>
+  </entry>
+  <entry>
+    <title>University of Cambridge: The Innovation Engel Curve</title>
+    <link href="https://www.econ.cam.ac.uk/publications/cwpe/2686"/>
+    <id>https://www.econ.cam.ac.uk/publications/cwpe/2686</id>
+    <updated>2026-12-07T19:46:36Z</updated>
+    <author><name>University of Cambridge</name></author>
+    <summary>Cambridge Working Papers in Economics (CWPE). First seen 2026-12-07.</summary>
+  </entry>
   <entry>
     <title>ISER (Essex): Projecting lifetime incomes in the UK</title>
     <link href="https://www.iser.essex.ac.uk/research/publications/working-papers/cempa/cempa14-26"/>
@@ -2364,45 +2404,5 @@
     <updated>2026-11-16T15:55:17Z</updated>
     <author><name>CAF</name></author>
     <summary>CAF Working Papers. First seen 2026-11-16.</summary>
-  </entry>
-  <entry>
-    <title>Central Bank of Ireland: Sovereign market discipline, Central Bank purchases, and electoral incentives in the composition of public spending,</title>
-    <link href="https://www.centralbank.ie/docs/default-source/publications/research-technical-papers/sovereign-mkt-discipline-cb-purchases-and-electoral-incentives.pdf"/>
-    <id>https://www.centralbank.ie/docs/default-source/publications/research-technical-papers/sovereign-mkt-discipline-cb-purchases-and-electoral-incentives.pdf</id>
-    <updated>2026-11-16T15:55:17Z</updated>
-    <author><name>Central Bank of Ireland</name></author>
-    <summary>Research Technical Papers. First seen 2026-11-16.</summary>
-  </entry>
-  <entry>
-    <title>WIFO: Household Heterogeneity and Monetary Policy Amplification in Austria</title>
-    <link href="https://www.wifo.ac.at/en/publication/453896/"/>
-    <id>https://www.wifo.ac.at/en/publication/453896/</id>
-    <updated>2026-11-16T15:55:17Z</updated>
-    <author><name>WIFO</name></author>
-    <summary>WIFO Working Papers. First seen 2026-11-16.</summary>
-  </entry>
-  <entry>
-    <title>CReAM (UCL): Firm Heterogeneity in the Identification and Reward of Inventors</title>
-    <link href="https://www.rfberlin.com/network-paper/firm-heterogeneity-in-the-identification-and-reward-of-inventors/"/>
-    <id>https://www.rfberlin.com/network-paper/firm-heterogeneity-in-the-identification-and-reward-of-inventors/</id>
-    <updated>2026-11-16T15:55:17Z</updated>
-    <author><name>CReAM (UCL)</name></author>
-    <summary>CReAM Discussion Papers. First seen 2026-11-16.</summary>
-  </entry>
-  <entry>
-    <title>EPIC (Chicago): De Gruyter Handbook on the Psychology of Energy Transitions</title>
-    <link href="https://epic.uchicago.edu/working-papers/de-gruyter-handbook-on-the-psychology-of-energy-transitions/"/>
-    <id>https://epic.uchicago.edu/working-papers/de-gruyter-handbook-on-the-psychology-of-energy-transitions/</id>
-    <updated>2026-11-16T15:55:17Z</updated>
-    <author><name>EPIC (Chicago)</name></author>
-    <summary>EPIC Working Papers. First seen 2026-11-16.</summary>
-  </entry>
-  <entry>
-    <title>Centre for Economic Performance (LSE): Crime victims&#x27; children</title>
-    <link href="https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12707"/>
-    <id>https://cep.lse.ac.uk/_NEW/PUBLICATIONS/abstract.asp?index=12707</id>
-    <updated>2026-11-16T15:55:17Z</updated>
-    <author><name>Centre for Economic Performance (LSE)</name></author>
-    <summary>CEP Discussion Papers. First seen 2026-11-16.</summary>
   </entry>
 </feed>
