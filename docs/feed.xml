@@ -4,7 +4,143 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-12-08T18:38:41Z</updated>
+  <updated>2026-12-09T21:11:49Z</updated>
+  <entry>
+    <title>ILO: Comparative analysis of national employment policies in fragile settings</title>
+    <link href="https://www.ilo.org/publications/comparative-analysis-national-employment-policies-fragile-settings"/>
+    <id>https://www.ilo.org/publications/comparative-analysis-national-employment-policies-fragile-settings</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>ILO</name></author>
+    <summary>ILO Working Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>IFPRI: Demand for agency over cash transfer schedules</title>
+    <link href="https://hdl.handle.net/10568/186966"/>
+    <id>https://hdl.handle.net/10568/186966</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>IFPRI</name></author>
+    <summary>IFPRI Discussion Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>FAO: A global assessment of food price dynamics and food insecurity – Background paper for The State of Food Security and Nutrition in the World 2025</title>
+    <link href="https://doi.org/10.4060/ce2933en"/>
+    <id>https://doi.org/10.4060/ce2933en</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>FAO</name></author>
+    <summary>FAO Agricultural Development Economics Working Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>Statistics Norway: Exchange Rates and Markup Wedges: Evidence from Norwegian Accounting and Customs Data</title>
+    <link href="https://www.ssb.no/en/utenriksokonomi/utenrikshandel/artikler/exchange-rates-and-markup-wedges-evidence-from-norwegian-accounting-and-customs-data"/>
+    <id>https://www.ssb.no/en/utenriksokonomi/utenrikshandel/artikler/exchange-rates-and-markup-wedges-evidence-from-norwegian-accounting-and-customs-data</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>Statistics Norway</name></author>
+    <summary>SSB Discussion Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>Levy Economics Institute: Set-Off: An Instrumental Kernel in the Institution of Payment</title>
+    <link href="https://www.levyinstitute.org/publications/set-off-an-instrumental-kernel-in-the-institution-of-payment/"/>
+    <id>https://www.levyinstitute.org/publications/set-off-an-instrumental-kernel-in-the-institution-of-payment/</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>Levy Economics Institute</name></author>
+    <summary>Levy Working Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>Levy Economics Institute: Legacy of Alfred Mitchell Innes</title>
+    <link href="https://www.levyinstitute.org/publications/legacy-of-alfred-mitchell-innes/"/>
+    <id>https://www.levyinstitute.org/publications/legacy-of-alfred-mitchell-innes/</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>Levy Economics Institute</name></author>
+    <summary>Levy Working Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): GenAI and the Changing Demand for Skills</title>
+    <link href="https://www.rfberlin.com/network-paper/genai-and-the-changing-demand-for-skills/"/>
+    <id>https://www.rfberlin.com/network-paper/genai-and-the-changing-demand-for-skills/</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): The Economics of Human Extinction</title>
+    <link href="https://www.rfberlin.com/network-paper/the-economics-of-human-extinction/"/>
+    <id>https://www.rfberlin.com/network-paper/the-economics-of-human-extinction/</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): Parental Separations: Developments, Drivers, and Consequences</title>
+    <link href="https://www.rfberlin.com/network-paper/parental-separations-developments-drivers-and-consequences/"/>
+    <id>https://www.rfberlin.com/network-paper/parental-separations-developments-drivers-and-consequences/</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): Taxation and Migration by the Super-rich</title>
+    <link href="https://www.rfberlin.com/network-paper/taxation-and-migration-by-the-super-rich/"/>
+    <id>https://www.rfberlin.com/network-paper/taxation-and-migration-by-the-super-rich/</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): Heterogeneous sample selection and the evolution of the German gender wage gap</title>
+    <link href="https://www.rfberlin.com/network-paper/heterogeneous-sample-selection-and-the-evolution-of-the-german-gender-wage-gap/"/>
+    <id>https://www.rfberlin.com/network-paper/heterogeneous-sample-selection-and-the-evolution-of-the-german-gender-wage-gap/</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>CERGE-EI (Prague): Mixed-Frequency Considerations for Functional VARs</title>
+    <link href="https://www.cerge-ei.cz/pdf/wp/Wp826.pdf"/>
+    <id>https://www.cerge-ei.cz/pdf/wp/Wp826.pdf</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>CERGE-EI (Prague)</name></author>
+    <summary>CERGE-EI Working Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>Becker Friedman Institute (Chicago): Regulation without Borders: The Economics of Extraterritorial Supply-Chain Regulation in Developing Countries</title>
+    <link href="https://bfi.uchicago.edu/working-papers/regulation-without-borders-the-economics-of-extraterritorial-supply-chain-regulation-in-developing-countries/"/>
+    <id>https://bfi.uchicago.edu/working-papers/regulation-without-borders-the-economics-of-extraterritorial-supply-chain-regulation-in-developing-countries/</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>Becker Friedman Institute (Chicago)</name></author>
+    <summary>BFI Working Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>Becker Friedman Institute (Chicago): Accountants in Developing Economies</title>
+    <link href="https://bfi.uchicago.edu/working-papers/accountants-in-developing-economies/"/>
+    <id>https://bfi.uchicago.edu/working-papers/accountants-in-developing-economies/</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>Becker Friedman Institute (Chicago)</name></author>
+    <summary>BFI Working Papers. First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>University of Cambridge: Asset Pricing when Traders Produce Payoff through Hard Computational Search</title>
+    <link href="https://www.econ.cam.ac.uk/publications/cwpe/26103"/>
+    <id>https://www.econ.cam.ac.uk/publications/cwpe/26103</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>University of Cambridge</name></author>
+    <summary>Cambridge Working Papers in Economics (CWPE). First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>University of Cambridge: Trade Policy Cooperation under the World Trade Organisation 1995-2019</title>
+    <link href="https://www.econ.cam.ac.uk/publications/cwpe/26102"/>
+    <id>https://www.econ.cam.ac.uk/publications/cwpe/26102</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>University of Cambridge</name></author>
+    <summary>Cambridge Working Papers in Economics (CWPE). First seen 2026-12-09.</summary>
+  </entry>
+  <entry>
+    <title>CRC TR 224 (Bonn and Mannheim): AI and the Economics of Applicant Screening</title>
+    <link href="https://www.crctr224.de/research/discussion-papers/archive/dp808"/>
+    <id>https://www.crctr224.de/research/discussion-papers/archive/dp808</id>
+    <updated>2026-12-09T21:11:49Z</updated>
+    <author><name>CRC TR 224 (Bonn and Mannheim)</name></author>
+    <summary>CRC TR 224 Discussion Papers. First seen 2026-12-09.</summary>
+  </entry>
   <entry>
     <title>ERSA: Digital Merger Control, Potential Competition and Industrial Policy: The MIH/WeBuyCars Prohibition in South Africa</title>
     <link href="https://ersawps.org/index.php/working-paper-series/article/view/435"/>
@@ -2268,141 +2404,5 @@
     <updated>2026-11-18T15:44:53Z</updated>
     <author><name>Toulouse School of Economics</name></author>
     <summary>TSE Working Papers. First seen 2026-11-18.</summary>
-  </entry>
-  <entry>
-    <title>Toulouse School of Economics: Geopolitical Oil Risk and the Maritime Geography of Trade</title>
-    <link href="https://www.tse-fr.eu/publications/working-paper/geopolitical-oil-risk-and-maritime-geography-trade"/>
-    <id>https://www.tse-fr.eu/publications/working-paper/geopolitical-oil-risk-and-maritime-geography-trade</id>
-    <updated>2026-11-18T15:44:53Z</updated>
-    <author><name>Toulouse School of Economics</name></author>
-    <summary>TSE Working Papers. First seen 2026-11-18.</summary>
-  </entry>
-  <entry>
-    <title>CIRJE (University of Tokyo): The Static and Dynamic Foundations of Prosocial Behavior: Evidence from Disaster Exposure</title>
-    <link href="https://www.cirje.e.u-tokyo.ac.jp/research/dp/2026/2026cf1284ab.html"/>
-    <id>https://www.cirje.e.u-tokyo.ac.jp/research/dp/2026/2026cf1284ab.html</id>
-    <updated>2026-11-18T15:44:53Z</updated>
-    <author><name>CIRJE (University of Tokyo)</name></author>
-    <summary>CIRJE F-Series Discussion Papers. First seen 2026-11-18.</summary>
-  </entry>
-  <entry>
-    <title>International Growth Centre: Fear traps: Persistent avoidance despite disconfirming evidence</title>
-    <link href="https://www.theigc.org/publications/fear-traps-persistent-avoidance-despite-disconfirming-evidence"/>
-    <id>https://www.theigc.org/publications/fear-traps-persistent-avoidance-despite-disconfirming-evidence</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>International Growth Centre</name></author>
-    <summary>IGC Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>International Growth Centre: The spatial distribution of income in cities: New global evidence and theory</title>
-    <link href="https://www.theigc.org/publications/spatial-distribution-income-cities-new-global-evidence-and-theory"/>
-    <id>https://www.theigc.org/publications/spatial-distribution-income-cities-new-global-evidence-and-theory</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>International Growth Centre</name></author>
-    <summary>IGC Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>International Growth Centre: Auditing from below: Experimental evidence on consumer receipt lotteries</title>
-    <link href="https://www.theigc.org/publications/auditing-below-experimental-evidence-consumer-receipt-lotteries"/>
-    <id>https://www.theigc.org/publications/auditing-below-experimental-evidence-consumer-receipt-lotteries</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>International Growth Centre</name></author>
-    <summary>IGC Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>International Growth Centre: Electronic vouchers, climate-smart agriculture, and food security: Experimental evidence from upland rice farmers in Sierra Leone</title>
-    <link href="https://www.theigc.org/publications/electronic-vouchers-climate-smart-agriculture-and-food-security-experimental-evidence"/>
-    <id>https://www.theigc.org/publications/electronic-vouchers-climate-smart-agriculture-and-food-security-experimental-evidence</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>International Growth Centre</name></author>
-    <summary>IGC Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>ERSA: Mapping deindustrialisation in post-apartheid Gauteng: Decay or restructuring?</title>
-    <link href="https://ersawps.org/index.php/working-paper-series/article/view/426"/>
-    <id>https://ersawps.org/index.php/working-paper-series/article/view/426</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>ERSA</name></author>
-    <summary>ERSA Working Paper Series. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>IFPRI: Social desirability bias in program evaluation: The case of a childhood nutrition program in Sri Lanka</title>
-    <link href="https://hdl.handle.net/10568/186531"/>
-    <id>https://hdl.handle.net/10568/186531</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>IFPRI</name></author>
-    <summary>IFPRI Discussion Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>Banca d&#x27;Italia: Remote work incentives and state capacity</title>
-    <link href="https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1550/index.html"/>
-    <id>https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1550/index.html</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>Banca d&#x27;Italia</name></author>
-    <summary>Temi di discussione (Working Papers). First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>IFN: Government Venture Capital and Financial Constraints: Growth and Credit Effects among Swedish SMEs</title>
-    <link href="https://www.ifn.se/en/publications/working-papers/2026/1574/"/>
-    <id>https://www.ifn.se/en/publications/working-papers/2026/1574/</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>IFN</name></author>
-    <summary>IFN Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>PIDE: Capital Markets of Pakistan: Historical Evolution and Literature Synthesis</title>
-    <link href="https://pide.org.pk/research/capital-markets-of-pakistan-historical-evolution-and-literature-synthesis/"/>
-    <id>https://pide.org.pk/research/capital-markets-of-pakistan-historical-evolution-and-literature-synthesis/</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>PIDE</name></author>
-    <summary>PIDE Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>CEGA (Berkeley): Beyond Publication Bias: Characterizing and Understanding Missing Results in Economics</title>
-    <link href="https://escholarship.org/uc/item/50k4m53n"/>
-    <id>https://escholarship.org/uc/item/50k4m53n</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>CEGA (Berkeley)</name></author>
-    <summary>CEGA Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>International Inequalities Institute (LSE): Occupational sorting as a mechanism of persistent inequality in South Africa</title>
-    <link href="https://researchonline.lse.ac.uk/id/eprint/141992/"/>
-    <id>https://researchonline.lse.ac.uk/id/eprint/141992/</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>International Inequalities Institute (LSE)</name></author>
-    <summary>III Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>International Inequalities Institute (LSE): Identification and estimation of intergenerational income mobility measures</title>
-    <link href="https://researchonline.lse.ac.uk/id/eprint/141991/"/>
-    <id>https://researchonline.lse.ac.uk/id/eprint/141991/</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>International Inequalities Institute (LSE)</name></author>
-    <summary>III Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>International Inequalities Institute (LSE): Formative cities: early-life exposure to urban density and the making of universalist outlooks</title>
-    <link href="https://researchonline.lse.ac.uk/id/eprint/141990/"/>
-    <id>https://researchonline.lse.ac.uk/id/eprint/141990/</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>International Inequalities Institute (LSE)</name></author>
-    <summary>III Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>International Inequalities Institute (LSE): Beyond the degree: social class and meritocratic conversion in elite public employment</title>
-    <link href="https://researchonline.lse.ac.uk/id/eprint/141989/"/>
-    <id>https://researchonline.lse.ac.uk/id/eprint/141989/</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>International Inequalities Institute (LSE)</name></author>
-    <summary>III Working Papers. First seen 2026-11-17.</summary>
-  </entry>
-  <entry>
-    <title>Pension Research Council (Wharton): Regret, Survival Beliefs, and Retirement Recommendations</title>
-    <link href="https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2026/11/WP2026-14-HurwitzMitchell.pdf"/>
-    <id>https://pensionresearchcouncil.wharton.upenn.edu/wp-content/uploads/2026/11/WP2026-14-HurwitzMitchell.pdf</id>
-    <updated>2026-11-17T16:07:27Z</updated>
-    <author><name>Pension Research Council (Wharton)</name></author>
-    <summary>PRC Working Papers. First seen 2026-11-17.</summary>
   </entry>
 </feed>
