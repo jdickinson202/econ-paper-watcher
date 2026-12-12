@@ -4,7 +4,23 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-12-11T23:39:21Z</updated>
+  <updated>2026-12-12T22:19:38Z</updated>
+  <entry>
+    <title>Bank of Thailand (PIER) has failed 3 runs in a row: the site answered HTTP 403</title>
+    <link href="https://www.pier.or.th/en/dp/"/>
+    <id>urn:econ-paper-watcher:warning:bank-of-thailand-pier-pier-discussion-papers:2026-12-12</id>
+    <updated>2026-12-12T22:19:38Z</updated>
+    <author><name>New economics working papers: econ-paper-watcher</name></author>
+    <summary>Its recipe in sources.toml probably needs fixing; see the README.</summary>
+  </entry>
+  <entry>
+    <title>CEGA (Berkeley): Public Externalities of Universal Health Care Access</title>
+    <link href="https://escholarship.org/uc/item/7k80z38s"/>
+    <id>https://escholarship.org/uc/item/7k80z38s</id>
+    <updated>2026-12-12T22:19:38Z</updated>
+    <author><name>CEGA (Berkeley)</name></author>
+    <summary>CEGA Working Papers. First seen 2026-12-12.</summary>
+  </entry>
   <entry>
     <title>International Growth Centre: Organisations and service quality: Evidence from Kampala’s motorcycle taxis</title>
     <link href="https://www.theigc.org/publications/organisations-and-service-quality-evidence-kampalas-motorcycle-taxis"/>
@@ -2385,22 +2401,6 @@
     <title>IZA: Bad Luck, Worse Grades: Superstition and Academic Performance</title>
     <link href="https://www.iza.org/publications/dp/19101/bad-luck-worse-grades-superstition-and-academic-performance"/>
     <id>https://www.iza.org/publications/dp/19101/bad-luck-worse-grades-superstition-and-academic-performance</id>
-    <updated>2026-11-19T15:50:48Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-11-19.</summary>
-  </entry>
-  <entry>
-    <title>IZA: Team Composition Matters for Overcoming Correlation Neglect in Belief Formation</title>
-    <link href="https://www.iza.org/publications/dp/19100/team-composition-matters-for-overcoming-correlation-neglect-in-belief-formation"/>
-    <id>https://www.iza.org/publications/dp/19100/team-composition-matters-for-overcoming-correlation-neglect-in-belief-formation</id>
-    <updated>2026-11-19T15:50:48Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-11-19.</summary>
-  </entry>
-  <entry>
-    <title>IZA: Secondary Victimization of Women Reporting Violence</title>
-    <link href="https://www.iza.org/publications/dp/19099/secondary-victimization-of-women-reporting-violence"/>
-    <id>https://www.iza.org/publications/dp/19099/secondary-victimization-of-women-reporting-violence</id>
     <updated>2026-11-19T15:50:48Z</updated>
     <author><name>IZA</name></author>
     <summary>IZA Discussion Papers. First seen 2026-11-19.</summary>
