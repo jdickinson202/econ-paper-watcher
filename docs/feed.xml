@@ -4,7 +4,15 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-12-12T22:19:38Z</updated>
+  <updated>2026-12-13T21:47:32Z</updated>
+  <entry>
+    <title>Czech National Bank has failed 3 runs in a row: the site&#x27;s robots.txt could not be read, so the watcher stays away until a later run</title>
+    <link href="https://www.cnb.cz/system/modules/org.opencms.apollo/elements/list-ajax.jsp?contentpath=/en/economic-research/research-publications/cnb-working-paper-series/.content/lists/l_00001.xml&amp;instanceId=li_71040de6&amp;elementId=le_561afa7e&amp;sitepath=/en/economic-research/research-publications/cnb-working-paper-series/&amp;subsite=/sites/cnb/en/economic-research/research-publications/cnb-working-paper-series/&amp;__locale=en&amp;loc=en"/>
+    <id>urn:econ-paper-watcher:warning:czech-national-bank-cnb-working-paper-series:2026-12-13</id>
+    <updated>2026-12-13T21:47:32Z</updated>
+    <author><name>New economics working papers: econ-paper-watcher</name></author>
+    <summary>Its recipe in sources.toml probably needs fixing; see the README.</summary>
+  </entry>
   <entry>
     <title>Bank of Thailand (PIER) has failed 3 runs in a row: the site answered HTTP 403</title>
     <link href="https://www.pier.or.th/en/dp/"/>
@@ -2393,14 +2401,6 @@
     <title>IZA: From Exposure to Resilience: How Skills Mediate the Employment Effects of Emerging Digital Technologies</title>
     <link href="https://www.iza.org/publications/dp/19102/from-exposure-to-resilience-how-skills-mediate-the-employment-effects-of-emerging-digital-technologies"/>
     <id>https://www.iza.org/publications/dp/19102/from-exposure-to-resilience-how-skills-mediate-the-employment-effects-of-emerging-digital-technologies</id>
-    <updated>2026-11-19T15:50:48Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-11-19.</summary>
-  </entry>
-  <entry>
-    <title>IZA: Bad Luck, Worse Grades: Superstition and Academic Performance</title>
-    <link href="https://www.iza.org/publications/dp/19101/bad-luck-worse-grades-superstition-and-academic-performance"/>
-    <id>https://www.iza.org/publications/dp/19101/bad-luck-worse-grades-superstition-and-academic-performance</id>
     <updated>2026-11-19T15:50:48Z</updated>
     <author><name>IZA</name></author>
     <summary>IZA Discussion Papers. First seen 2026-11-19.</summary>
