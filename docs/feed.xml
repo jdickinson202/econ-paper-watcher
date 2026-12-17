@@ -4,7 +4,135 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-12-16T17:19:56Z</updated>
+  <updated>2026-12-17T13:17:08Z</updated>
+  <entry>
+    <title>IZA has failed 3 runs in a row: the recipe found no papers on the page; its layout may have changed</title>
+    <link href="https://www.iza.org/publications/dp?limit=50&amp;page=1"/>
+    <id>urn:econ-paper-watcher:warning:iza-iza-discussion-papers:2026-12-17</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>New economics working papers: econ-paper-watcher</name></author>
+    <summary>Its recipe in sources.toml probably needs fixing; see the README.</summary>
+  </entry>
+  <entry>
+    <title>Banque de France: An Asset-Liability Model for Euro Area Banks</title>
+    <link href="https://www.banque-france.fr/en/publications-and-statistics/publications/asset-liability-model-euro-area-banks"/>
+    <id>https://www.banque-france.fr/en/publications-and-statistics/publications/asset-liability-model-euro-area-banks</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>Banque de France</name></author>
+    <summary>Working Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>Oesterreichische Nationalbank: The Misunderstood Middle: Housing Ownership and the Transformation of Class Relations</title>
+    <link href="https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-288.html"/>
+    <id>https://www.oenb.at/en/daten-und-forschung/publikationen/publikationsreihen/working-paper/2026/working-paper-288.html</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>Oesterreichische Nationalbank</name></author>
+    <summary>OeNB Working Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>IFN: Political Incentives and the Welfare Gains from Property-Tax Swaps</title>
+    <link href="https://www.ifn.se/en/publications/working-papers/2026/1581/"/>
+    <id>https://www.ifn.se/en/publications/working-papers/2026/1581/</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>IFN</name></author>
+    <summary>IFN Working Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>IFAU: Hire from anywhere</title>
+    <link href="https://www.ifau.se/en/Research/Publications/Working-papers/2026/hire-from-anywhere/"/>
+    <id>https://www.ifau.se/en/Research/Publications/Working-papers/2026/hire-from-anywhere/</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>IFAU</name></author>
+    <summary>IFAU Working Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): Union and Firm Labor Market Power</title>
+    <link href="https://www.rfberlin.com/network-paper/union-and-firm-labor-market-power/"/>
+    <id>https://www.rfberlin.com/network-paper/union-and-firm-labor-market-power/</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): Negative and Positive Discrimination: Effects on the Labor Supply of Ethnic Minority Individuals</title>
+    <link href="https://www.rfberlin.com/network-paper/negative-and-positive-discrimination-effects-on-the-labor-supply-of-ethnic-minority-individuals/"/>
+    <id>https://www.rfberlin.com/network-paper/negative-and-positive-discrimination-effects-on-the-labor-supply-of-ethnic-minority-individuals/</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): Genetic Predisposition for Schooling and Social Media Use</title>
+    <link href="https://www.rfberlin.com/network-paper/genetic-predisposition-for-schooling-and-social-media-use/"/>
+    <id>https://www.rfberlin.com/network-paper/genetic-predisposition-for-schooling-and-social-media-use/</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): Taxing Bachelors: Marriage Market Incentives and Household Specialization</title>
+    <link href="https://www.rfberlin.com/network-paper/taxing-bachelors-marriage-market-incentives-and-household-specialization/"/>
+    <id>https://www.rfberlin.com/network-paper/taxing-bachelors-marriage-market-incentives-and-household-specialization/</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>CReAM (UCL): When Non-Natives Compete for Top Schools: Displacement and Attainment in Primary Education</title>
+    <link href="https://www.rfberlin.com/network-paper/when-non-natives-compete-for-top-schools-displacement-and-attainment-in-primary-education/"/>
+    <id>https://www.rfberlin.com/network-paper/when-non-natives-compete-for-top-schools-displacement-and-attainment-in-primary-education/</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>CReAM (UCL)</name></author>
+    <summary>CReAM Discussion Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>SALDRU (University of Cape Town): Balancing multivariate precision and geographic representation: An application of spatial stratified sampling to South African spatial tax data</title>
+    <link href="https://opensaldru.uct.ac.za/handle/11090/1070"/>
+    <id>https://opensaldru.uct.ac.za/handle/11090/1070</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>SALDRU (University of Cape Town)</name></author>
+    <summary>SALDRU Working Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>CRC TR 224 (Bonn and Mannheim): Children and the Gender Wage Gap: Beliefs, (Mis)perceptions, and Policy Preferences</title>
+    <link href="https://www.crctr224.de/research/discussion-papers/archive/dp814"/>
+    <id>https://www.crctr224.de/research/discussion-papers/archive/dp814</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>CRC TR 224 (Bonn and Mannheim)</name></author>
+    <summary>CRC TR 224 Discussion Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>CRC TR 224 (Bonn and Mannheim): Diagnostic Expectations In the Foreign Exchange Market</title>
+    <link href="https://www.crctr224.de/research/discussion-papers/archive/dp813"/>
+    <id>https://www.crctr224.de/research/discussion-papers/archive/dp813</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>CRC TR 224 (Bonn and Mannheim)</name></author>
+    <summary>CRC TR 224 Discussion Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>CRC TR 224 (Bonn and Mannheim): Unequal Connections: Segregation, Friendship Networks and Racial Labor Market Gaps</title>
+    <link href="https://www.crctr224.de/research/discussion-papers/archive/dp812"/>
+    <id>https://www.crctr224.de/research/discussion-papers/archive/dp812</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>CRC TR 224 (Bonn and Mannheim)</name></author>
+    <summary>CRC TR 224 Discussion Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>CRC TR 224 (Bonn and Mannheim): Substitutes or Complements? Market Definition on the Seller Side of Platforms</title>
+    <link href="https://www.crctr224.de/research/discussion-papers/archive/dp811"/>
+    <id>https://www.crctr224.de/research/discussion-papers/archive/dp811</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>CRC TR 224 (Bonn and Mannheim)</name></author>
+    <summary>CRC TR 224 Discussion Papers. First seen 2026-12-17.</summary>
+  </entry>
+  <entry>
+    <title>World Inequality Lab: The Great Unleveling: Long-Run Wealth Inequality in South Korea, 1934-2024</title>
+    <link href="https://wid.world/document/the-great-unleveling-long-run-wealth-inequality-in-south-korea-1934-2024-world-inequality-lab-working-paper-2026-24/"/>
+    <id>https://wid.world/document/the-great-unleveling-long-run-wealth-inequality-in-south-korea-1934-2024-world-inequality-lab-working-paper-2026-24/</id>
+    <updated>2026-12-17T13:17:08Z</updated>
+    <author><name>World Inequality Lab</name></author>
+    <summary>World Inequality Lab Working Papers. First seen 2026-12-17.</summary>
+  </entry>
   <entry>
     <title>International Growth Centre: Informal land rights: Alternative approaches to address local needs</title>
     <link href="https://www.theigc.org/publications/informal-land-rights-alternative-approaches"/>
@@ -2276,133 +2404,5 @@
     <updated>2026-11-25T17:18:52Z</updated>
     <author><name>European Commission (JRC)</name></author>
     <summary>JRC working paper series. First seen 2026-11-25.</summary>
-  </entry>
-  <entry>
-    <title>IFPRI: Rethinking seed sector performance indicators in Africa: Perspectives from factorial analyses on cross-country data</title>
-    <link href="https://hdl.handle.net/10568/186677"/>
-    <id>https://hdl.handle.net/10568/186677</id>
-    <updated>2026-11-25T17:18:52Z</updated>
-    <author><name>IFPRI</name></author>
-    <summary>IFPRI Discussion Papers. First seen 2026-11-25.</summary>
-  </entry>
-  <entry>
-    <title>Banco de la República: Apropiación digital y desigualdad económica en Colombia</title>
-    <link href="https://repositorio.banrep.gov.co/items/857a60a3-7447-4925-b37b-913885663f31"/>
-    <id>https://repositorio.banrep.gov.co/items/857a60a3-7447-4925-b37b-913885663f31</id>
-    <updated>2026-11-25T17:18:52Z</updated>
-    <author><name>Banco de la República</name></author>
-    <summary>Borradores de Economía. First seen 2026-11-25.</summary>
-  </entry>
-  <entry>
-    <title>Bank of Russia: Households’ Financial Expectations and Their Relationship with Consumer Behaviour</title>
-    <link href="https://www.cbr.ru/eng/ec_research/ser/wp_178/"/>
-    <id>https://www.cbr.ru/eng/ec_research/ser/wp_178/</id>
-    <updated>2026-11-25T17:18:52Z</updated>
-    <author><name>Bank of Russia</name></author>
-    <summary>Bank of Russia Working Paper Series. First seen 2026-11-25.</summary>
-  </entry>
-  <entry>
-    <title>Brookings Institution: Remembering Bill Nordhaus</title>
-    <link href="https://www.brookings.edu/articles/remembering-bill-nordhaus/"/>
-    <id>https://www.brookings.edu/articles/remembering-bill-nordhaus/</id>
-    <updated>2026-11-25T17:18:52Z</updated>
-    <author><name>Brookings Institution</name></author>
-    <summary>Brookings Papers on Economic Activity. First seen 2026-11-25.</summary>
-  </entry>
-  <entry>
-    <title>wiiw: Eco-innovations as a booster of energy efficiency and productivity: Evidence from Austrian manufacturing firms</title>
-    <link href="https://wiiw.ac.at/eco-innovations-as-a-booster-of-energy-efficiency-and-productivity-evidence-from-austrian-manufacturing-firms-p-7775.html"/>
-    <id>https://wiiw.ac.at/eco-innovations-as-a-booster-of-energy-efficiency-and-productivity-evidence-from-austrian-manufacturing-firms-p-7775.html</id>
-    <updated>2026-11-25T17:18:52Z</updated>
-    <author><name>wiiw</name></author>
-    <summary>wiiw Working Papers. First seen 2026-11-25.</summary>
-  </entry>
-  <entry>
-    <title>wiiw: Environmental regulations and export quality: Evidence from Austrian firms</title>
-    <link href="https://wiiw.ac.at/environmental-regulations-and-export-quality-evidence-from-austrian-firms-p-7774.html"/>
-    <id>https://wiiw.ac.at/environmental-regulations-and-export-quality-evidence-from-austrian-firms-p-7774.html</id>
-    <updated>2026-11-25T17:18:52Z</updated>
-    <author><name>wiiw</name></author>
-    <summary>wiiw Working Papers. First seen 2026-11-25.</summary>
-  </entry>
-  <entry>
-    <title>Becker Friedman Institute (Chicago): Climate Risk in Dynamic Spatial Equilibrium</title>
-    <link href="https://bfi.uchicago.edu/working-papers/climate-risk-in-dynamic-spatial-equilibrium/"/>
-    <id>https://bfi.uchicago.edu/working-papers/climate-risk-in-dynamic-spatial-equilibrium/</id>
-    <updated>2026-11-25T17:18:52Z</updated>
-    <author><name>Becker Friedman Institute (Chicago)</name></author>
-    <summary>BFI Working Papers. First seen 2026-11-25.</summary>
-  </entry>
-  <entry>
-    <title>Toulouse School of Economics: Consumption, Wealth, and Income Inequality: A Tale of Tails</title>
-    <link href="https://www.tse-fr.eu/publications/working-paper/consumption-wealth-and-income-inequality-tale-tails"/>
-    <id>https://www.tse-fr.eu/publications/working-paper/consumption-wealth-and-income-inequality-tale-tails</id>
-    <updated>2026-11-25T17:18:52Z</updated>
-    <author><name>Toulouse School of Economics</name></author>
-    <summary>TSE Working Papers. First seen 2026-11-25.</summary>
-  </entry>
-  <entry>
-    <title>ECGI: Oscillate Wildly: Delaware’s Borrowed Corporate Law and an Unstable SEC</title>
-    <link href="https://www.ecgi.global/publications/working-papers/oscillate-wildly-delawares-borrowed-corporate-law-and-an-unstable-sec"/>
-    <id>https://www.ecgi.global/publications/working-papers/oscillate-wildly-delawares-borrowed-corporate-law-and-an-unstable-sec</id>
-    <updated>2026-11-24T17:52:09Z</updated>
-    <author><name>ECGI</name></author>
-    <summary>ECGI Working Papers (Finance; Law). First seen 2026-11-24.</summary>
-  </entry>
-  <entry>
-    <title>ECGI: Insider Trading Spillover</title>
-    <link href="https://www.ecgi.global/publications/working-papers/insider-trading-spillover"/>
-    <id>https://www.ecgi.global/publications/working-papers/insider-trading-spillover</id>
-    <updated>2026-11-24T17:52:09Z</updated>
-    <author><name>ECGI</name></author>
-    <summary>ECGI Working Papers (Finance; Law). First seen 2026-11-24.</summary>
-  </entry>
-  <entry>
-    <title>ECGI: Ideological Shareholder Litigation</title>
-    <link href="https://www.ecgi.global/publications/working-papers/ideological-shareholder-litigation"/>
-    <id>https://www.ecgi.global/publications/working-papers/ideological-shareholder-litigation</id>
-    <updated>2026-11-24T17:52:09Z</updated>
-    <author><name>ECGI</name></author>
-    <summary>ECGI Working Papers (Finance; Law). First seen 2026-11-24.</summary>
-  </entry>
-  <entry>
-    <title>ECGI: The Activism Gap</title>
-    <link href="https://www.ecgi.global/publications/working-papers/the-activism-gap"/>
-    <id>https://www.ecgi.global/publications/working-papers/the-activism-gap</id>
-    <updated>2026-11-24T17:52:09Z</updated>
-    <author><name>ECGI</name></author>
-    <summary>ECGI Working Papers (Finance; Law). First seen 2026-11-24.</summary>
-  </entry>
-  <entry>
-    <title>ECGI: Delaware’s Incomplete Case for AI-Managed Companies</title>
-    <link href="https://www.ecgi.global/publications/working-papers/delawares-incomplete-case-for-ai-managed-companies"/>
-    <id>https://www.ecgi.global/publications/working-papers/delawares-incomplete-case-for-ai-managed-companies</id>
-    <updated>2026-11-24T17:52:09Z</updated>
-    <author><name>ECGI</name></author>
-    <summary>ECGI Working Papers (Finance; Law). First seen 2026-11-24.</summary>
-  </entry>
-  <entry>
-    <title>ECGI: The Governance of AI Firms</title>
-    <link href="https://www.ecgi.global/publications/working-papers/the-governance-of-ai-firms"/>
-    <id>https://www.ecgi.global/publications/working-papers/the-governance-of-ai-firms</id>
-    <updated>2026-11-24T17:52:09Z</updated>
-    <author><name>ECGI</name></author>
-    <summary>ECGI Working Papers (Finance; Law). First seen 2026-11-24.</summary>
-  </entry>
-  <entry>
-    <title>European Commission (JRC): Impact and spillovers of Cohesion Policy 2021–2027: An interim evaluation with the RHOMOLO V4 model</title>
-    <link href="https://publications.jrc.ec.europa.eu/repository/handle/JRC148852"/>
-    <id>https://publications.jrc.ec.europa.eu/repository/handle/JRC148852</id>
-    <updated>2026-11-24T17:52:09Z</updated>
-    <author><name>European Commission (JRC)</name></author>
-    <summary>JRC working paper series. First seen 2026-11-24.</summary>
-  </entry>
-  <entry>
-    <title>IFAU: Surviving a layoff</title>
-    <link href="https://www.ifau.se/en/Research/Publications/Working-papers/2026/surviving-a-layoff/"/>
-    <id>https://www.ifau.se/en/Research/Publications/Working-papers/2026/surviving-a-layoff/</id>
-    <updated>2026-11-24T17:52:09Z</updated>
-    <author><name>IFAU</name></author>
-    <summary>IFAU Working Papers. First seen 2026-11-24.</summary>
   </entry>
 </feed>
