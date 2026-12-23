@@ -4,7 +4,55 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-12-22T14:12:21Z</updated>
+  <updated>2026-12-23T13:56:06Z</updated>
+  <entry>
+    <title>CAF: One Job, Two Clocks: How Early-Career Opportunities Shape Fertility for Women and Men</title>
+    <link href="https://scioteca.caf.com/handle/123456789/2773"/>
+    <id>https://scioteca.caf.com/handle/123456789/2773</id>
+    <updated>2026-12-23T13:56:06Z</updated>
+    <author><name>CAF</name></author>
+    <summary>CAF Working Papers. First seen 2026-12-23.</summary>
+  </entry>
+  <entry>
+    <title>CAF: Mapping Accessibility Gaps across Latin America and the Caribbean</title>
+    <link href="https://scioteca.caf.com/handle/123456789/2775"/>
+    <id>https://scioteca.caf.com/handle/123456789/2775</id>
+    <updated>2026-12-23T13:56:06Z</updated>
+    <author><name>CAF</name></author>
+    <summary>CAF Working Papers. First seen 2026-12-23.</summary>
+  </entry>
+  <entry>
+    <title>CAF: Financial frictions and firm’s capital composition</title>
+    <link href="https://scioteca.caf.com/handle/123456789/2777"/>
+    <id>https://scioteca.caf.com/handle/123456789/2777</id>
+    <updated>2026-12-23T13:56:06Z</updated>
+    <author><name>CAF</name></author>
+    <summary>CAF Working Papers. First seen 2026-12-23.</summary>
+  </entry>
+  <entry>
+    <title>European Commission (JRC) has failed 3 runs in a row: JSONDecodeError: Expecting value: line 1 column 1 (char 0)</title>
+    <link href="https://publications.jrc.ec.europa.eu/repository/data/search/query?q=%7B%22criteria%22%3A%7B%22RESOURCE_TYPE%22%3A%22REPORT%22%7D%2C%22page%22%3A1%2C%22pageSize%22%3A20%2C%22sort%22%3A%22date-desc%22%2C%22query%22%3A%22%5C%22JRC%20Working%20Papers%20in%20Economics%20and%20Finance%5C%22%20OR%20%5C%22JRC%20Working%20Papers%20on%20Taxation%20and%20Structural%20Reforms%5C%22%20OR%20%5C%22JRC%20Working%20Papers%20on%20Territorial%20Modelling%20and%20Analysis%5C%22%22%7D&amp;count=false"/>
+    <id>urn:econ-paper-watcher:warning:european-commission-jrc-jrc-working-paper-series:2026-12-23</id>
+    <updated>2026-12-23T13:56:06Z</updated>
+    <author><name>New economics working papers: econ-paper-watcher</name></author>
+    <summary>Its recipe in sources.toml probably needs fixing; see the README.</summary>
+  </entry>
+  <entry>
+    <title>Banca d&#x27;Italia: The United States as the international lender of last resort</title>
+    <link href="https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1552/index.html"/>
+    <id>https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1552/index.html</id>
+    <updated>2026-12-23T13:56:06Z</updated>
+    <author><name>Banca d&#x27;Italia</name></author>
+    <summary>Temi di discussione (Working Papers). First seen 2026-12-23.</summary>
+  </entry>
+  <entry>
+    <title>Banca d&#x27;Italia: From servers to rates: AI, ICT capital, and the natural rate</title>
+    <link href="https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1551/index.html"/>
+    <id>https://www.bancaditalia.it/pubblicazioni/temi-discussione/2026/2026-1551/index.html</id>
+    <updated>2026-12-23T13:56:06Z</updated>
+    <author><name>Banca d&#x27;Italia</name></author>
+    <summary>Temi di discussione (Working Papers). First seen 2026-12-23.</summary>
+  </entry>
   <entry>
     <title>International Growth Centre: Beyond access: The downstream effects of STEM gender quotas</title>
     <link href="https://www.theigc.org/publications/beyond-access-downstream-effects-stem-gender-quotas"/>
@@ -2353,54 +2401,6 @@
     <title>IZA: Financial Protection and Borrowing Responses to Health Shocks: Evidence from the GES Program in Chile</title>
     <link href="https://www.iza.org/publications/dp/19125/financial-protection-and-borrowing-responses-to-health-shocks-evidence-from-the-ges-program-in-chile"/>
     <id>https://www.iza.org/publications/dp/19125/financial-protection-and-borrowing-responses-to-health-shocks-evidence-from-the-ges-program-in-chile</id>
-    <updated>2026-12-04T14:56:54Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>IZA: Still Growing Together? The Spatial Distribution and Industrial Composition of U.S. County GDP since 1870</title>
-    <link href="https://www.iza.org/publications/dp/19124/still-growing-together-the-spatial-distribution-and-industrial-composition-of-us-county-gdp-since-1870"/>
-    <id>https://www.iza.org/publications/dp/19124/still-growing-together-the-spatial-distribution-and-industrial-composition-of-us-county-gdp-since-1870</id>
-    <updated>2026-12-04T14:56:54Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>IZA: The Social and Statistical Construction of Race</title>
-    <link href="https://www.iza.org/publications/dp/19123/the-social-and-statistical-construction-of-race"/>
-    <id>https://www.iza.org/publications/dp/19123/the-social-and-statistical-construction-of-race</id>
-    <updated>2026-12-04T14:56:54Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>IZA: The Labor Market Impact of Immigration in Europe: Sorting, Self-Selection, and Inequality</title>
-    <link href="https://www.iza.org/publications/dp/19122/the-labor-market-impact-of-immigration-in-europe-sorting-self-selection-and-inequality"/>
-    <id>https://www.iza.org/publications/dp/19122/the-labor-market-impact-of-immigration-in-europe-sorting-self-selection-and-inequality</id>
-    <updated>2026-12-04T14:56:54Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>IZA: What Would Jeeves Do? Inflation Expectations, AI Advice, and Household Spending</title>
-    <link href="https://www.iza.org/publications/dp/19121/what-would-jeeves-do-inflation-expectations-ai-advice-and-household-spending"/>
-    <id>https://www.iza.org/publications/dp/19121/what-would-jeeves-do-inflation-expectations-ai-advice-and-household-spending</id>
-    <updated>2026-12-04T14:56:54Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>IZA: AI in High-Tech Manufacturing: Firm-Level Evidence from a Multi-Plant Rollout</title>
-    <link href="https://www.iza.org/publications/dp/19120/ai-in-high-tech-manufacturing-firm-level-evidence-from-a-multi-plant-rollout"/>
-    <id>https://www.iza.org/publications/dp/19120/ai-in-high-tech-manufacturing-firm-level-evidence-from-a-multi-plant-rollout</id>
-    <updated>2026-12-04T14:56:54Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>IZA: When Pay Gaps Hurt: Between-Industry Wage Inequality, Morbidity, and Hispanic Community Context in Texas Counties</title>
-    <link href="https://www.iza.org/publications/dp/19119/when-pay-gaps-hurt-between-industry-wage-inequality-morbidity-and-hispanic-community-context-in-texas-counties"/>
-    <id>https://www.iza.org/publications/dp/19119/when-pay-gaps-hurt-between-industry-wage-inequality-morbidity-and-hispanic-community-context-in-texas-counties</id>
     <updated>2026-12-04T14:56:54Z</updated>
     <author><name>IZA</name></author>
     <summary>IZA Discussion Papers. First seen 2026-12-04.</summary>
