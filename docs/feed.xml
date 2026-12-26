@@ -4,7 +4,15 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-12-25T13:57:23Z</updated>
+  <updated>2026-12-26T13:16:06Z</updated>
+  <entry>
+    <title>Stellenbosch University has failed 3 runs in a row: the site&#x27;s robots.txt could not be read, so the watcher stays away until a later run</title>
+    <link href="https://www.ekon.sun.ac.za/wpapers/2026"/>
+    <id>urn:econ-paper-watcher:warning:stellenbosch-university-stellenbosch-economic-working-papers:2026-12-26</id>
+    <updated>2026-12-26T13:16:06Z</updated>
+    <author><name>New economics working papers: econ-paper-watcher</name></author>
+    <summary>Its recipe in sources.toml probably needs fixing; see the README.</summary>
+  </entry>
   <entry>
     <title>CAF: Carbon Taxes, Air Pollution, and Individual Mortality</title>
     <link href="https://scioteca.caf.com/handle/123456789/2778"/>
@@ -2393,14 +2401,6 @@
     <title>IZA: What Do Individual PISA Scores Predict?</title>
     <link href="https://www.iza.org/publications/dp/19138/what-do-individual-pisa-scores-predict"/>
     <id>https://www.iza.org/publications/dp/19138/what-do-individual-pisa-scores-predict</id>
-    <updated>2026-12-04T14:56:54Z</updated>
-    <author><name>IZA</name></author>
-    <summary>IZA Discussion Papers. First seen 2026-12-04.</summary>
-  </entry>
-  <entry>
-    <title>IZA: Following Split-off Households in Panel Surveys Helps Measure Poverty Exits Correctly</title>
-    <link href="https://www.iza.org/publications/dp/19137/following-split-off-households-in-panel-surveys-helps-measure-poverty-exits-correctly"/>
-    <id>https://www.iza.org/publications/dp/19137/following-split-off-households-in-panel-surveys-helps-measure-poverty-exits-correctly</id>
     <updated>2026-12-04T14:56:54Z</updated>
     <author><name>IZA</name></author>
     <summary>IZA Discussion Papers. First seen 2026-12-04.</summary>
