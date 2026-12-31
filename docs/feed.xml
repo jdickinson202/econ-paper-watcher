@@ -4,7 +4,15 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2026-12-30T14:27:20Z</updated>
+  <updated>2026-12-31T14:39:33Z</updated>
+  <entry>
+    <title>IFPRI: Exchange rate reform and beyond: Enhancing the enabling environment for Malawi&#x27;s agrifood exports</title>
+    <link href="https://hdl.handle.net/10568/187636"/>
+    <id>https://hdl.handle.net/10568/187636</id>
+    <updated>2026-12-31T14:39:33Z</updated>
+    <author><name>IFPRI</name></author>
+    <summary>IFPRI Discussion Papers. First seen 2026-12-31.</summary>
+  </entry>
   <entry>
     <title>ECGI: Collaborative Compliance</title>
     <link href="https://www.ecgi.global/publications/working-papers/collaborative-compliance"/>
@@ -2396,13 +2404,5 @@
     <updated>2026-12-06T15:44:30Z</updated>
     <author><name>ISER (Essex)</name></author>
     <summary>ISER Working Papers. First seen 2026-12-06.</summary>
-  </entry>
-  <entry>
-    <title>CEGA (Berkeley): Do Commonalities Foster Altruistic Transfers? Multi-Country Evidence on Donations to Children</title>
-    <link href="https://escholarship.org/uc/item/817856f2"/>
-    <id>https://escholarship.org/uc/item/817856f2</id>
-    <updated>2026-12-05T15:42:32Z</updated>
-    <author><name>CEGA (Berkeley)</name></author>
-    <summary>CEGA Working Papers. First seen 2026-12-05.</summary>
   </entry>
 </feed>
