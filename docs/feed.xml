@@ -4,7 +4,15 @@
   <subtitle>New papers from economics working-paper series that are hard to follow any other way</subtitle>
   <id>urn:econ-paper-watcher:jdickinson202/econ-paper-watcher</id>
   <link rel="self" href="https://jdickinson202.github.io/econ-paper-watcher/feed.xml"/>
-  <updated>2027-01-01T15:02:55Z</updated>
+  <updated>2027-01-02T13:49:56Z</updated>
+  <entry>
+    <title>Banca d&#x27;Italia: 91 new links at once</title>
+    <link href="https://www.bancaditalia.it/pubblicazioni/temi-discussione/index.html?com.dotmarketing.htmlpage.language=1"/>
+    <id>urn:econ-paper-watcher:bulk:banca-d-italia-temi-di-discussione-working-papers:2027-01-02</id>
+    <updated>2027-01-02T13:49:56Z</updated>
+    <author><name>Banca d&#x27;Italia</name></author>
+    <summary>Either many papers went up together or the site changed its links. The first few: How do firms use fixed-term contracts?; The macroeconomic effects of AI technology shocks; Heat, cold and the macroeconomy: temperature shocks are not all alike; Forward guidance in climate policy; Foreign acquisitions, automation and labour share</summary>
+  </entry>
   <entry>
     <title>CEDLAS (Universidad Nacional de La Plata): Falling Fertility: The Changing Value of Freedom, Fulfillment, and Family</title>
     <link href="https://www.cedlas.econo.unlp.edu.ar/wp/en/no-389-2/"/>
@@ -2396,13 +2404,5 @@
     <updated>2026-12-07T19:46:36Z</updated>
     <author><name>Institute for New Economic Thinking</name></author>
     <summary>INET Working Papers. First seen 2026-12-07.</summary>
-  </entry>
-  <entry>
-    <title>University of Cambridge: The Innovation Engel Curve</title>
-    <link href="https://www.econ.cam.ac.uk/publications/cwpe/2686"/>
-    <id>https://www.econ.cam.ac.uk/publications/cwpe/2686</id>
-    <updated>2026-12-07T19:46:36Z</updated>
-    <author><name>University of Cambridge</name></author>
-    <summary>Cambridge Working Papers in Economics (CWPE). First seen 2026-12-07.</summary>
   </entry>
 </feed>
